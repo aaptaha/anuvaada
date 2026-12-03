@@ -54,6 +54,11 @@ git config commit.gpgsign=true
 
 - *`0_*` folders must not be touched by anyone except Aaptaha's maintainer.*
 
+- `.agents/skills/translate` has the translation workflow for AI coding
+  agents, as an [Agent Skill](https://agentskills.io) (read by Codex, Gemini
+  CLI and Antigravity; Claude Code reads it through the `.claude/skills`
+  symlink).
+
 ## Translation files
 
 - Project name: Aaptaha Translations.
