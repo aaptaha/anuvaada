@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
 "POT-Creation-Date: 2022-02-16 16:47+0530\n"
-"PO-Revision-Date: 2022-02-16 16:49+0530\n"
+"PO-Revision-Date: 2026-12-04 10:40+0530\n"
 "Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply."
 "github.com>\n"
 "Language-Team: English\n"
@@ -18,29 +18,37 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.9.1\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: Poedit 3.10\n"
 
-#: on_command_error.py:31
+#: on_command_error.py:49
 msgid "Have patience!"
 msgstr "Have patience!"
 
-#: on_command_error.py:32
+#: on_command_error.py:50
 msgid "Retry `{command}` after {time}."
 msgstr "Retry `{command}` after {time}."
 
-#: on_command_error.py:39 on_command_error.py:47
+#: on_command_error.py:57 on_command_error.py:65
 msgid "Prohibited"
 msgstr "Prohibited"
 
-#: on_command_error.py:40
+#: on_command_error.py:58
 msgid "You are not allowed to use `{command}`."
 msgstr "You are not allowed to use `{command}`."
 
-#: on_command_error.py:48
+#: on_command_error.py:66
 msgid "`{command}` is disabled for use."
 msgstr "`{command}` is disabled for use."
 
-#: on_command_error.py:56
+#: on_command_error.py:77
+msgid "Not found!"
+msgstr "Not found!"
+
+#: on_command_error.py:78
+msgid "No command named `{command}` found."
+msgstr "No command named `{command}` found."
+
+#: on_command_error.py:154
 msgid "Error occurred and command logged. Please report."
 msgstr ""
 "Oh no... I encountered an error... :(\n"

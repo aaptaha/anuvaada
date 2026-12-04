@@ -1,0 +1,108 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-10-25 16:51+0530\n"
+"PO-Revision-Date: 2026-12-05 19:33+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: unban.py:31
+msgid ""
+"User ID(s)???\n"
+"Ghosts cannot be unbanned."
+msgstr ""
+"ಬಳಕೆದಾರರ ಪರಿಚಯಾಙ್ಕ(ಗಳು) ಎಲ್ಲಿ?\n"
+"ಯಾವುದೋ ಭೂತಗಳ ನಿಷೇಧ ತೆರವು ಮಾಡ್ತಿದ್ದೀನಿ ಅನ್ತ ಮಾತ್ರ ಹೇಳಬೇಡ!"
+
+#: unban.py:37
+msgid "{fool} mod, give `ban members` perm."
+msgstr "{fool} ನಿಯಾಮಕ, ಮೊದಲು ನನಗೆ `ಸದಸ್ಯರನ್ನು ನಿಷೇಧಿಸುವ` ಅಧಿಕಾರ ಕೊಡು."
+
+#: unban.py:54
+msgid "User with ID {user_id} is not banned / exist."
+msgstr "{user_id} ಪರಿಚಯಾಙ್ಕದ ಬಳಕೆದಾರರು ಒನ್ದೋ ನಿಷೇಧಿತರಲ್ಲ, ಅಥವಾ ಇಲ್ಲವೇ ಇಲ್ಲ."
+
+#: unban.py:68
+msgid "Cannot find anyone who's banned out of the given IDs :("
+msgstr "ಕೊಟ್ಟ ಪರಿಚಯಾಙ್ಕಗಳಲ್ಲಿ ನಿಷೇಧಿತರು ಯಾರೂ ಸಿಗಲಿಲ್ಲ :("
+
+#: unban.py:78
+msgid "No reason, why? Bad mod. Apologise to the users."
+msgstr "ಕಾರಣವಿಲ್ಲದೆ? ಯಾಕೆ? ತುಮ್ಬಾ ಕೆಟ್ಟ ನಿಯಾಮಕ ನೀನು. ಬಳಕೆದಾರರ ಕ್ಷಮೆ ಕೇಳು."
+
+#: unban.py:79
+msgid "{author} renders an unconditional apology on behalf of {guild}."
+msgstr "{guild} ಸಙ್ಘದ ಪರವಾಗಿ {author} ಅವರು ನಿರುಪಾಧಿಕ ಕ್ಷಮೆ ಯಾಚಿಸುತ್ತಾರೆ."
+
+#: unban.py:95
+msgid "No reason given."
+msgstr "ಯಾವುದೇ ಕಾರಣ ಕೊಟ್ಟಿಲ್ಲ."
+
+#: unban.py:101
+msgid "{fool}, why take away ban perm from me?"
+msgstr "{fool}, ನಿಷೇಧ ತೆರವು ಮಾಡು ಅನ್ತ ಹೇಳಿ ಈಗ ಆ ಅಧಿಕಾರವನ್ನೇ ಯಾಕೆ ಕಿತ್ಕೊಳ್ತಿದ್ದೀಯ?"
+
+#: unban.py:106
+msgid "Unbanning failed. Please report in the Meta server!"
+msgstr "ನಿಷೇಧ ತೆರವು ಮಾಡಲು ಆಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ವಿಚಾರಸ್ಥಳದಲ್ಲಿ ತಿಳಿಸಿ!"
+
+#: unban.py:130
+msgid "Unbanned successfully!"
+msgstr "ನಿಷೇಧ ತೆರವು ಮಾಡಿದೆ!"
+
+#: unban.py:131
+msgid "Unbanned"
+msgstr "ನಿಷೇಧ ತೆರವು"
+
+#: unban.py:138
+msgid "Unbanned users:"
+msgstr "ನಿಷೇಧ ತೆರವಾದ ಬಳಕೆದಾರರು :"
+
+#: unban.py:139
+msgid "Unbanned user IDs:"
+msgstr "ನಿಷೇಧ ತೆರವಾದ ಪರಿಚಯಾಙ್ಕಗಳು :"
+
+#: unban.py:146
+msgid "Too many people unbanned!"
+msgstr "ತುಮ್ಬಾ ಜನರ ನಿಷೇಧ ತೆರವು ಮಾಡಿದೆ!"
+
+#: unban.py:148
+msgid "Users"
+msgstr "ಬಳಕೆದಾರರು"
+
+#: unban.py:148
+msgid "User"
+msgstr "ಬಳಕೆದಾರ"
+
+#: unban.py:151
+msgid "IDs"
+msgstr "ಪರಿಚಯಾಙ್ಕಗಳು"
+
+#: unban.py:151
+msgid "ID"
+msgstr "ಪರಿಚಯಾಙ್ಕ"
+
+#: unban.py:156
+msgid "Reasons for ban"
+msgstr "ನಿಷೇಧದ ಕಾರಣಗಳು"
+
+#: unban.py:156
+msgid "Reason for ban"
+msgstr "ನಿಷೇಧದ ಕಾರಣ"
+
+#: unban.py:160
+msgid "Reason for unban"
+msgstr "ನಿಷೇಧ ತೆರವಿನ ಕಾರಣ"

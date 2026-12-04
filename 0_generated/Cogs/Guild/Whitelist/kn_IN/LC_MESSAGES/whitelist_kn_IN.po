@@ -1,0 +1,44 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-05 18:18+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: whitelist.py:42
+msgid "Removed blacklisting, commands can run anywhere."
+msgstr "ಎಲ್ಲ ನಿರ್ಬನ್ಧಗಳನ್ನು ತೆಗೆದೆ, ಈಗ ಎಲ್ಲ ಆದೇಶಗಳು ಸಾಧ್ಯವಿರುವ ಎಲ್ಲ ಚಾನೆಲುಗಳಲ್ಲಿ ನಡೆಯುತ್ತವೆ."
+
+#: whitelist.py:43
+msgid "Free speech!"
+msgstr "ಅಭಿವ್ಯಕ್ತಿ ಸ್ವಾತನ್ತ್ರ್ಯ!"
+
+#: whitelist.py:46
+msgid "Whitelist which channels?"
+msgstr "ನೀನು ಯಾವ ಚಾನೆಲುಗಳಿಗೆ ಅನುಮತಿ ಕೊಡುತ್ತಿದ್ದೀಯ? ಆ ಪದಗಳ ಅರ್ಥವಾದರೂ ನಿನಗೆ ಗೊತ್ತಾ?"
+
+#: whitelist.py:61
+msgid "Whitelist successful!"
+msgstr "ಅನುಮತಿ ಕೊಟ್ಟೆ!"
+
+#: whitelist.py:63
+#, python-brace-format
+msgid "Whitelisted {channels}. Commands won't run outside them."
+msgstr ""
+"{channels} ಚಾನೆಲುಗಳಿಗೆ ಅನುಮತಿ ಕೊಟ್ಟೆ.\n"
+"\n"
+"ಇನ್ನು ಮುನ್ದೆ (ನಿಯಮನ ಶ್ರೇಣಿ ಬಿಟ್ಟು) ಯಾವ ಆದೇಶವೂ ಅನುಮತ ಚಾನೆಲುಗಳ ಹೊರಗೆ ನಡೆಯುವುದಿಲ್ಲ."

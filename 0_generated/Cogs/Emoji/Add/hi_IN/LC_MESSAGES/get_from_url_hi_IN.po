@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
 "POT-Creation-Date: 2021-11-09 18:56+0530\n"
-"PO-Revision-Date: 2021-11-09 19:01+0530\n"
+"PO-Revision-Date: 2026-12-05 18:15+0530\n"
 "Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply."
 "github.com>\n"
 "Language-Team: Hindi\n"
@@ -17,22 +17,22 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.9.1\n"
-"X-Generator: Poedit 3.0\n"
+"X-Generator: Poedit 3.10\n"
 "Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 
 #: get_from_url.py:41
 msgid "Cannot find emoji for the given ID!"
-msgstr "दिए गए क्रमाङ्क के लिए कोई इमोजी नही मिला।"
+msgstr "दिए गए परिचयाङ्क के लिए कोई इमोजी नही मिला।"
 
 #: get_from_url.py:43
 msgid "Check your URL!"
-msgstr "अपना सार्वकेत का एक बार परिक्षण करें!"
+msgstr "अपनी कड़ी एक बार जाँच लें!"
 
-#: get_from_url.py:55
+#: get_from_url.py:56
 msgid "URL has unsupported image type."
-msgstr "सार्वकेत पर अमान्य छवि / सञ्चिका है।"
+msgstr "कड़ी पर अमान्य छवि / सञ्चिका है।"
 
-#: get_from_url.py:79
+#: get_from_url.py:80
 msgid ""
 "File size > 256 kiB!\n"
 "Emoji assets must be less."
@@ -40,14 +40,14 @@ msgstr ""
 "दी गई सञ्चिका २५६ kiB से बड़ी है!\n"
 "इमोजी की सञ्चिकाएँ २५६ kiB से बड़ी नहीं हो सकती!"
 
-#: get_from_url.py:86
+#: get_from_url.py:87
 msgid ""
 "Invalid URL!\n"
 "Don't make me tread shady paths!"
 msgstr ""
-"अमान्य सार्वकेत!\n"
+"अमान्य कड़ी!\n"
 "मुझे ऐरी-गैरी जगहों पर मत भेजो!"
 
-#: get_from_url.py:91
+#: get_from_url.py:92
 msgid "An error occurred!"
 msgstr "एक त्रुटि हुई!"

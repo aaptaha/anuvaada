@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
-"POT-Creation-Date: 2024-07-06 17:15+0530\n"
-"PO-Revision-Date: 2024-07-06 17:20+0530\n"
+"POT-Creation-Date: 2026-12-06 17:06+0530\n"
+"PO-Revision-Date: 2026-12-06 17:06+0530\n"
 "Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply."
 "github.com>\n"
 "Language-Team: English\n"
@@ -18,71 +18,85 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.9.1\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Poedit 3.10\n"
 
-#: about.py:25
+#: about.py:44
 msgid "Vasanta"
 msgstr "Vasanta"
 
-#: about.py:26
+#: about.py:45
 msgid "Greeshma"
 msgstr "Greeshma"
 
-#: about.py:27
+#: about.py:46
 msgid "Varshaa"
 msgstr "Varshaa"
 
-#: about.py:28
+#: about.py:47
 msgid "Sharad"
 msgstr "Sharad"
 
-#: about.py:29
+#: about.py:48
 msgid "Hemanta"
 msgstr "Hemanta"
 
-#: about.py:30
+#: about.py:49
 msgid "Shishira"
 msgstr "Shishira"
 
-#: about.py:32
+#: about.py:51
 msgid "**About me**"
 msgstr "**About me**"
 
-#: about.py:34
+#: about.py:53
 msgid "Namaste! Aaptaha caters with Indian tinge. Use `help`."
 msgstr ""
 "Namaste! Aaptaha caters to the general Discord audience with an Indian tinge "
 "and languages. Check the `help` command to see numerous commands related to "
 "fun, utility, server management, and much more!"
 
-#: about.py:43
+#: about.py:65
 msgid "**Release**"
 msgstr "**Release**"
 
-#: about.py:46
+#: about.py:68
 msgid "**Servers serving**"
 msgstr "**Servers serving**"
 
-#: about.py:49
+#: about.py:71
 msgid "**Unique users**"
 msgstr "**Unique users**"
 
-#: about.py:51
+#: about.py:73
 msgid "Join here"
 msgstr "Join here"
 
-#: about.py:52
+#: about.py:74
 msgid "**Aaptaha (Meta)**"
 msgstr "**Aaptaha (Meta)**"
 
-#: about.py:54 about.py:57
+#: about.py:77
 msgid "Github"
-msgstr "Github"
+msgstr "GitHub"
 
-#: about.py:55
-msgid "**Help translate**"
-msgstr "**Help in translating!**"
+#: about.py:79
+msgid "**Source**"
+msgstr "**Source**"
 
-#: about.py:58
-msgid "**ToS & Privacy**"
-msgstr "**ToS & Privacy**"
+#: about.py:82
+msgid "ToS"
+msgstr "ToS"
+
+#: about.py:83
+msgid "Privacy"
+msgstr "Privacy"
+
+#: about.py:85
+msgid "**Policies**"
+msgstr "**Policies**"
+
+#~ msgid "**Help translate**"
+#~ msgstr "**Help in translating!**"
+
+#~ msgid "**ToS & Privacy**"
+#~ msgstr "**ToS & Privacy**"

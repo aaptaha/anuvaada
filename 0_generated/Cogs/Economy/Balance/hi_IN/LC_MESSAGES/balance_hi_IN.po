@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
 "POT-Creation-Date: 2022-05-05 00:19+0530\n"
-"PO-Revision-Date: 2022-05-05 00:22+0530\n"
+"PO-Revision-Date: 2026-12-05 20:23+0530\n"
 "Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply."
 "github.com>\n"
 "Language-Team: Hindi\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 "Generated-By: Babel 2.9.1\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: balance.py:42
 msgid "No member found for the given name."
@@ -26,7 +26,7 @@ msgstr "दिए गए नाम का कोई सदस्य नही �
 
 #: balance.py:43
 msgid "Note that names are case-sensitive."
-msgstr "ध्यान दें कि नाम पक्षानुगुण हैं।"
+msgstr "ध्यान दें, नामों में छोटे-बड़े अक्षर अलग माने जाते हैं।"
 
 #: balance.py:49
 msgid "{fool}, bots don't get to have money!"
@@ -43,7 +43,7 @@ msgstr "{member} के पास ₹{money} है।"
 
 #: balance.py:78
 msgid "||You're broke... Did you get your daily?||"
-msgstr "||आप तो दरिद्रावस्था में हैं... क्या आपने आज का पैसा लिया?||"
+msgstr "||आप तो कङ्गाल हैं... क्या आपने आज का पैसा लिया?||"
 
 #: balance.py:80
 msgid "||Of course bruh, for use only in bot.||"

@@ -1,0 +1,76 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-08-01 20:31+0530\n"
+"PO-Revision-Date: 2026-12-06 18:12+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: Daily/daily.py:44
+msgid "₹20 have been credited to your account!"
+msgstr "તમારા ખાતામાં ₹૨૦ નાખી દીધા!"
+
+#: Daily/daily.py:48
+msgid "Enjoy your Maggi! 🍜"
+msgstr "તમારી મૅગીની મજા લો! 🍜"
+
+#: Daily/daily.py:49
+msgid "Go and eat Yippee noodles now! 🍜"
+msgstr "હવે જઈને યિપ્પી નૂડલ્સ ખાઈ લો! 🍜"
+
+#: Daily/daily.py:50
+msgid "A gujia would be nice! 🥟"
+msgstr "એક ઘૂઘરો મળી જાય તો મજા પડી જાય! 🥟"
+
+#: Daily/daily.py:51
+msgid "Kurkure vs Lays, who wins? Pepsico Inc. 🏢"
+msgstr "બાલાજી કે ગોપાલ, કોણ જીતશે? 🏢"
+
+#: Daily/daily.py:52
+msgid "~~Still can't buy a bottle of Pepsi with that money~~ 🥤"
+msgstr "~~આટલામાં તો છાશની બાટલી પણ નહીં આવે~~ 🥤"
+
+#: Daily/daily.py:53
+msgid "~~Gamble it~~ 🎲"
+msgstr "~~સટ્ટો લગાવી દે~~ 🎲"
+
+#: Daily/daily.py:54
+msgid "Collect more money to become rich! 🤑"
+msgstr "ધનવાન બનવા વધુ પૈસા ભેગા કરો! 🤑"
+
+#: Daily/daily.py:55
+msgid "Hope you are happy! 😄"
+msgstr "તમે પ્રસન્ન રહો, બસ એ જ આશા! 😄"
+
+#: Daily/daily.py:56
+msgid "I guess you can buy a chocolate or two. 🍫"
+msgstr "મને લાગે છે, તમે એક-બે ચૉકલેટ તો લઈ જ શકો. 🍫"
+
+#: Daily/daily.py:57
+msgid "I like Pulse. 🍬"
+msgstr "મને તો પલ્સ પ્રિય છે. 🍬"
+
+#: Daily/daily.py:58
+msgid "Enjoy some hygenic street food! 🍲"
+msgstr "લારી પર થોડી સ્વચ્છ વાનગીઓનો આનન્દ માણો! 🍲"
+
+#: Daily/daily.py:59
+msgid "Drink some milk, because that's what heroes do! 🥛"
+msgstr "ગાર્ડનમાં ફરવા જાઓ તો અમૂલથી દૂધ લઈ લેજો! 🥛"
+
+#: Daily/daily.py:62
+msgid "||Bruh no, you can't withdraw 'em using GPay.||"
+msgstr "||ના ભાઈ, આ પૈસા પેટીઍમથી ઉપાડી શકાતા નથી.||"

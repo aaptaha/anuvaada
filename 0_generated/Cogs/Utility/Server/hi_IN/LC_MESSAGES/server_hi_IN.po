@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
 "POT-Creation-Date: 2022-01-21 20:40+0530\n"
-"PO-Revision-Date: 2022-01-21 20:43+0530\n"
+"PO-Revision-Date: 2026-12-06 18:13+0530\n"
 "Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply."
 "github.com>\n"
 "Language-Team: Hindi\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 "Generated-By: Babel 2.9.1\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: server.py:58
 msgid "No custom invite background set for this server!"
@@ -30,7 +30,7 @@ msgstr "थोड़े बूस्टर ढूँढें और इस स�
 
 #: server.py:69
 msgid "No banner set for this server!"
-msgstr "इस सङ्घ ने कोई प्रतिकृति नही रखी है!"
+msgstr "इस सङ्घ ने कोई पताका नही रखी है!"
 
 #: server.py:71
 msgid "Get to lvl 2 first!"
@@ -46,7 +46,7 @@ msgstr "पहले इस सङ्घ को सङ्घ खोज सूच
 
 #: server.py:89
 msgid "ID"
-msgstr "क्रमाङ्क"
+msgstr "परिचयाङ्क"
 
 #: server.py:92
 msgid "Owner"
@@ -78,7 +78,7 @@ msgstr "सदस्य सङ्ख्या"
 
 #: server.py:119
 msgid "Role count"
-msgstr "उपाधि सङ्ख्या"
+msgstr "भूमिका सङ्ख्या"
 
 #: server.py:123
 msgid "{num_total_emojis} [{num_animated_emojis} animated]"

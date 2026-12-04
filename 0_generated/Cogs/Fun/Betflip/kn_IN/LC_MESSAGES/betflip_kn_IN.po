@@ -1,0 +1,78 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-08-07 16:38+0530\n"
+"PO-Revision-Date: 2026-12-05 19:33+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: betflip.py:64
+msgid ""
+"Please bet some money.\n"
+"Ain't getting free money, {fool}."
+msgstr ""
+"ದಯವಿಟ್ಟು ದ್ಯೂತದಲ್ಲಿ ಸ್ವಲ್ಪ ಹಣ ಪಣಕ್ಕಿಡು.\n"
+"ನಿನಗೆ ಪುಕ್ಸಟ್ಟೆ ಹಣ ಸಿಗಲ್ಲ, {fool}."
+
+#: betflip.py:70 betflip.py:116
+msgid "heads"
+msgstr "ತಲೆ"
+
+#: betflip.py:72 betflip.py:116
+msgid "tails"
+msgstr "ಬಾಲ"
+
+#: betflip.py:74
+msgid "You're tossing a coin. Specify heads/tails, {fool}."
+msgstr ""
+"ನೀನು ನಾಣ್ಯ ಚಿಮ್ಮುತ್ತಿದ್ದೀಯ.\n"
+"ತಲೆ ಅಥವಾ ಬಾಲ, ಏನಾದರೂ ಹೇಳು, {fool}."
+
+#: betflip.py:96
+msgid "You are broke, {fool}."
+msgstr "{fool}, ನೀನು ಬೀದಿಗೆ ಬೀಳುತ್ತೀಯ."
+
+#: betflip.py:97
+msgid "You only have ₹{money}."
+msgstr "ನಿನ್ನ ಹತ್ರ ಬರೀ ₹{money} ಇದೆ."
+
+#: betflip.py:108
+msgid "Tossing"
+msgstr "ನಾಣ್ಯ ಚಿಮ್ಮುತ್ತಿದೆ"
+
+#: betflip.py:109
+msgid "Tossed"
+msgstr "ಚಿಮ್ಮಲಾಯಿತು"
+
+#: betflip.py:141
+msgid "Congratulations!"
+msgstr "ಅಭಿನನ್ದನೆಗಳು!"
+
+#: betflip.py:142 betflip.py:154
+msgid "It's a {result}!"
+msgstr "ಫಲಿತಾಂಶ: {result}!"
+
+#: betflip.py:143
+msgid "You bet ₹{amount} and won ₹{won}!"
+msgstr "ನೀವು ₹{amount} ಪಣಕ್ಕಿಟ್ಟು ₹{won} ಗೆದ್ದಿರಿ!"
+
+#: betflip.py:153
+msgid "Ouch!"
+msgstr "ಅಯ್ಯೋ!"
+
+#: betflip.py:155
+msgid "Told you gambling is bad."
+msgstr "ಜೂಜು ಒಳ್ಳೇದಲ್ಲ ಅನ್ತ ಹೇಳಿದ್ದೆ ತಾನೇ."

@@ -1,0 +1,54 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-10-25 16:51+0530\n"
+"PO-Revision-Date: 2026-12-05 18:14+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: kick_validation_strings.py:24
+msgid "Who are you kicking, {fool}?"
+msgstr "{fool}, તું કોને સઙ્ઘથી કાઢે છે?"
+
+#: kick_validation_strings.py:27
+msgid "Not kicking myself. Why kick me :("
+msgstr "હું પોતાને નથી કાઢવાનો. મને કેમ કાઢે છે :("
+
+#: kick_validation_strings.py:30
+msgid "{owner}, {member} wanna get kicked. I've got no perms."
+msgstr ""
+"નમસ્તે {owner}, {member} લાત ખાઈને નીકળવા ઇચ્છુક છે.\n"
+"એક સારા મિત્રની જેમ હું તમારા માટે આ કરી દેત, પણ મારી પાસે એની અનુમતિ નથી."
+
+#: kick_validation_strings.py:35
+msgid "Why?...... Okay, kick yourself."
+msgstr "કેમ?...... ઠીક છે, તું પોતાને જ લાત મારીને કાઢ."
+
+#: kick_validation_strings.py:38
+msgid "I cannot kick {member}, promote me."
+msgstr "હું {member}ને કાઢી શકતો નથી, કૃપા કરીને મારી પદોન્નતિ કરો."
+
+#: kick_validation_strings.py:41
+msgid "You cannot kick {member}, get a promotion."
+msgstr "તમે {member}ને કાઢી શકતા નથી, પહેલાં તમારી પદોન્નતિ કરાવો."
+
+#: kick_validation_strings.py:44
+msgid "Cannot kick anyone mentioned! :("
+msgstr "તમે ઉલ્લેખ કરેલા કોઈને કાઢી ન શક્યો! :("
+
+#: kick_validation_strings.py:47
+msgid "{user} gave no reason for kicking."
+msgstr "{user}એ કાઢવા માટે કોઈ કારણ ન આપ્યું."

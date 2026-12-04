@@ -8,17 +8,25 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
-"POT-Creation-Date: 2024-05-26 19:34+0530\n"
-"PO-Revision-Date: 2024-05-26 19:38+0530\n"
-"Last-Translator: \n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-04 10:47+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
 "Language-Team: Hindi\n"
 "Language: hi_IN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.14.0\n"
-"X-Generator: Poedit 3.4.2\n"
+"X-Generator: Poedit 3.10\n"
 
-#: embed_perms.py:54
+#: embed_perms.py:31
+msgid "This channel is not whitelisted."
+msgstr "इस चैनल को अनुमति नही दी गई है।"
+
+#: embed_perms.py:58
 msgid "Need embed perms."
-msgstr "मुझे संदेश भेजने के लिए `ऍम्बॅड लिंक्स` के अधिकार चाहिए, क्योंकि मेरे अधिकतर संदेश ऍम्बॅड के रूप में होते हैं।"
+msgstr "मुझे सन्देश भेजने के लिए `ऍम्बॅड लिङ्क्स` के अधिकार चाहिए, क्योंकि मेरे अधिकतर सन्देश ऍम्बॅड के रूप में होते हैं।"
+
+#: embed_perms.py:63
+msgid "🥱 5 minutes please, I was having a quick nap..."
+msgstr "🥱 कृपया ५ मिनट दीजिए, मैं थोड़ी झपकी ले रहा था..."

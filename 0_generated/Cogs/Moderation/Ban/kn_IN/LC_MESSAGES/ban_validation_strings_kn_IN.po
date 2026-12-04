@@ -1,0 +1,54 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-10-25 16:51+0530\n"
+"PO-Revision-Date: 2026-12-05 18:18+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: ban_validation_strings.py:24
+msgid "Who are you banning, {fool}?"
+msgstr "{fool}, ನೀನು ಯಾರನ್ನು ನಿಷೇಧಿಸುತ್ತಿದ್ದೀಯ?"
+
+#: ban_validation_strings.py:27
+msgid "Not banning myself. Why ban me :("
+msgstr "ನಾನು ನನ್ನನ್ನೇ ನಿಷೇಧಿಸಲ್ಲ. ನನ್ನನ್ನ ಯಾಕೆ ನಿಷೇಧಿಸ್ತೀಯ :("
+
+#: ban_validation_strings.py:30
+msgid "{owner}, {member} wanna get banned. I've got no perms."
+msgstr ""
+"ನಮಸ್ಕಾರ {owner}, {member} ಅವರಿಗೆ ನಿಷೇಧ ಬೇಕನ್ತೆ.\n"
+"ಒಳ್ಳೆ ಗೆಳೆಯನ ಹಾಗೆ ನಾನು ನಿಮಗಾಗಿ ಇದನ್ನು ಮಾಡುತ್ತಿದ್ದೆ, ಆದರೆ ನನಗೆ ಅದರ ಅನುಮತಿ ಇಲ್ಲ."
+
+#: ban_validation_strings.py:35
+msgid "Why?...... Okay, ban yourself."
+msgstr "ಯಾಕೆ?...... ಸರಿ, ನಿನ್ನನ್ನು ನೀನೇ ನಿಷೇಧಿಸಿಕೋ."
+
+#: ban_validation_strings.py:38
+msgid "I cannot ban {member}, promote me."
+msgstr "ನಾನು {member} ಅವರನ್ನು ನಿಷೇಧಿಸಲು ಆಗುವುದಿಲ್ಲ, ದಯವಿಟ್ಟು ನನಗೆ ಪದೋನ್ನತಿ ಕೊಡಿ."
+
+#: ban_validation_strings.py:41
+msgid "You cannot ban {member}, get a promotion."
+msgstr "ನೀವು {member} ಅವರನ್ನು ನಿಷೇಧಿಸಲು ಆಗುವುದಿಲ್ಲ, ಮೊದಲು ನಿಮಗೆ ಪದೋನ್ನತಿ ಸಿಗಲಿ."
+
+#: ban_validation_strings.py:44
+msgid "Cannot ban anyone mentioned! :("
+msgstr "ನೀವು ಉಲ್ಲೇಖಿಸಿದ ಯಾರನ್ನೂ ನಿಷೇಧಿಸಲು ಆಗಲಿಲ್ಲ! :("
+
+#: ban_validation_strings.py:47
+msgid "{user} gave no reason for banning."
+msgstr "{user} ಅವರು ನಿಷೇಧಕ್ಕೆ ಯಾವುದೇ ಕಾರಣ ಕೊಡಲಿಲ್ಲ."

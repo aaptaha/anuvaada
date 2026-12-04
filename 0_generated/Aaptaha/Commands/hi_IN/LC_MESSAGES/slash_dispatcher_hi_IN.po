@@ -1,0 +1,68 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-02 17:34+0530\n"
+"PO-Revision-Date: 2026-12-05 18:14+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Hindi\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: slash_dispatcher.py:109
+msgid "Please provide a command, e.g. `help`."
+msgstr "कृपया कोई आदेश दें, जैसे `सहायता`।"
+
+#: slash_dispatcher.py:120
+msgid "Command could not be completed."
+msgstr "आदेश पूरा नहीं हो सका।"
+
+#: slash_dispatcher.py:142
+msgid "Run an Aaptaha command (e.g. help, daily, ping)."
+msgstr "आप्तः का कोई आदेश चलाएँ (जैसे सहायता, प्रातः, स्पन्द)।"
+
+#: slash_dispatcher.py:150
+msgid "cmd"
+msgstr "आदेश"
+
+#: slash_dispatcher.py:150
+msgid "file"
+msgstr "सञ्चिका"
+
+#: slash_dispatcher.py:150
+msgid "file_2"
+msgstr "सञ्चिका_२"
+
+#: slash_dispatcher.py:155
+msgid "Command and arguments (e.g. help ping, daily, आ.daily)."
+msgstr "आदेश और उसके मान (जैसे सहायता स्पन्द, प्रातः, daily)।"
+
+#: slash_dispatcher.py:156
+msgid "A file, for commands like say, add_emoji, or welcome."
+msgstr "सञ्चिका, बोलो, इमोजी_जोड़ें या स्वागत जैसे आदेशों के लिए।"
+
+#: slash_dispatcher.py:157
+msgid "A second file, for commands which use more than one."
+msgstr "दूसरी सञ्चिका, एक से अधिक सञ्चिकाएँ लेने वाले आदेशों के लिए।"
+
+#: slash_dispatcher.py:172
+msgid "Show help for my commands."
+msgstr "मेरे आदेशों की सहायता देखें।"
+
+#: slash_dispatcher.py:177
+msgid "for_what"
+msgstr "किसके_लिए"
+
+#: slash_dispatcher.py:178
+msgid "Command or category to get help for (e.g. daily)."
+msgstr "जिस आदेश या श्रेणी की सहायता चाहिए (जैसे प्रातः)।"

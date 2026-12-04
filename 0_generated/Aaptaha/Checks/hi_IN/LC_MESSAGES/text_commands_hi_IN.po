@@ -1,0 +1,39 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-05 18:14+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Hindi\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: text_commands.py:36
+msgid "Please use slash commands!"
+msgstr "कृपया स्लैश आदेशों का उपयोग करें!"
+
+#: text_commands.py:38
+#, python-brace-format
+msgid "Text commands are forbidden. Use `/aa {command}` or {mention} {command}."
+msgstr ""
+"डिस्कॉर्ड की नीति ने उपसर्ग (`आ.` या `@@`) वाले आदेशों को प्रतिबन्धित कर दिया है।\n"
+"\n"
+"आदेश पहले की तरह ही लिखें, बस किसी स्लैश आदेश के अन्दर, या मेरा उल्लेख करके:\n"
+"- `/आ {command}` (या `/आप्तः`, `/aa`, `/aaptaha`)\n"
+"- `/सहायता` (या `/आ सहायता`, `/help`, `/aa help`)\n"
+"- {mention} {command}\n"
+"\n"
+"हिन्दी नाम वाले स्लैश आदेश हमेशा हिन्दी में उत्तर देते हैं। उपनाम, मान और बाकी सब कुछ पहले जैसा ही काम करता है, जैसे `/आ पैसा` या `/आ सहायता स्पन्द`। उपसर्ग भी चलते हैं, जैसे `/आ आ.{command}`, इसलिए पुराने आदेश चिपकाने पर भी चलेंगे।\n"
+"\n"
+"इस तरह आदेश लिखने से आपकी जानी-पहचानी कमाण्ड लाइन शैली बनी रहती है, जो आदेश पता होने पर स्लैश आदेशों के विकल्पों में क्लिक करते रहने से अधिक तेज़ है। इससे आपकी स्लैश आदेशों की सूची भी छोटी रहती है।"

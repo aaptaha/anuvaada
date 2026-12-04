@@ -1,0 +1,39 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-05 18:12+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: text_commands.py:36
+msgid "Please use slash commands!"
+msgstr "કૃપા કરીને સ્લૅશ આદેશો વાપરો!"
+
+#: text_commands.py:38
+#, python-brace-format
+msgid "Text commands are forbidden. Use `/aa {command}` or {mention} {command}."
+msgstr ""
+"ડિસ્કૉર્ડની નીતિ હવે (`@@`, `आ.` કે `આ.` વાળા) લખાણ-આદેશો પર પ્રતિબન્ધ મૂકે છે.\n"
+"\n"
+"આદેશો પહેલાં જેવા જ લખો, બસ કોઈ સ્લૅશ આદેશની અન્દર, કે મારો ઉલ્લેખ કરીને:\n"
+"- `/આ {command}` (કે `/aa`, `/aaptaha`, `/आ`, `/आप्तः`)\n"
+"- `/આ સહાયતા` (કે `/help`, `/aa help`, `/सहायता`)\n"
+"- {mention} {command}\n"
+"\n"
+"`/આ` હમેશાં ગુજરાતીમાં, અને હિન્દી નામવાળા આદેશો હમેશાં હિન્દીમાં ઉત્તર આપે છે. ઉપનામ, માન અને બાકીનું બધું પહેલાં જેવું જ ચાલે છે, જેમ કે `/આ પૈસા` કે `/આ સહાયતા સ્પન્દ`. ઉપસર્ગ પણ ચાલે છે, જેમ કે `/aa @@{command}`, એટલે જૂના આદેશો ચોંટાડશો તો પણ ચાલશે.\n"
+"\n"
+"આ રીતે આદેશ લખવાથી તમારી જાણીતી કમાણ્ડ લાઇન શૈલી જળવાઈ રહે છે, જે આદેશ આવડતો હોય ત્યારે સ્લૅશ આદેશોના વિકલ્પોમાં ક્લિક કર્યા કરવા કરતાં વધુ ઝડપી છે. એનાથી તમારી સ્લૅશ આદેશોની સૂચિ પણ નાની રહે છે."

@@ -1,0 +1,49 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-04 10:47+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: English\n"
+"Language: en_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: get_arena.py:24
+msgid "Error getting debate config. Use `/aa refresh_db`."
+msgstr ""
+"Error getting config values from database! :(\n"
+"Please use `/aa refresh_db` and then reconfigure the debate functionality using `/aa config`.\n"
+"If this shouldn't happen, kindly report in the meta server!"
+
+#: get_arena.py:49
+msgid "Set up debate with `/aa config` first!"
+msgstr "Server manager must configure the debate functionality using `/aa config` first!"
+
+#: get_arena.py:61
+#, python-brace-format
+msgid "Cannot find debate moderator role with ID `{id}`. Please reconfigure."
+msgstr "Cannot find debate moderator role with ID `{id}`. Please reconfigure."
+
+#: get_arena.py:70
+#, python-brace-format
+msgid "Cannot find debate text channel with ID `{id}`. Please reconfigure."
+msgstr "Cannot find debate text channel with ID `{id}`. Please reconfigure."
+
+#: get_arena.py:94
+#, python-brace-format
+msgid "Fix my perms in {channel}:"
+msgstr ""
+"Please first request your dumb server managers to fix permissions.\n"
+"\n"
+"I need the following permissions in {channel}:"

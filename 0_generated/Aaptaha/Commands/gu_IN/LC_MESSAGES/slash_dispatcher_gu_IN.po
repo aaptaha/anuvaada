@@ -1,0 +1,68 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-02 17:34+0530\n"
+"PO-Revision-Date: 2026-12-05 18:12+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: slash_dispatcher.py:109
+msgid "Please provide a command, e.g. `help`."
+msgstr "કૃપા કરીને કોઈ આદેશ આપો, જેમ કે `સહાયતા`."
+
+#: slash_dispatcher.py:120
+msgid "Command could not be completed."
+msgstr "આદેશ પૂરો ન થઈ શક્યો."
+
+#: slash_dispatcher.py:142
+msgid "Run an Aaptaha command (e.g. help, daily, ping)."
+msgstr "આપ્તઃનો કોઈ આદેશ ચલાવો (જેમ કે સહાયતા, પ્રાતઃ, સ્પન્દ)."
+
+#: slash_dispatcher.py:150
+msgid "cmd"
+msgstr ""
+
+#: slash_dispatcher.py:150
+msgid "file"
+msgstr ""
+
+#: slash_dispatcher.py:150
+msgid "file_2"
+msgstr ""
+
+#: slash_dispatcher.py:155
+msgid "Command and arguments (e.g. help ping, daily, आ.daily)."
+msgstr "આદેશ અને તેના માન (જેમ કે સહાયતા સ્પન્દ, પ્રાતઃ, daily)."
+
+#: slash_dispatcher.py:156
+msgid "A file, for commands like say, add_emoji, or welcome."
+msgstr "સઞ્ચિકા, બોલો, ઇમોજી_ઉમેરો કે સ્વાગત જેવા આદેશો માટે."
+
+#: slash_dispatcher.py:157
+msgid "A second file, for commands which use more than one."
+msgstr "બીજી સઞ્ચિકા, એકથી વધુ સઞ્ચિકાઓ લેતા આદેશો માટે."
+
+#: slash_dispatcher.py:172
+msgid "Show help for my commands."
+msgstr "મારા આદેશોની સહાયતા જુઓ."
+
+#: slash_dispatcher.py:177
+msgid "for_what"
+msgstr ""
+
+#: slash_dispatcher.py:178
+msgid "Command or category to get help for (e.g. daily)."
+msgstr "જે આદેશ કે શ્રેણીની સહાયતા જોઈએ (જેમ કે પ્રાતઃ)."

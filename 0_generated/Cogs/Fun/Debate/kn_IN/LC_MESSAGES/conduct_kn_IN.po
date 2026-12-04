@@ -1,0 +1,52 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-05 18:18+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: conduct.py:66
+#, python-brace-format
+msgid "{debater}, it's your turn now!"
+msgstr "{debater}, ಈಗ ನಿಮ್ಮ ಸರದಿ!"
+
+#: conduct.py:80
+msgid "Successfully shoo'ed the mentioned people from debate!"
+msgstr "ಉಲ್ಲೇಖಿಸಿದ ಜನರನ್ನು ತರ್ಕದಿನ್ದ ಹೊರಹಾಕಿದೆ!"
+
+#: conduct.py:87
+#, python-brace-format
+msgid "{moderator}, shoo whom? Mention them."
+msgstr "{moderator}, ನೀವು ಯಾರನ್ನು ಓಡಿಸುತ್ತಿದ್ದೀರಿ? ಯಾರನ್ನೂ ಉಲ್ಲೇಖಿಸಿಲ್ಲ... ನೀವು ಯಾಕೆ ನಿಯಾಮಕರು?"
+
+#: conduct.py:214
+#, python-brace-format
+msgid "5 minutes up, {mention}! End in 30 seconds."
+msgstr "೫ ನಿಮಿಷ ಆಯಿತು, {mention}! ದಯವಿಟ್ಟು ಮುನ್ದಿನ ೩೦ ಸೆಕೆಣ್ಡುಗಳೊಳಗೆ ನಿಮ್ಮ ವಾದ ಮುಗಿಸಿ!"
+
+#: conduct.py:240
+#, python-brace-format
+msgid "{mention} is a blockhead. Moving on..."
+msgstr "{mention} ಅವರು ಮಡ್ಡ ಅನ್ತ ಗೊತ್ತಾಯ್ತು. ಮುನ್ದೆ ಸಾಗೋಣ..."
+
+#: conduct.py:273
+msgid "Okay, packing up..."
+msgstr "ಸರಿ, ಗಣ್ಟುಮೂಟೆ ಕಟ್ಟುತ್ತಿದ್ದೇನೆ..."
+
+#: conduct.py:276
+msgid "Here's a markdown-formatted log of this debate. Nice debate!"
+msgstr "ಈ ತರ್ಕದ ಮಾರ್ಕ್‌ಡೌನ್ ರೂಪದ ಅಭಿಲೇಖ ಇಲ್ಲಿದೆ. ಒಳ್ಳೆ ತರ್ಕ ಆಯಿತು!"

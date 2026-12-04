@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
 "POT-Creation-Date: 2022-01-22 15:58+0530\n"
-"PO-Revision-Date: 2022-01-22 16:02+0530\n"
+"PO-Revision-Date: 2026-12-05 18:16+0530\n"
 "Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply."
 "github.com>\n"
 "Language-Team: Hindi\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 "Generated-By: Babel 2.9.1\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: say.py:69
 msgid "What to say? Can't speak nothing!"
@@ -32,11 +32,11 @@ msgstr ""
 
 #: say.py:176
 msgid "Invalid URL (`{url}`) for the image/thumbnail. ({status}, {reason})"
-msgstr "चित्र/लघुचित्र के लिए अमान्य सार्वकेत (`{url}`)। ({status}, {reason})"
+msgstr "चित्र/लघुचित्र के लिए अमान्य कड़ी (`{url}`)। ({status}, {reason})"
 
 #: say.py:190 say.py:230
 msgid "Filetype not supported for images."
-msgstr "दिया गया सञ्चिकाप्रकार चित्र के लिए असमर्थित है।"
+msgstr "यह सञ्चिका चित्र के लिए नही चलेगी।"
 
 #: say.py:197
 msgid "Error while connecting to `{url}` !"
@@ -48,11 +48,11 @@ msgstr "दो सञ्चिकाएँ होनी चाहिए – ए�
 
 #: say.py:212
 msgid "Using the first two attachments."
-msgstr "पहली दो सञ्चिकाओं का उपयोग किया जाएगा।"
+msgstr "पहली दो सञ्चिकाओं का उपयोग कर रहा हूँ।"
 
 #: say.py:220 say.py:225
 msgid "Using the first attachment."
-msgstr "पहली सञ्चिका का उपयोग किया जाएगा।"
+msgstr "पहली सञ्चिका का उपयोग कर रहा हूँ।"
 
 #: say.py:245
 msgid "Image's file size is too large!"
@@ -65,3 +65,7 @@ msgstr "लघुचित्र की सञ्चिका का आका�
 #: say.py:269
 msgid "Said"
 msgstr "बोला गया"
+
+#: say.py:291
+msgid "Too long! Body can have at most 4096 characters, footer 2048, and all text together 6000."
+msgstr "बहुत लम्बा है! उल्लेख में अधिकतम ४०९६ वर्ण, पादक में २०४८, और कुल मिलाकर ६००० वर्ण ही आ सकते हैं।"

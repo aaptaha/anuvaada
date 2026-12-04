@@ -1,0 +1,144 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2022 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2022-01-21 20:40+0530\n"
+"PO-Revision-Date: 2026-12-06 18:13+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: server.py:58
+msgid "No custom invite background set for this server!"
+msgstr "ಈ ಸಙ್ಘಕ್ಕೆ ಸ್ವನ್ತ ಆಮನ್ತ್ರಣ ಹಿನ್ನೆಲೆ ಯಾವುದೂ ಇಲ್ಲ!"
+
+#: server.py:60
+msgid "Get to lvl 1 first!"
+msgstr "ಕೆಲವು ಬೂಸ್ಟರುಗಳನ್ನು ಹುಡುಕಿ, ಮೊದಲು ಈ ಸಙ್ಘವನ್ನು ೧ನೇ ಸ್ತರಕ್ಕೆ ತನ್ನಿ!"
+
+#: server.py:69
+msgid "No banner set for this server!"
+msgstr "ಈ ಸಙ್ಘಕ್ಕೆ ಯಾವ ಪತಾಕೆಯೂ ಇಲ್ಲ."
+
+#: server.py:71
+msgid "Get to lvl 2 first!"
+msgstr "ಕೆಲವು ಬೂಸ್ಟರುಗಳನ್ನು ಹುಡುಕಿ, ಮೊದಲು ಈ ಸಙ್ಘವನ್ನು ೨ನೇ ಸ್ತರಕ್ಕೆ ತನ್ನಿ!"
+
+#: server.py:80
+msgid "No discovery splash set for this server!"
+msgstr "ಈ ಸಙ್ಘಕ್ಕೆ ಯಾವುದೇ ಶೋಧ ಹಿನ್ನೆಲೆ ಇಲ್ಲ."
+
+#: server.py:82
+msgid "Get this server on server discovery first!"
+msgstr "ಮೊದಲು ಈ ಸಙ್ಘವನ್ನು ಸಙ್ಘ ಶೋಧದ ಪಟ್ಟಿಯಲ್ಲಿ ಸೇರಿಸಿ!"
+
+#: server.py:89
+msgid "ID"
+msgstr "ಪರಿಚಯಾಙ್ಕ"
+
+#: server.py:92
+msgid "Owner"
+msgstr "ಸ್ವಾಮಿ"
+
+#: server.py:96
+msgid "Founded on"
+msgstr "ಸ್ಥಾಪನೆ"
+
+#: server.py:98
+msgid "Level"
+msgstr "ಸ್ತರ"
+
+#: server.py:102
+msgid "Boosts"
+msgstr "ಬೂಸ್ಟುಗಳು"
+
+#: server.py:109
+msgid "{num_total_stickers} [{num_animated_stickers} animated]"
+msgstr "{num_total_stickers} [{num_animated_stickers} ಚಲಿತ]"
+
+#: server.py:114
+msgid "Sticker count"
+msgstr "ಸ್ಟಿಕರ್ ಸಙ್ಖ್ಯೆ"
+
+#: server.py:116
+msgid "Member count"
+msgstr "ಸದಸ್ಯರ ಸಙ್ಖ್ಯೆ"
+
+#: server.py:119
+msgid "Role count"
+msgstr "ಭೂಮಿಕೆಗಳ ಸಙ್ಖ್ಯೆ"
+
+#: server.py:123
+msgid "{num_total_emojis} [{num_animated_emojis} animated]"
+msgstr "{num_total_emojis} [{num_animated_emojis} ಚಲಿತ]"
+
+#: server.py:128
+msgid "Emoji count"
+msgstr "ಎಮೋಜಿಗಳ ಸಙ್ಖ್ಯೆ"
+
+#: server.py:135
+msgid "Highest"
+msgstr "ಅತ್ಯಧಿಕ"
+
+#: server.py:137
+msgid "High"
+msgstr "ಅಧಿಕ"
+
+#: server.py:139
+msgid "Medium"
+msgstr "ಮಧ್ಯಮ"
+
+#: server.py:141
+msgid "Low"
+msgstr "ಕಡಿಮೆ"
+
+#: server.py:143 server.py:154
+msgid "None"
+msgstr "ಯಾವುದೂ ಇಲ್ಲ"
+
+#: server.py:147
+msgid "Verification level"
+msgstr "ಪರಿಶೀಲನಾ ಸ್ತರ"
+
+#: server.py:150
+msgid "Yes"
+msgstr "ಹೌದು"
+
+#: server.py:150
+msgid "No"
+msgstr "ಇಲ್ಲ"
+
+#: server.py:151
+msgid "2FA enabled"
+msgstr "ಎರಡು-ಹನ್ತದ ಪರಿಶೀಲನೆ ಸಕ್ಷಮ"
+
+#: server.py:157
+msgid "System messages channel"
+msgstr "ವ್ಯವಸ್ಥೆಯ ಸನ್ದೇಶಗಳ ಚಾನೆಲ್"
+
+#: server.py:159
+msgid "Number of categories"
+msgstr "ವರ್ಗಗಳ ಸಙ್ಖ್ಯೆ"
+
+#: server.py:163
+msgid "{num_channels} [{num_text} text, {num_vc} voice, and {num_stage} stage]"
+msgstr "{num_channels} [{num_text} ಪಠ್ಯ, {num_vc} ಧ್ವನಿ, ಮತ್ತು {num_stage} ವೇದಿಕೆ]"
+
+#: server.py:171
+msgid "Number of channels"
+msgstr "ಚಾನೆಲುಗಳ ಸಙ್ಖ್ಯೆ"
+
+#: server.py:176
+msgid "Features"
+msgstr "ವೈಶಿಷ್ಟ್ಯಗಳು"

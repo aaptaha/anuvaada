@@ -1,0 +1,81 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-10-25 18:37+0530\n"
+"PO-Revision-Date: 2026-12-06 18:13+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: mute.py:42
+msgid "{fool} mod, give `manage roles` perm."
+msgstr "{fool} ನಿಯಾಮಕ, ಮೊದಲು ನನಗೆ `ಭೂಮಿಕೆ ಪ್ರಬನ್ಧನೆ` ಅಧಿಕಾರ ಕೊಡು."
+
+#. TRANSLATORS: This is a command line flag, include -- at start
+#: mute.py:49
+msgid "--force"
+msgstr "--ಪ್ರತ್ಯಾದೇಶ"
+
+#: mute.py:81
+msgid "I have perm, but can't add, as mute role is higher. Promote me."
+msgstr "ಭೂಮಿಕೆಗಳನ್ನು ನೋಡಿಕೊಳ್ಳುವ ಅನುಮತಿ ನನಗಿದ್ದರೂ, ಮೂಕ ಭೂಮಿಕೆ ಪದಾನುಕ್ರಮದಲ್ಲಿ ನನಗಿನ್ತ ಮೇಲಿದೆ, ಹಾಗಾಗಿ ಅದನ್ನು ಕೊಡಲು ಆಗುವುದಿಲ್ಲ. ದಯವಿಟ್ಟು ನನಗೆ ಪದೋನ್ನತಿ ಕೊಡಿ."
+
+#: mute.py:88
+msgid "You have perm, but can't add, as mute role is higher. Ask for promotion."
+msgstr "ಭೂಮಿಕೆಗಳನ್ನು ನೋಡಿಕೊಳ್ಳುವ ಅನುಮತಿ ನಿಮಗಿದ್ದರೂ, ಮೂಕ ಭೂಮಿಕೆ ಪದಾನುಕ್ರಮದಲ್ಲಿ ನಿಮಗಿನ್ತ ಮೇಲಿದೆ, ಹಾಗಾಗಿ ನೀವು ಅದನ್ನು ಕೊಡಲು ಆಗುವುದಿಲ್ಲ. ಪ್ರಶಾಸಕರ ಹತ್ರ ಪದೋನ್ನತಿ ಕೇಳಿ."
+
+#: mute.py:118
+msgid "{member} is already muted by me!"
+msgstr "{member} ಅವರನ್ನು ನಾನು ಈಗಾಗಲೇ ಮೂಕಗೊಳಿಸಿದ್ದೇನೆ!"
+
+#: mute.py:121
+msgid "{members} are already muted by me!"
+msgstr "{members} ಅವರನ್ನು ನಾನು ಈಗಾಗಲೇ ಮೂಕಗೊಳಿಸಿದ್ದೇನೆ!"
+
+#: mute.py:125
+msgid "Perhaps you wanted to unmute?"
+msgstr "ಬಹುಶಃ ನಿಮಗೆ ನಿರ್ಮೂಕಗೊಳಿಸಬೇಕಿತ್ತಾ?"
+
+#: mute.py:129
+msgid ""
+"Use `--force` for {members} if sure, sometimes {fool} mod manually "
+"unmutes instead of using `unmute`."
+msgstr ""
+"{members} ಅವರನ್ನು ಮೂಕಗೊಳಿಸಲೇಬೇಕು ಅನ್ತ ನಿಮಗೆ ಖಚಿತವಿದ್ದರೆ, ಕಾರಣದ ಮೊದಲು `--ಪ್ರತ್ಯಾದೇಶ` ಬಳಸಿ.\n"
+"ಕೆಲವೊಮ್ಮೆ ಯಾರೋ {fool} ನಿಯಾಮಕರು `ನಿರ್ಮೂಕ` ಆದೇಶ ಬಳಸದೆ ತಾವೇ ನಿರ್ಮೂಕಗೊಳಿಸಿರಬಹುದು."
+
+#: mute.py:169
+msgid "Muted the motormouth!"
+msgstr "ವಟವಟ ಮಾಡುವವನ ಬಾಯಿ ಮುಚ್ಚಿಸಿದೆ!"
+
+#: mute.py:170
+msgid "{member} needs to shut up and relax!"
+msgstr "{member} ಅವರು ಸ್ವಲ್ಪ ಸುಮ್ಮನಿದ್ದು ವಿಶ್ರಾನ್ತಿ ತೆಗೆದುಕೊಳ್ಳಲಿ!"
+
+#: mute.py:173
+msgid "Muted the motormouths!"
+msgstr "ವಟವಟ ಮಾಡುವವರ ಬಾಯಿ ಮುಚ್ಚಿಸಿದೆ!"
+
+#: mute.py:174
+msgid "{members} need to shut up and relax!"
+msgstr "{members} ಅವರು ಸ್ವಲ್ಪ ಸುಮ್ಮನಿದ್ದು ವಿಶ್ರಾನ್ತಿ ತೆಗೆದುಕೊಳ್ಳಲಿ!"
+
+#: mute.py:179 mute.py:182
+msgid "Reason:"
+msgstr "ಕಾರಣ :"
+
+#: mute.py:185
+msgid "Muted"
+msgstr "ಮೂಕಗೊಳಿಸಲಾಯಿತು"

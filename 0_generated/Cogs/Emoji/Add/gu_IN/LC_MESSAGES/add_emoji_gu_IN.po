@@ -1,0 +1,100 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-11-09 18:56+0530\n"
+"PO-Revision-Date: 2026-12-05 18:12+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: add_emoji.py:97
+msgid "Assuming a static emoji."
+msgstr "સ્થિર ઇમોજી માની લઉં છું."
+
+#: add_emoji.py:102
+msgid "I cannot add more emojis since server's emoji slots are full."
+msgstr "સઙ્ઘમાં ઇમોજીનાં બધાં સ્થાન ભરાઈ ગયાં છે, એટલે હું વધુ ઇમોજી ઉમેરી શકતો નથી."
+
+#: add_emoji.py:118
+msgid "This is a default emoji. Why even bother?"
+msgstr "આ તો સામાન્ય ઇમોજી છે. આટલી માથાકૂટ કેમ?"
+
+#: add_emoji.py:139
+msgid "Using the first attachment."
+msgstr "પહેલી સઞ્ચિકા વાપરું છું."
+
+#: add_emoji.py:144
+msgid ""
+"File size > 256 kiB!\n"
+"Emoji assets can't be larger!"
+msgstr ""
+"આપેલી સઞ્ચિકા ૨૫૬ kiB કરતાં મોટી છે.\n"
+"ઇમોજીની સઞ્ચિકા ૨૫૬ kiB કરતાં મોટી ન ચાલે!"
+
+#: add_emoji.py:158 add_emoji.py:196 add_emoji.py:203
+msgid "Invalid image file!"
+msgstr "અમાન્ય છબી / સઞ્ચિકા!"
+
+#: add_emoji.py:159 add_emoji.py:197
+msgid "Static emoji filetype must be JPEG/PNG!"
+msgstr "સ્થિર ઇમોજીની સઞ્ચિકા માત્ર JPEG/JPG કે PNG જ હોવી જોઈએ!"
+
+#: add_emoji.py:160 add_emoji.py:204
+msgid "Animated emoji filetype must be GIF!"
+msgstr "ગતિમાન ઇમોજીની સઞ્ચિકા માત્ર GIF જ હોવી જોઈએ!"
+
+#: add_emoji.py:161
+msgid "This file is: {type}"
+msgstr "આ સઞ્ચિકાનો પ્રકાર: {type}"
+
+#: add_emoji.py:223
+msgid "Invalid image file! If truncated, make sure size < 256kiB."
+msgstr "અમાન્ય છબી / સઞ્ચિકા! જો સઞ્ચિકા કપાઈ ગઈ હોય, તો ૨૫૬ kiB કરતાં નાની સઞ્ચિકા લઈને ફરીથી પ્રયાસ કરો."
+
+#: add_emoji.py:224
+msgid "Error:"
+msgstr "ત્રુટિ :"
+
+#: add_emoji.py:254
+msgid "Timed out! I'm probably ratelimited here."
+msgstr "ઘણી વાર લાગી ગઈ! કદાચ અહીં મારા પર દર-સીમા લાગી છે."
+
+#: add_emoji.py:255
+msgid "Maybe 50/h. Blame Discord."
+msgstr "દર-સીમા બદલાતી રહે છે, પણ મોટે ભાગે કલાકના ૫૦ ઇમોજીની હોય છે. આવી કડક દર-સીમાઓ માટે ડિસ્કૉર્ડને દોષ આપો."
+
+#: add_emoji.py:259
+msgid "An error occurred. Try again. (Forbidden 403)"
+msgstr "કોઈ ત્રુટિ આવી. કૃપા કરીને ફરીથી પ્રયાસ કરો. (નિષિદ્ધ ૪૦૩)"
+
+#: add_emoji.py:262
+msgid "An error occurred. Try again. (Code {code})"
+msgstr "કોઈ ત્રુટિ આવી. કૃપા કરીને ફરીથી પ્રયાસ કરો. (કૂટસઙ્કેત {code})"
+
+#: add_emoji.py:265
+msgid "Slots are full."
+msgstr "સઙ્ઘમાં ઇમોજીનાં બધાં સ્થાન ભરાઈ ગયાં છે."
+
+#: add_emoji.py:267
+msgid "Check this link for more info on code."
+msgstr "કૂટસઙ્કેત વિશે વધુ જાણવા આ કડી જુઓ."
+
+#: add_emoji.py:272
+msgid "New emoji added!"
+msgstr "નવું ઇમોજી ઉમેરાયું!"
+
+#: add_emoji.py:274
+msgid "Added"
+msgstr "ઉમેરાયું"

@@ -1,0 +1,39 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-05 18:17+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: text_commands.py:36
+msgid "Please use slash commands!"
+msgstr "ದಯವಿಟ್ಟು ಸ್ಲ್ಯಾಶ್ ಆದೇಶಗಳನ್ನು ಬಳಸಿ!"
+
+#: text_commands.py:38
+#, python-brace-format
+msgid "Text commands are forbidden. Use `/aa {command}` or {mention} {command}."
+msgstr ""
+"ಡಿಸ್ಕಾರ್ಡಿನ ನೀತಿ ಈಗ (`@@`, `आ.` ಅಥವಾ `ಆ.` ಇರುವ) ಪಠ್ಯ ಆದೇಶಗಳನ್ನು ನಿಷೇಧಿಸಿದೆ.\n"
+"\n"
+"ಆದೇಶಗಳನ್ನು ಮೊದಲಿನ ಹಾಗೆಯೇ ಬರೆಯಿರಿ, ಆದರೆ ಯಾವುದಾದರೂ ಸ್ಲ್ಯಾಶ್ ಆದೇಶದ ಒಳಗೆ, ಅಥವಾ ನನ್ನನ್ನು ಉಲ್ಲೇಖಿಸಿ:\n"
+"- `/ಆ {command}` (ಅಥವಾ `/aa`, `/aaptaha`, `/आ`, `/आप्तः`)\n"
+"- `/ಆ ಸಹಾಯ` (ಅಥವಾ `/help`, `/aa help`, `/सहायता`)\n"
+"- {mention} {command}\n"
+"\n"
+"`/ಆ` ಯಾವಾಗಲೂ ಕನ್ನಡದಲ್ಲಿ, ಹಿನ್ದಿ ಹೆಸರಿನ ಆದೇಶಗಳು ಯಾವಾಗಲೂ ಹಿನ್ದಿಯಲ್ಲಿ ಉತ್ತರಿಸುತ್ತವೆ. ಉಪನಾಮಗಳು, ಮಾನಗಳು, ಉಳಿದದ್ದೆಲ್ಲ ಮೊದಲಿನ ಹಾಗೆಯೇ ನಡೆಯುತ್ತವೆ, ಉದಾಹರಣೆಗೆ `/ಆ ಹಣ` ಅಥವಾ `/ಆ ಸಹಾಯ ಸ್ಪನ್ದ`. ಉಪಸರ್ಗಗಳೂ ನಡೆಯುತ್ತವೆ, ಉದಾಹರಣೆಗೆ `/aa @@{command}`, ಹಾಗಾಗಿ ಹಳೆಯ ಆದೇಶಗಳನ್ನು ಅಣ್ಟಿಸಿದರೂ ನಡೆಯುತ್ತವೆ.\n"
+"\n"
+"ಹೀಗೆ ಆದೇಶ ಬರೆಯುವುದರಿನ್ದ ನಿಮಗೆ ಗೊತ್ತಿರುವ ಕಮಾಣ್ಡ್ ಲೈನ್ ಶೈಲಿ ಉಳಿಯುತ್ತದೆ. ಆದೇಶ ಗೊತ್ತಿದ್ದರೆ, ಸ್ಲ್ಯಾಶ್ ಆದೇಶಗಳ ಆಯ್ಕೆಗಳನ್ನು ಕ್ಲಿಕ್ ಮಾಡುತ್ತಾ ಹೋಗುವುದಕ್ಕಿನ್ತ ಇದೇ ವೇಗ. ನಿಮ್ಮ ಸ್ಲ್ಯಾಶ್ ಆದೇಶಗಳ ಪಟ್ಟಿಯೂ ಚಿಕ್ಕದಾಗಿರುತ್ತದೆ."

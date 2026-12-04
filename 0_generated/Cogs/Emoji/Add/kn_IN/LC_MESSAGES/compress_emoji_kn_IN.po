@@ -1,0 +1,36 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-11-09 18:56+0530\n"
+"PO-Revision-Date: 2026-12-05 18:17+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: compress_emoji.py:58
+msgid "You used `--static` instead of `--animated`!"
+msgstr "ನೀವು `--ಚಲಿತ` ಬದಲು `--ಸ್ಥಿರ` ಬಳಸಿದ್ದೀರಿ!"
+
+#: compress_emoji.py:60
+msgid "You used `--animated` instead of `--static`!"
+msgstr "ನೀವು `--ಸ್ಥಿರ` ಬದಲು `--ಚಲಿತ` ಬಳಸಿದ್ದೀರಿ!"
+
+#: compress_emoji.py:62
+msgid "Discord sent > 256 kiB, and compression failed."
+msgstr "ಡಿಸ್ಕಾರ್ಡ್ ಕಳುಹಿಸಿದ ಕಡತ ೨೫೬ kiB ಗಿನ್ತ ದೊಡ್ಡದಿತ್ತು. ಅದನ್ನು ಚಿಕ್ಕದು ಮಾಡಲು ಪ್ರಯತ್ನಿಸಿದೆ, ಆದರೆ ಆಗಲಿಲ್ಲ."
+
+#: compress_emoji.py:68
+msgid "Discord sent > 256 kiB. tried compressing lightly in vain."
+msgstr "ಡಿಸ್ಕಾರ್ಡ್ ಕಳುಹಿಸಿದ ಕಡತ ೨೫೬ kiB ಗಿನ್ತ ದೊಡ್ಡದಿತ್ತು. ಅದನ್ನು ಸ್ವಲ್ಪ ಚಿಕ್ಕದು ಮಾಡಿದೆ, ಆದರೂ ಅದು ೨೫೬ kiB ಗಿನ್ತ ದೊಡ್ಡದಾಗಿಯೇ ಉಳಿಯಿತು."

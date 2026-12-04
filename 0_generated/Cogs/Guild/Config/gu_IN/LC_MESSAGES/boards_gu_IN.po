@@ -1,0 +1,100 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-05 18:13+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: boards.py:51
+msgid "Not set."
+msgstr "નક્કી નથી."
+
+#: boards.py:60 boards.py:73
+msgid "Not set properly."
+msgstr "ઠીક રીતે નક્કી નથી."
+
+#: boards.py:77
+#, python-brace-format
+msgid "{number} {emoji} within {minutes} min: delete, send in {channel}."
+msgstr "કોઈ સન્દેશ મોકલાયાની {minutes} મિનિટની અન્દર તેના પર {number} {emoji} પ્રતિક્રિયાઓ આવે, તો તે હટાવીને {channel}માં મોકલાશે."
+
+#: boards.py:80
+#, python-brace-format
+msgid "{number} {emoji} reactions on a message will send it in {channel}."
+msgstr "કોઈ સન્દેશ પર {number} {emoji} પ્રતિક્રિયાઓ આવે, તો તે {channel}માં મોકલાશે."
+
+#: boards.py:101
+msgid "React with this server's custom emoji for deletboard, in 15s."
+msgstr "આ સન્દેશ પર __આ સઙ્ઘના પોતાના કોઈ ઇમોજી__ (જેના સુધી હું પહોંચી શકું) વડે પ્રતિક્રિયા આપો, જેનાથી વિલુપ્તપટ્ટ ચાલશે. તમારી પાસે ૧૫ સૅકણ્ડ છે."
+
+#: boards.py:104
+msgid "React with an emoji for anyboard, in 15s."
+msgstr "આ સન્દેશ પર કોઈ ઇમોજી (જેમ કે ⭐, કે __આ સઙ્ઘનું પોતાનું કોઈ ઇમોજી__ જેના સુધી હું પહોંચી શકું) વડે પ્રતિક્રિયા આપો, જેનાથી કંઈપટ્ટ ચાલશે. તમારી પાસે ૧૫ સૅકણ્ડ છે."
+
+#: boards.py:127
+msgid "Slomo can't even react."
+msgstr "અરે કાચબા, એક પ્રતિક્રિયા પણ ન આપી શક્યો."
+
+#: boards.py:144
+msgid "This emoji is already used by deletboard."
+msgstr "આ ઇમોજી પહેલેથી વિલુપ્તપટ્ટમાં વપરાય છે."
+
+#: boards.py:146
+msgid "This emoji is already used by anyboard."
+msgstr "આ ઇમોજી પહેલેથી કંઈપટ્ટમાં વપરાય છે."
+
+#: boards.py:166
+#, python-brace-format
+msgid "Number of reactions for deletboard (within {minutes} min), in 30s?"
+msgstr "કોઈ સન્દેશ મોકલાયાની {minutes} મિનિટની અન્દર કેટલી પ્રતિક્રિયાઓ આવે તો વિલુપ્તપટ્ટ ચાલે, એ સઙ્ખ્યા લખો. તમારી પાસે ૩૦ સૅકણ્ડ છે."
+
+#: boards.py:170
+msgid "Number of reactions for anyboard, in 30s?"
+msgstr "કેટલી પ્રતિક્રિયાઓ આવે તો કંઈપટ્ટ ચાલે, એ સઙ્ખ્યા લખો. તમારી પાસે ૩૦ સૅકણ્ડ છે."
+
+#: boards.py:176
+msgid "Number of reactions"
+msgstr "પ્રતિક્રિયાઓની સઙ્ખ્યા"
+
+#: boards.py:178
+msgid "Slomo can't even send numbers."
+msgstr "અરે કાચબા, એક સઙ્ખ્યા પણ ન મોકલી શક્યો."
+
+#: boards.py:187
+#, python-brace-format
+msgid "`{number}` is not a number of reactions."
+msgstr "`{number}` પ્રતિક્રિયાઓની સઙ્ખ્યા નથી."
+
+#: boards.py:207
+msgid "Pick the deletboard channel, in 20s."
+msgstr "એ ચૅનલ પસન્દ કરો જ્યાં હટાવેલા સન્દેશ મોકલાશે, એટલે કે જે ચૅનલ વિલુપ્ત__પટ્ટ__નું કામ કરશે. ધ્યાન રાખો કે એ ચૅનલ સુધી હું પહોંચી શકું. તમારી પાસે ૨૦ સૅકણ્ડ છે."
+
+#: boards.py:209
+msgid "Pick the anyboard channel, in 20s."
+msgstr "એ ચૅનલ પસન્દ કરો જ્યાં સન્દેશ મોકલાશે, એટલે કે જે ચૅનલ કંઈ__પટ્ટ__નું કામ કરશે. ધ્યાન રાખો કે એ ચૅનલ સુધી હું પહોંચી શકું. તમારી પાસે ૨૦ સૅકણ્ડ છે."
+
+#: boards.py:213
+msgid "Slomo can't even pick a channel."
+msgstr "અરે કાચબા, એક ચૅનલ પણ પસન્દ ન કરી શક્યો."
+
+#: boards.py:241
+msgid "This was unexpected... Please report in the meta server!"
+msgstr "આ તો અણધાર્યું હતું... કૃપા કરીને વિચારસ્થળમાં જણાવો!"
+
+#: boards.py:270
+msgid "Error in database! Reinvite or use `recreate_db`."
+msgstr "દત્તાંશનિધિમાં ત્રુટિ! મને ફરીથી બોલાવો, કે `પુનરાદાન` ચલાવો."

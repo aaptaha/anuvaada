@@ -1,0 +1,49 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-05 18:18+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: debate.py:28
+msgid "Pick the debate moderators' role, in 20s."
+msgstr "ತರ್ಕ ನಿಯಾಮಕರ ಭೂಮಿಕೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಈ ಭೂಮಿಕೆ ಇರುವವರಿಗೆ ಪ್ರತಿ ಸಲ ತರ್ಕ ನಿಯಮನ ಮಾಡಲು ಕೇಳುತ್ತೇನೆ. ತರ್ಕ ಆರಮ್ಭವಾಗಲು ಒಬ್ಬ ನಿಯಾಮಕ ಇರಲೇಬೇಕು. ಭೂಮಿಕೆ ಆಯ್ಕೆಮಾಡಲು ನಿಮಗೆ ೨೦ ಸೆಕೆಣ್ಡು ಇದೆ."
+
+#: debate.py:31
+msgid "Slomo can't even pick a role."
+msgstr "ಏ ಆಮೆ, ಒನ್ದು ಭೂಮಿಕೆಯನ್ನೂ ಆಯ್ಕೆಮಾಡೋಕಾಗಲಿಲ್ಲ."
+
+#: debate.py:39
+msgid "Pick the channel where the debates would be held. You have 20 seconds."
+msgstr "ತರ್ಕಗಳು ನಡೆಯಬೇಕಾದ ಚಾನೆಲನ್ನು ಆಯ್ಕೆಮಾಡಿ. ನಿಮಗೆ ೨೦ ಸೆಕೆಣ್ಡುಗಳಿವೆ."
+
+#: debate.py:43
+msgid "Slomo can't even pick a channel."
+msgstr "ಏ ಆಮೆ, ಒನ್ದು ಚಾನೆಲನ್ನೂ ಆಯ್ಕೆಮಾಡೋಕಾಗಲಿಲ್ಲ."
+
+#: debate.py:62 debate.py:68 debate.py:117
+msgid "Error modifying settings... Please use `/aa refresh_db`."
+msgstr "ವಿನ್ಯಾಸ ಬದಲಿಸುವಾಗ ದೋಷ ಆಯಿತು... ದಯವಿಟ್ಟು `/ಆ ಪುನರಾದಾನ` ಬಳಸಿ."
+
+#: debate.py:77
+#, python-brace-format
+msgid "Done! Check my perms in {channel}:"
+msgstr "ವಿನ್ಯಾಸ ಮುಗಿಯಿತು! ತರ್ಕಗಳನ್ನು ಸರಿಯಾಗಿ ನಡೆಸಲು ಬೇಕಾಗಿರುವುದರಿನ್ದ, ದಯವಿಟ್ಟು {channel} ಚಾನೆಲಿನಲ್ಲಿ ನನಗೆ ಈ ಅಧಿಕಾರಗಳಿವೆಯಾ ನೋಡಿ:"
+
+#: debate.py:97
+msgid "Debate is now enabled!"
+msgstr "ತರ್ಕ ಈಗ ಸಕ್ಷಮವಾಗಿದೆ!"

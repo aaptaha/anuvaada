@@ -1,0 +1,100 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-04 10:47+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: English\n"
+"Language: en_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: boards.py:51
+msgid "Not set."
+msgstr "Not set."
+
+#: boards.py:60 boards.py:73
+msgid "Not set properly."
+msgstr "Not set properly."
+
+#: boards.py:77
+#, python-brace-format
+msgid "{number} {emoji} within {minutes} min: delete, send in {channel}."
+msgstr "{number} {emoji} reactions on a message within {minutes} minutes of it being sent will delete it and send in {channel}."
+
+#: boards.py:80
+#, python-brace-format
+msgid "{number} {emoji} reactions on a message will send it in {channel}."
+msgstr "{number} {emoji} reactions on a message will send it in {channel}."
+
+#: boards.py:101
+msgid "React with this server's custom emoji for deletboard, in 15s."
+msgstr "React on this message with a __custom emoji from this server__ (which I have access to) which should trigger deletboard. You have 15 seconds."
+
+#: boards.py:104
+msgid "React with an emoji for anyboard, in 15s."
+msgstr "React on this message with an emoji (like ⭐, or a __custom emoji from this server__ which I have access to) which should trigger anyboard. You have 15 seconds."
+
+#: boards.py:127
+msgid "Slomo can't even react."
+msgstr "Slomo can't even react."
+
+#: boards.py:144
+msgid "This emoji is already used by deletboard."
+msgstr "This emoji is already used by deletboard."
+
+#: boards.py:146
+msgid "This emoji is already used by anyboard."
+msgstr "This emoji is already used by anyboard."
+
+#: boards.py:166
+#, python-brace-format
+msgid "Number of reactions for deletboard (within {minutes} min), in 30s?"
+msgstr "Enter the number of reactions which will trigger deletboard on a message within {minutes} minutes of it being sent. You have 30 seconds."
+
+#: boards.py:170
+msgid "Number of reactions for anyboard, in 30s?"
+msgstr "Enter the number of reactions which will trigger anyboard. You have 30 seconds."
+
+#: boards.py:176
+msgid "Number of reactions"
+msgstr "Number of reactions"
+
+#: boards.py:178
+msgid "Slomo can't even send numbers."
+msgstr "Slomo can't even send numbers."
+
+#: boards.py:187
+#, python-brace-format
+msgid "`{number}` is not a number of reactions."
+msgstr "`{number}` is not a number of reactions."
+
+#: boards.py:207
+msgid "Pick the deletboard channel, in 20s."
+msgstr "Pick the channel where deleted messages would be sent. That is, the channel which will serve as delet__board__. Make sure that I have access to that channel. You have 20 seconds."
+
+#: boards.py:209
+msgid "Pick the anyboard channel, in 20s."
+msgstr "Pick the channel where messages would be sent. That is, the channel which will serve as any__board__. Make sure that I have access to that channel. You have 20 seconds."
+
+#: boards.py:213
+msgid "Slomo can't even pick a channel."
+msgstr "Slomo can't even pick a channel."
+
+#: boards.py:241
+msgid "This was unexpected... Please report in the meta server!"
+msgstr "This was unexpected... Please report in the meta server!"
+
+#: boards.py:270
+msgid "Error in database! Reinvite or use `recreate_db`."
+msgstr "Error in database! Reinvite or use `recreate_db`."

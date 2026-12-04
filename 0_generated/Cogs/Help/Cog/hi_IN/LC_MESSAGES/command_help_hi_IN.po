@@ -1,0 +1,41 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-04 12:24+0530\n"
+"PO-Revision-Date: 2026-12-05 18:16+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Hindi\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: command_help.py:15
+#, python-brace-format
+msgid "Command: {command}"
+msgstr "आदेश: {command}"
+
+#: command_help.py:24
+msgid "Aliases"
+msgstr "उपनाम"
+
+#: command_help.py:24
+msgid "Alias"
+msgstr "उपनाम"
+
+#: command_help.py:32
+msgid "Note"
+msgstr "ध्यान दें"
+
+#: command_help.py:33
+msgid "--help shows help, put in quotes/codeblock for text"
+msgstr "पाठ में कहीं भी `--सहायता` या `--help` होने पर उसके स्थान पर यही सहायता दिखेगी, यदि वह उद्धरण चिह्नों या `` ` `` के बीच लिखे पाठ में न हो।"

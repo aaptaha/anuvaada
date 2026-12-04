@@ -1,0 +1,80 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-04 10:47+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: English\n"
+"Language: en_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: welcome.py:75
+msgid "Where to `welcome` users, dimwit?"
+msgstr ""
+"Where should I `welcome` users, dimwit?\n"
+"I guess this was one of those dense moments of your's."
+
+#: welcome.py:81
+msgid "Okay, I will no longer send welcome messages."
+msgstr "Okay, I will no longer send welcome messages."
+
+#: welcome.py:84
+msgid "It's already off, dimwit."
+msgstr ""
+"It's already off, dimwit.\n"
+"Why don't you try brain exercises?"
+
+#: welcome.py:90
+msgid "Can't send nothing as welcome message!"
+msgstr ""
+"I cannot send nothing as welcome message!\n"
+"Why even bother me if you want that?"
+
+#: welcome.py:95
+msgid "Uploads not supported, use URLs."
+msgstr ""
+"Uploaded images are currently not supported!\n"
+"Use URLs to use images in the embed."
+
+#: welcome.py:102
+msgid "Dimwit mod, I need `send messages` permission in that channel!"
+msgstr "Dimwit mod, I need `send messages` permission in that channel!"
+
+#: welcome.py:108
+msgid "Dimwit mod, I need `embed links` permission in that channel!"
+msgstr "Dimwit mod, I need `embed links` permission in that channel!"
+
+#: welcome.py:114
+msgid "Dimwit mod, I need `attach files` permission in that channel!"
+msgstr "Dimwit mod, I need `attach files` permission in that channel!"
+
+#: welcome.py:130
+msgid "Error parsing. Test with `/aa say` first."
+msgstr ""
+"Huh, an error occurred while parsing the input.\n"
+"__Test using `/aa say` first!__"
+
+#: welcome.py:144
+msgid "Okay, not setting welcome message. Test embeds with `/aa say`."
+msgstr "Okay, not setting welcome message. Test embeds with `/aa say`."
+
+#: welcome.py:150
+msgid "Is the embed above fine? Press No on errors. 20s."
+msgstr ""
+"Is the above embed acceptable? (Note that {} won't show up in real messages on welcome.)\n"
+"Press No if an error had occurred. You have 20 seconds."
+
+#: welcome.py:174
+msgid "Done!"
+msgstr "Done!"

@@ -1,0 +1,68 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-02 17:34+0530\n"
+"PO-Revision-Date: 2026-12-05 18:17+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: slash_dispatcher.py:109
+msgid "Please provide a command, e.g. `help`."
+msgstr "ದಯವಿಟ್ಟು ಯಾವುದಾದರೂ ಆದೇಶ ಕೊಡಿ, ಉದಾಹರಣೆಗೆ `ಸಹಾಯ`."
+
+#: slash_dispatcher.py:120
+msgid "Command could not be completed."
+msgstr "ಆದೇಶವನ್ನು ಪೂರ್ತಿ ಮಾಡಲು ಆಗಲಿಲ್ಲ."
+
+#: slash_dispatcher.py:142
+msgid "Run an Aaptaha command (e.g. help, daily, ping)."
+msgstr "ಯಾವುದಾದರೂ ಆಪ್ತಃ ಆದೇಶ ಚಲಾಯಿಸಿ (ಉದಾ: ಸಹಾಯ, ಪ್ರಾತಃ, ಸ್ಪನ್ದ)."
+
+#: slash_dispatcher.py:150
+msgid "cmd"
+msgstr ""
+
+#: slash_dispatcher.py:150
+msgid "file"
+msgstr ""
+
+#: slash_dispatcher.py:150
+msgid "file_2"
+msgstr ""
+
+#: slash_dispatcher.py:155
+msgid "Command and arguments (e.g. help ping, daily, आ.daily)."
+msgstr "ಆದೇಶ ಮತ್ತು ಅದರ ಮಾನಗಳು (ಉದಾ: ಸಹಾಯ ಸ್ಪನ್ದ, ಪ್ರಾತಃ, daily)."
+
+#: slash_dispatcher.py:156
+msgid "A file, for commands like say, add_emoji, or welcome."
+msgstr "ಕಡತ, ಹೇಳು, ಎಮೋಜಿ_ಸೇರಿಸು ಅಥವಾ ಸ್ವಾಗತ ಮುನ್ತಾದ ಆದೇಶಗಳಿಗೆ."
+
+#: slash_dispatcher.py:157
+msgid "A second file, for commands which use more than one."
+msgstr "ಎರಡನೇ ಕಡತ, ಒನ್ದಕ್ಕಿನ್ತ ಹೆಚ್ಚು ಕಡತ ಬಳಸುವ ಆದೇಶಗಳಿಗೆ."
+
+#: slash_dispatcher.py:172
+msgid "Show help for my commands."
+msgstr "ನನ್ನ ಆದೇಶಗಳ ಸಹಾಯ ನೋಡಿ."
+
+#: slash_dispatcher.py:177
+msgid "for_what"
+msgstr ""
+
+#: slash_dispatcher.py:178
+msgid "Command or category to get help for (e.g. daily)."
+msgstr "ಯಾವ ಆದೇಶ ಅಥವಾ ಶ್ರೇಣಿಯ ಸಹಾಯ ಬೇಕು (ಉದಾ: ಪ್ರಾತಃ)."

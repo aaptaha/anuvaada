@@ -1,0 +1,90 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-10-25 16:52+0530\n"
+"PO-Revision-Date: 2026-12-05 18:18+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: unmute.py:42
+msgid "{fool} mod, give `manage roles` perm."
+msgstr "{fool} ನಿಯಾಮಕ, ಮೊದಲು ನನಗೆ `ಭೂಮಿಕೆ ಪ್ರಬನ್ಧನೆ` ಅಧಿಕಾರ ಕೊಡು."
+
+#: unmute.py:70
+msgid "I have perm, but can't remove, as mute role is higher. Promote me."
+msgstr "ಭೂಮಿಕೆಗಳನ್ನು ನೋಡಿಕೊಳ್ಳುವ ಅನುಮತಿ ನನಗಿದ್ದರೂ, ಮೂಕ ಭೂಮಿಕೆ ಪದಾನುಕ್ರಮದಲ್ಲಿ ನನಗಿನ್ತ ಮೇಲಿದೆ, ಹಾಗಾಗಿ ಅದನ್ನು ತೆಗೆಯಲು ಆಗುವುದಿಲ್ಲ. ದಯವಿಟ್ಟು ನನಗೆ ಪದೋನ್ನತಿ ಕೊಡಿ."
+
+#: unmute.py:77
+msgid ""
+"You have perm, but can't remove, as mute role is higher. Ask for "
+"promotion."
+msgstr "ಭೂಮಿಕೆಗಳನ್ನು ನೋಡಿಕೊಳ್ಳುವ ಅನುಮತಿ ನಿಮಗಿದ್ದರೂ, ಮೂಕ ಭೂಮಿಕೆ ಪದಾನುಕ್ರಮದಲ್ಲಿ ನಿಮಗಿನ್ತ ಮೇಲಿದೆ, ಹಾಗಾಗಿ ನೀವು ಅದನ್ನು ತೆಗೆಯಲು ಆಗುವುದಿಲ್ಲ. ಪ್ರಶಾಸಕರ ಹತ್ರ ಪದೋನ್ನತಿ ಕೇಳಿ."
+
+#: unmute.py:105
+msgid "{member} is not muted by me!"
+msgstr "{member} ಅವರನ್ನು ನಾನು ಮೂಕಗೊಳಿಸಿಲ್ಲ!"
+
+#: unmute.py:108
+msgid "{members} are not muted by me!"
+msgstr "{members} ಅವರನ್ನು ನಾನು ಮೂಕಗೊಳಿಸಿಲ್ಲ!"
+
+#: unmute.py:112
+msgid "Perhaps you wanted to mute?"
+msgstr "ಬಹುಶಃ ನಿಮಗೆ ಮೂಕಗೊಳಿಸಬೇಕಿತ್ತಾ?"
+
+#: unmute.py:116
+msgid "{fool} mod changed roles for {members}. I'll overwrite."
+msgstr "ಯಾರೋ {fool} ನಿಯಾಮಕರು ತಾವೇ {members} ಅವರ ಭೂಮಿಕೆಗಳನ್ನು ಬದಲಿಸಿದ್ದಾರೆ. ಮೂಕಗೊಳಿಸುವ ಮೊದಲು ಇದ್ದ ಭೂಮಿಕೆಗಳನ್ನೇ ನಾನು ಮರಳಿ ಕೊಡುತ್ತೇನೆ."
+
+#: unmute.py:152
+msgid ""
+"I have perm, but can't unmute, as {member} had higher role earlier. "
+"Promote me."
+msgstr "ಭೂಮಿಕೆಗಳನ್ನು ನೋಡಿಕೊಳ್ಳುವ ಅನುಮತಿ ನನಗಿದ್ದರೂ, {member} ಅವರ ಒನ್ದು ಭೂಮಿಕೆ (ಮೂಕಗೊಳಿಸುವ ಮೊದಲು ಇದ್ದದ್ದು) ಈಗ ಪದಾನುಕ್ರಮದಲ್ಲಿ ನನಗಿನ್ತ ಮೇಲಿದೆ, ಹಾಗಾಗಿ ಅವರನ್ನು ನಿರ್ಮೂಕಗೊಳಿಸಲು ಆಗುವುದಿಲ್ಲ. ದಯವಿಟ್ಟು ನನಗೆ ಪದೋನ್ನತಿ ಕೊಡಿ."
+
+#: unmute.py:161
+msgid ""
+"You have perm, but can't unmute, as {member} had higher role earlier. Ask"
+" for promotion."
+msgstr "ಭೂಮಿಕೆಗಳನ್ನು ನೋಡಿಕೊಳ್ಳುವ ಅನುಮತಿ ನಿಮಗಿದ್ದರೂ, {member} ಅವರ ಒನ್ದು ಭೂಮಿಕೆ (ಮೂಕಗೊಳಿಸುವ ಮೊದಲು ಇದ್ದದ್ದು) ಈಗ ಪದಾನುಕ್ರಮದಲ್ಲಿ ನಿಮಗಿನ್ತ ಮೇಲಿದೆ, ಹಾಗಾಗಿ ನೀವು ಅವರನ್ನು ನಿರ್ಮೂಕಗೊಳಿಸಲು ಆಗುವುದಿಲ್ಲ. ಪ್ರಶಾಸಕರ ಹತ್ರ ಪದೋನ್ನತಿ ಕೇಳಿ."
+
+#: unmute.py:181
+msgid "All roles for {member} might be deleted, not unmuting."
+msgstr "ಮೂಕಗೊಳಿಸುವ ಮೊದಲು {member} ಅವರಿಗಿದ್ದ ಎಲ್ಲ ಭೂಮಿಕೆಗಳೂ ಬಹುಶಃ ಈಗ ಅಳಿಸಿಹೋಗಿವೆ, ಹಾಗಾಗಿ ಅವರನ್ನು ನಿರ್ಮೂಕಗೊಳಿಸುತ್ತಿಲ್ಲ."
+
+#: unmute.py:187
+msgid "Some roles for {member} might be deleted, skipping those."
+msgstr "ಮೂಕಗೊಳಿಸುವ ಮೊದಲು {member} ಅವರಿಗಿದ್ದ ಕೆಲವು ಭೂಮಿಕೆಗಳು ಬಹುಶಃ ಈಗ ಅಳಿಸಿಹೋಗಿವೆ, ಹಾಗಾಗಿ ಅವನ್ನು ಮರಳಿ ಕೊಡಲು ಪ್ರಯತ್ನಿಸುತ್ತಿಲ್ಲ."
+
+#: unmute.py:206
+msgid "Cannot unmute anyone!"
+msgstr "ಯಾರನ್ನೂ ನಿರ್ಮೂಕಗೊಳಿಸಲು ಆಗಲಿಲ್ಲ!"
+
+#: unmute.py:212
+msgid "Successfully unmuted!"
+msgstr "ನಿರ್ಮೂಕಗೊಳಿಸಿದೆ!"
+
+#: unmute.py:213
+msgid "{members} can now chill with us!"
+msgstr "{members} ಅವರು ಈಗ ನಮ್ಮ ಜೊತೆ ಮತ್ತೆ ಹರಟೆ ಹೊಡೆಯಬಹುದು!"
+
+#: unmute.py:217 unmute.py:220
+msgid "Reason:"
+msgstr "ಕಾರಣ :"
+
+#: unmute.py:224
+msgid "Unmuted"
+msgstr "ನಿರ್ಮೂಕಗೊಳಿಸಲಾಯಿತು"

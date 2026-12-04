@@ -1,0 +1,46 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-05 18:15+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Hindi\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: blacklist.py:42
+msgid "No whitelisted channels to blacklist."
+msgstr "किसी भी चैनल को अनुमति नही दी गई है। कृपया पहले चैनलों को अनुमति दें। यह आदेश अनुमति हटाने के लिए है।"
+
+#: blacklist.py:60
+#, python-brace-format
+msgid "{channel} was already blacklisted."
+msgstr "{channel} से अनुमति पहले ही हटाई जा चुकी थी।"
+
+#: blacklist.py:66
+#, python-brace-format
+msgid "{channel} was probably already blacklisted."
+msgstr "लगता है {channel} से अनुमति पहले ही हटाई जा चुकी थी। यदि नही, तो अब हटा दी गई होगी।"
+
+#: blacklist.py:77
+msgid "Blacklist successful!"
+msgstr "अनुमति हटा दी!"
+
+#: blacklist.py:79
+#, python-brace-format
+msgid "Blacklisted {channels}. Commands won't run in them."
+msgstr ""
+"{channels} से अनुमति हटा दी।\n"
+"\n"
+"अब (नियमन श्रेणी को छोड़कर) कोई भी आदेश उन चैनलों में नही चलेगा।"

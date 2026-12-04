@@ -1,0 +1,49 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-05 18:18+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: get_arena.py:24
+msgid "Error getting debate config. Use `/aa refresh_db`."
+msgstr ""
+"ದತ್ತಾಂಶನಿಧಿಯಿನ್ದ ವಿನ್ಯಾಸದ ಮಾನಗಳನ್ನು ಪಡೆಯುವಾಗ ದೋಷ ಆಯಿತು! :(\n"
+"ದಯವಿಟ್ಟು `/ಆ ಪುನರಾದಾನ` ಬಳಸಿ, ನನ್ತರ `/ಆ ವಿನ್ಯಾಸ` ಮೂಲಕ ತರ್ಕದ ವಿನ್ಯಾಸ ಮತ್ತೆ ಮಾಡಿ.\n"
+"ಹೀಗಾಗಬಾರದಿತ್ತು ಅನ್ನಿಸಿದರೆ, ದಯವಿಟ್ಟು ವಿಚಾರಸ್ಥಳದಲ್ಲಿ ತಿಳಿಸಿ!"
+
+#: get_arena.py:49
+msgid "Set up debate with `/aa config` first!"
+msgstr "ಸಙ್ಘ ಪ್ರಬನ್ಧಕರು ಮೊದಲು `/ಆ ವಿನ್ಯಾಸ` ಮೂಲಕ ತರ್ಕದ ವಿನ್ಯಾಸ ಮಾಡಬೇಕು!"
+
+#: get_arena.py:61
+#, python-brace-format
+msgid "Cannot find debate moderator role with ID `{id}`. Please reconfigure."
+msgstr "`{id}` ಪರಿಚಯಾಙ್ಕದ ತರ್ಕ ನಿಯಾಮಕ ಭೂಮಿಕೆ ಸಿಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ವಿನ್ಯಾಸ ಮಾಡಿ."
+
+#: get_arena.py:70
+#, python-brace-format
+msgid "Cannot find debate text channel with ID `{id}`. Please reconfigure."
+msgstr "`{id}` ಪರಿಚಯಾಙ್ಕದ ತರ್ಕ ಚಾನೆಲ್ ಸಿಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ವಿನ್ಯಾಸ ಮಾಡಿ."
+
+#: get_arena.py:94
+#, python-brace-format
+msgid "Fix my perms in {channel}:"
+msgstr ""
+"ದಯವಿಟ್ಟು ಮೊದಲು ನಿಮ್ಮ ಮೂರ್ಖ ಸಙ್ಘ ಪ್ರಬನ್ಧಕರಿಗೆ ಅಧಿಕಾರ ಸರಿಪಡಿಸಲು ಹೇಳಿ.\n"
+"\n"
+"{channel} ಚಾನೆಲಿನಲ್ಲಿ ನನಗೆ ಈ ಅಧಿಕಾರಗಳು ಬೇಕು:"

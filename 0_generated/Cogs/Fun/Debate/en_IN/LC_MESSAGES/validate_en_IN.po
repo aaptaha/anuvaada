@@ -1,0 +1,49 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-04 10:47+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: English\n"
+"Language: en_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: validate.py:27
+msgid "I need `manage roles` to manage the debate."
+msgstr "Please request your dumb server moderators to give me `manage roles` permission, so that I can manage the debate."
+
+#: validate.py:31
+msgid "Ping other members to debate with."
+msgstr "Boi, if you wanna debate with yourself, you should as well log off Discord. Otherwise, please ping some other members with whom you can debate with."
+
+#: validate.py:36
+msgid "Yeah no, I'm not gonna waste time debating with you."
+msgstr "Yeah no, I'm not gonna waste time debating with you."
+
+#: validate.py:38
+msgid "Why do you want to debate with bots? Get a life!"
+msgstr "Why do you want to debate with bots? Get a life!"
+
+#: validate.py:43
+msgid "Promote me above the mentioned non-admins."
+msgstr ""
+"My role needs to be above all the mentioned non-admin members to conduct a debate, as permissions have to be managed during the course of the debate.\n"
+"\n"
+"Kindly promote me!"
+
+#: validate.py:47
+msgid "Give the topic of the debate."
+msgstr ""
+"Oye, you need to provide the topic on which you will debate.\n"
+"What type of an intellectual are you?"

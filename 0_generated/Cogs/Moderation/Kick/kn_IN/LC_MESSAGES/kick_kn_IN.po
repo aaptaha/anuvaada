@@ -1,0 +1,80 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-10-25 16:51+0530\n"
+"PO-Revision-Date: 2026-12-05 18:18+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: kick.py:37
+msgid "{fool} mod, give `kick members` perm."
+msgstr "{fool} ನಿಯಾಮಕ, ಮೊದಲು ನನಗೆ `ಸದಸ್ಯರನ್ನು ಹೊರಹಾಕುವ` ಅಧಿಕಾರ ಕೊಡು."
+
+#: kick.py:55
+msgid ""
+"You have been kicked from {guild} for:\n"
+"{reason}"
+msgstr ""
+"ಈ ಕಾರಣಕ್ಕಾಗಿ ನಿಮ್ಮನ್ನು {guild} ಸಙ್ಘದಿನ್ದ ಹೊರಹಾಕಲಾಗಿದೆ:\n"
+"{reason}"
+
+#: kick.py:72
+msgid "{fool}, why take away kick perm from me?"
+msgstr "{fool}, ಸದಸ್ಯರನ್ನು ಹೊರಹಾಕು ಅನ್ತ ಹೇಳಿ ಈಗ ಆ ಅಧಿಕಾರವನ್ನೇ ಯಾಕೆ ಕಿತ್ಕೊಳ್ತಿದ್ದೀಯ?"
+
+#: kick.py:77
+msgid "Kicking failed. Please report in the Meta server!"
+msgstr "ಹೊರಹಾಕಲು ಆಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ವಿಚಾರಸ್ಥಳದಲ್ಲಿ ತಿಳಿಸಿ!"
+
+#: kick.py:92
+msgid "Kicked successfully!"
+msgstr "ಹೊರಹಾಕಿದೆ!"
+
+#: kick.py:93
+msgid "Kicked"
+msgstr "ಹೊರಹಾಕಲಾಯಿತು"
+
+#: kick.py:101
+msgid "Kicked users:"
+msgstr "ಹೊರಹಾಕಿದ ಬಳಕೆದಾರರು :"
+
+#: kick.py:102
+msgid "Kicked user IDs:"
+msgstr "ಹೊರಹಾಕಿದ ಪರಿಚಯಾಙ್ಕಗಳು :"
+
+#: kick.py:109
+msgid "Too many people kicked!"
+msgstr "ತುಮ್ಬಾ ಜನರನ್ನು ಹೊರಹಾಕಿದೆ!"
+
+#: kick.py:111
+msgid "Users"
+msgstr "ಬಳಕೆದಾರರು"
+
+#: kick.py:111
+msgid "User"
+msgstr "ಬಳಕೆದಾರ"
+
+#: kick.py:114
+msgid "IDs"
+msgstr "ಪರಿಚಯಾಙ್ಕಗಳು"
+
+#: kick.py:114
+msgid "ID"
+msgstr "ಪರಿಚಯಾಙ್ಕ"
+
+#: kick.py:117
+msgid "Reason"
+msgstr "ಕಾರಣ"

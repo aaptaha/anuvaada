@@ -1,0 +1,39 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-04 10:47+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: English\n"
+"Language: en_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: text_commands.py:36
+msgid "Please use slash commands!"
+msgstr "Please use slash commands!"
+
+#: text_commands.py:38
+#, python-brace-format
+msgid "Text commands are forbidden. Use `/aa {command}` or {mention} {command}."
+msgstr ""
+"Discord's policy now forbids text commands (with `@@` or `आ.`).\n"
+"\n"
+"Type commands just like before, but inside a slash command, or after pinging me:\n"
+"- `/aa {command}` (or `/aaptaha`, `/आ`, `/आप्तः`)\n"
+"- `/help` (or `/aa help`, `/सहायता`, `/आ सहायता`)\n"
+"- {mention} {command}\n"
+"\n"
+"The Hindi ones always reply in Hindi. Aliases, arguments, and everything else work the same as before, like `/aa bal` or `/aa help ping`. Even the prefixes work, like `/aa @@{command}`, so pasting old commands works too.\n"
+"\n"
+"Typing commands this way keeps the command line style you know, which is faster once you know a command than clicking through slash command options. It also keeps your slash command list short."

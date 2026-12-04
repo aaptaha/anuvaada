@@ -1,0 +1,36 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-10-25 18:37+0530\n"
+"PO-Revision-Date: 2026-12-05 18:14+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: validation.py:44
+msgid "Are you trigger-happy?"
+msgstr "આટલો આક્રમક કેમ છે?"
+
+#: validation.py:66
+msgid "Pass ownership to someone else, {fool}."
+msgstr "{fool}, સઙ્ઘનું સ્વામિત્વ બીજા કોઈને સોંપી દે."
+
+#: validation.py:136
+msgid "No reason... Why? Bad mod."
+msgstr "કારણ વિના... કેમ? બહુ ખરાબ નિયામક છે તું."
+
+#: validation.py:140
+msgid "No reason given."
+msgstr "કોઈ કારણ આપ્યું નથી."

@@ -8,13 +8,13 @@ msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
 "POT-Creation-Date: 2021-10-23 19:07+0530\n"
-"PO-Revision-Date: 2021-10-25 19:01+0530\n"
+"PO-Revision-Date: 2026-12-05 19:33+0530\n"
 "Language-Team: Hindi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.9.1\n"
-"X-Generator: Poedit 3.0\n"
+"X-Generator: Poedit 3.10\n"
 "Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
 "Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 "Language: hi_IN\n"
@@ -33,33 +33,33 @@ msgid ""
 "Why do you have the perms?"
 msgstr ""
 "कितने सन्देश मिटाने हैं?\n"
-"तुम्हारे पास यह निदेश उपयोग करने की अनुमति क्यों है?"
+"तुम्हारे पास यह आदेश चलाने की अनुमति क्यों है?"
 
 #: Purge/purge.py:78
 msgid "Avoid nuking. Use after 1000 msg purge."
 msgstr ""
 "प्रणाली उड़ाने से बचें।\n"
-"यदि आवश्यक हो, तो इस निदेश का पुनः उपयोग एक प्राथमिक १००० सन्देशों के निरसन *के बाद* करें।"
+"यदि आवश्यक हो, तो पहले १००० सन्देश मिटाने *के बाद* यह आदेश फिर से चलाएँ।"
 
 #: Purge/purge.py:154
 msgid "Purged succesfully!"
-msgstr "सफलतापूर्वक निरसन किया गया!"
+msgstr "सन्देश मिटा दिए!"
 
 #: Purge/purge.py:158
 msgid "Purged {deleted} msg."
-msgstr "{deleted} सन्देश को मिटाया गया।"
+msgstr "{deleted} सन्देश मिटा दिया।"
 
 #: Purge/purge.py:160
 msgid "Purged {deleted} msgs."
-msgstr "{deleted} सन्देशों को मिटाया गया।"
+msgstr "{deleted} सन्देश मिटा दिए।"
 
 #: Purge/purge.py:168
 msgid "Purged a total of {deleted} msg from {members}."
-msgstr "{members} के भेजे हुए कुल {deleted} सन्देश मिटाया गया।"
+msgstr "{members} का भेजा हुआ कुल {deleted} सन्देश मिटा दिया।"
 
 #: Purge/purge.py:170
 msgid "Purged a total of {deleted} msgs from {members}."
-msgstr "{members} के भेजे हुए कुल {deleted} सन्देशों को मिटाया गया।"
+msgstr "{members} के भेजे हुए कुल {deleted} सन्देश मिटा दिए।"
 
 #: Purge/purge.py:178
 msgid "Purged"

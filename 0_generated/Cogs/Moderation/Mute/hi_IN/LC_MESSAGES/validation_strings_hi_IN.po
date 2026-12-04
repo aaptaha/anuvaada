@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
 "POT-Creation-Date: 2021-10-25 16:52+0530\n"
-"PO-Revision-Date: 2021-10-25 18:20+0530\n"
+"PO-Revision-Date: 2026-12-05 18:16+0530\n"
 "Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
 "Language-Team: Hindi\n"
 "Language: hi_IN\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.9.1\n"
-"X-Generator: Poedit 3.0\n"
+"X-Generator: Poedit 3.10\n"
 "Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 
 #: validation_strings.py:24
@@ -31,8 +31,7 @@ msgstr "स्वयं को चुप नही कर रहा। मुझ
 msgid "{owner}, {member} wanna get muted. I've got no perms."
 msgstr ""
 "नमस्ते {owner}, {member} अपना मुँह सिलाने को इच्छुक है।\n"
-"मैं आपके लिए यह काम कर देता जैसे कि एक अच्छे मित्र के भाँति हमेशा करता हुँ, परन्तु अभी मेरे पास यह करने की "
-"अनुमति नही है।"
+"एक अच्छे मित्र की तरह मैं आपके लिए यह कर देता, पर मेरे पास इसकी अनुमति नही है।"
 
 #: validation_strings.py:35
 msgid "Why?...... Okay, mute yourself."
@@ -44,7 +43,7 @@ msgstr "मैं {member} को चुप नही कर सकता, क�
 
 #: validation_strings.py:41
 msgid "You cannot mute {member}, get a promotion."
-msgstr "आप {member} को चुप नही कर सकते, पदोन्नति का आवेदन करें।"
+msgstr "आप {member} को चुप नही कर सकते, पहले अपनी पदोन्नति करवाइए।"
 
 #: validation_strings.py:44
 msgid "Cannot mute anyone mentioned! :("
@@ -56,7 +55,7 @@ msgstr "{user} ने चुप करवाने के लिए कोई �
 
 #: validation_strings.py:68
 msgid "Who are you unmuting, {fool}?"
-msgstr "{fool} तुम किस को बोलने की अनुमति पुनः प्रदान कर रहे हो?"
+msgstr "{fool} तुम किस को फिर से बोलने दे रहे हो?"
 
 #: validation_strings.py:71
 msgid "I am not gonna change my permissions myself."
@@ -66,20 +65,19 @@ msgstr "मैं स्वयं की अनुमति स्वयं न�
 msgid "{owner}, {member} wanna get unmuted. I've got no perms."
 msgstr ""
 "नमस्ते {owner}, {member} अपनी बोलने की अनुमति वापस लेने को इच्छुक है।\n"
-"मैं आपके लिए यह काम कर देता जैसे कि एक अच्छे मित्र के भाँति हमेशा करता हुँ, परन्तु अभी मेरे पास यह करने की "
-"अनुमति नही है।"
+"एक अच्छे मित्र की तरह मैं आपके लिए यह कर देता, पर मेरे पास इसकी अनुमति नही है।"
 
 #: validation_strings.py:79
 msgid "Why?...... Okay, unmute yourself."
-msgstr "क्यों?...... ठीक है, स्वयं को ही बोलने की अनुमति दे ।"
+msgstr "क्यों?...... ठीक है, स्वयं को ही बोलने की अनुमति दे दो।"
 
 #: validation_strings.py:82
 msgid "I cannot unmute {member}, promote me."
-msgstr "मैं {member} को बोलने की अनुमति नही प्रदान कर सकता, कृपया मेरी पदोन्नति करें।"
+msgstr "मैं {member} को बोलने की अनुमति नही दे सकता, कृपया मेरी पदोन्नति करें।"
 
 #: validation_strings.py:85
 msgid "You cannot unmute {member}, get a promotion."
-msgstr "आप {member} को बोलने की अनुमति नही प्रदान कर सकते, पदोन्नति का आवेदन करें।"
+msgstr "आप {member} को बोलने की अनुमति नही दे सकते, पहले अपनी पदोन्नति करवाइए।"
 
 #: validation_strings.py:88
 msgid "Cannot unmute anyone mentioned! :("
@@ -87,7 +85,7 @@ msgstr "आपके बताए गए लोगों में से कि
 
 #: validation_strings.py:91
 msgid "{user} gave no reason for unmuting."
-msgstr "{user} ने बोलने की अनुमति पुनः प्रदान करने का कोई कारण नही दिया।"
+msgstr "{user} ने फिर से बोलने देने का कोई कारण नही दिया।"
 
 #~ msgid "Not unmuting myself. Why unmute me :("
 #~ msgstr "मैं स्वयं की अनुमति स्वयं नही बदलने वाला।"
