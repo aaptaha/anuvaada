@@ -1,0 +1,80 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-05 18:16+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Hindi\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: welcome.py:75
+msgid "Where to `welcome` users, dimwit?"
+msgstr ""
+"मैं उपयोक्ताओं का `स्वागत` कहाँ करूँ, मन्दबुद्धि?\n"
+"लगता है यह तुम्हारी मन्दता के क्षणों में से एक था।"
+
+#: welcome.py:81
+msgid "Okay, I will no longer send welcome messages."
+msgstr "ठीक है, अब मैं स्वागत सन्देश नही भेजूँगा।"
+
+#: welcome.py:84
+msgid "It's already off, dimwit."
+msgstr ""
+"यह पहले से ही बन्द है, मन्दबुद्धि।\n"
+"तुम कुछ मस्तिष्क-व्यायाम क्यों नही करते?"
+
+#: welcome.py:90
+msgid "Can't send nothing as welcome message!"
+msgstr ""
+"मैं खाली स्वागत सन्देश नही भेज सकता!\n"
+"यदि तुम्हें यही चाहिए, तो मुझे कष्ट ही क्यों दे रहे हो?"
+
+#: welcome.py:95
+msgid "Uploads not supported, use URLs."
+msgstr ""
+"सञ्चिका के रूप में भेजे गए चित्र अभी नही चलते!\n"
+"ऍम्बॅड में चित्रों के लिए कड़ियों का उपयोग करें।"
+
+#: welcome.py:102
+msgid "Dimwit mod, I need `send messages` permission in that channel!"
+msgstr "मन्दबुद्धि नियामक, मुझे उस चैनल में `सन्देश भेजने` के अधिकार चाहिए!"
+
+#: welcome.py:108
+msgid "Dimwit mod, I need `embed links` permission in that channel!"
+msgstr "मन्दबुद्धि नियामक, मुझे उस चैनल में `ऍम्बॅड लिङ्क्स` के अधिकार चाहिए!"
+
+#: welcome.py:114
+msgid "Dimwit mod, I need `attach files` permission in that channel!"
+msgstr "मन्दबुद्धि नियामक, मुझे उस चैनल में `सञ्चिकाएँ जोड़ने` के अधिकार चाहिए!"
+
+#: welcome.py:130
+msgid "Error parsing. Test with `/aa say` first."
+msgstr ""
+"अर्रे, निवेश का विश्लेषण करते समय एक त्रुटि हुई।\n"
+"__पहले `/आ बोलो` से जाँच कर लें!__"
+
+#: welcome.py:144
+msgid "Okay, not setting welcome message. Test embeds with `/aa say`."
+msgstr "ठीक है, स्वागत सन्देश नहीं लगा रहा। ऍम्बॅड को `/आ बोलो` से जाँचें।"
+
+#: welcome.py:150
+msgid "Is the embed above fine? Press No on errors. 20s."
+msgstr ""
+"क्या ऊपर वाला ऍम्बॅड ठीक है? (ध्यान दें कि असली स्वागत सन्देशों में {} नहीं दिखेंगे।)\n"
+"यदि कोई त्रुटि हुई हो, तो नहीं दबाएँ। आपके पास २० सॅकण्ड हैं।"
+
+#: welcome.py:174
+msgid "Done!"
+msgstr "हो गया!"

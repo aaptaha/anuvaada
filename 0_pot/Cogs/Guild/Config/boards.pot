@@ -1,0 +1,99 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: boards.py:51
+msgid "Not set."
+msgstr ""
+
+#: boards.py:60 boards.py:73
+msgid "Not set properly."
+msgstr ""
+
+#: boards.py:77
+#, python-brace-format
+msgid "{number} {emoji} within {minutes} min: delete, send in {channel}."
+msgstr ""
+
+#: boards.py:80
+#, python-brace-format
+msgid "{number} {emoji} reactions on a message will send it in {channel}."
+msgstr ""
+
+#: boards.py:101
+msgid "React with this server's custom emoji for deletboard, in 15s."
+msgstr ""
+
+#: boards.py:104
+msgid "React with an emoji for anyboard, in 15s."
+msgstr ""
+
+#: boards.py:127
+msgid "Slomo can't even react."
+msgstr ""
+
+#: boards.py:144
+msgid "This emoji is already used by deletboard."
+msgstr ""
+
+#: boards.py:146
+msgid "This emoji is already used by anyboard."
+msgstr ""
+
+#: boards.py:166
+#, python-brace-format
+msgid "Number of reactions for deletboard (within {minutes} min), in 30s?"
+msgstr ""
+
+#: boards.py:170
+msgid "Number of reactions for anyboard, in 30s?"
+msgstr ""
+
+#: boards.py:176
+msgid "Number of reactions"
+msgstr ""
+
+#: boards.py:178
+msgid "Slomo can't even send numbers."
+msgstr ""
+
+#: boards.py:187
+#, python-brace-format
+msgid "`{number}` is not a number of reactions."
+msgstr ""
+
+#: boards.py:207
+msgid "Pick the deletboard channel, in 20s."
+msgstr ""
+
+#: boards.py:209
+msgid "Pick the anyboard channel, in 20s."
+msgstr ""
+
+#: boards.py:213
+msgid "Slomo can't even pick a channel."
+msgstr ""
+
+#: boards.py:241
+msgid "This was unexpected... Please report in the meta server!"
+msgstr ""
+
+#: boards.py:270
+msgid "Error in database! Reinvite or use `recreate_db`."
+msgstr ""
+

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
 "POT-Creation-Date: 2021-11-09 18:56+0530\n"
-"PO-Revision-Date: 2021-11-09 19:01+0530\n"
+"PO-Revision-Date: 2026-12-05 18:15+0530\n"
 "Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply."
 "github.com>\n"
 "Language-Team: Hindi\n"
@@ -17,14 +17,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.9.1\n"
-"X-Generator: Poedit 3.0\n"
+"X-Generator: Poedit 3.10\n"
 "Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 
-#: initial_checks.py:24
+#: initial_checks.py:25
 msgid "{fool} mod, give `manage emojis` first."
 msgstr "{fool} नियामक, पहले मुझे `इमोजी प्रबन्धन` के अधिकार दो।"
 
-#: initial_checks.py:31
+#: initial_checks.py:32
 msgid ""
 "How would we use your emote?\n"
 "We need a name!"
@@ -32,7 +32,7 @@ msgstr ""
 "हम कैसे आपके इमोजी का उपयोग करेंगे?\n"
 "हमे एक नाम चाहिए!"
 
-#: initial_checks.py:37
+#: initial_checks.py:38
 msgid ""
 "Name too short!\n"
 "Emoji name length >= 2 chars."
@@ -40,7 +40,7 @@ msgstr ""
 "नाम बहुत छोटा है!\n"
 "इमोजी के नाम की लम्बाई २ अक्षर या उससे अधिक होनी चाहिए।"
 
-#: initial_checks.py:43
+#: initial_checks.py:61
 msgid ""
 "Where's the emoji to add?\n"
 "Why you have manage emoji perms?"
@@ -48,14 +48,14 @@ msgstr ""
 "डालने के लिए इमोजी कहाँ है?\n"
 "तुम्हारे पास इमोजी प्रबन्धन के अधिकार क्यों है?"
 
-#: initial_checks.py:52
+#: initial_checks.py:70
 msgid ""
 "Emoji name must be alphanum!\n"
 "Allowed chars [a-zA-Z0-9_]+."
 msgstr ""
-"इमोजी का नाम लॆटिन लिपि में एवं अक्षराङ्कीय होना चाहिए!\n"
-"निम्नलिखित ही मान्य वर्ण हैं : ```\n"
+"इमोजी के नाम में केवल लॆटिन अक्षर और अङ्क हो सकते हैं!\n"
+"बस ये वर्ण चलेंगे : ```\n"
 "- लॆटिन वर्णमाला (a-z, A-Z)\n"
 "- अङ्क (0-9)\n"
-"- अधोयोजक (_)\n"
+"- निचली रेखा (_)\n"
 "```"

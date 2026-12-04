@@ -1,0 +1,48 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: debate.py:28
+msgid "Pick the debate moderators' role, in 20s."
+msgstr ""
+
+#: debate.py:31
+msgid "Slomo can't even pick a role."
+msgstr ""
+
+#: debate.py:39
+msgid "Pick the channel where the debates would be held. You have 20 seconds."
+msgstr ""
+
+#: debate.py:43
+msgid "Slomo can't even pick a channel."
+msgstr ""
+
+#: debate.py:62 debate.py:68 debate.py:117
+msgid "Error modifying settings... Please use `/aa refresh_db`."
+msgstr ""
+
+#: debate.py:77
+#, python-brace-format
+msgid "Done! Check my perms in {channel}:"
+msgstr ""
+
+#: debate.py:97
+msgid "Debate is now enabled!"
+msgstr ""
+

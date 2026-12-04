@@ -1,0 +1,49 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-05 18:15+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Hindi\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: get_arena.py:24
+msgid "Error getting debate config. Use `/aa refresh_db`."
+msgstr ""
+"दत्तांशनिधि से विन्यास के मान लेने में त्रुटि हुई! :(\n"
+"कृपया `/आ पुनरादान` चलाएँ, और फिर `/आ विन्यास` से तर्क का फिर से विन्यास करें।\n"
+"यदि ऐसा नही होना चाहिए था, तो कृपया विचारस्थल में सूचित करें!"
+
+#: get_arena.py:49
+msgid "Set up debate with `/aa config` first!"
+msgstr "सङ्घ प्रबन्धक को पहले `/आ विन्यास` से तर्क का विन्यास करना होगा!"
+
+#: get_arena.py:61
+#, python-brace-format
+msgid "Cannot find debate moderator role with ID `{id}`. Please reconfigure."
+msgstr "`{id}` परिचयाङ्क वाली तर्क नियामक भूमिका नही मिली। कृपया फिर से विन्यास करें।"
+
+#: get_arena.py:70
+#, python-brace-format
+msgid "Cannot find debate text channel with ID `{id}`. Please reconfigure."
+msgstr "`{id}` परिचयाङ्क वाला तर्क चैनल नही मिला। कृपया फिर से विन्यास करें।"
+
+#: get_arena.py:94
+#, python-brace-format
+msgid "Fix my perms in {channel}:"
+msgstr ""
+"कृपया पहले अपने मूर्ख सङ्घ प्रबन्धकों से अधिकार ठीक करने को कहें।\n"
+"\n"
+"मुझे {channel} में ये अधिकार चाहिए:"

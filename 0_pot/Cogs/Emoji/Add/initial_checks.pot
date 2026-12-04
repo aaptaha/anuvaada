@@ -17,29 +17,29 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.9.1\n"
 
-#: initial_checks.py:24
+#: initial_checks.py:25
 msgid "{fool} mod, give `manage emojis` first."
 msgstr ""
 
-#: initial_checks.py:31
+#: initial_checks.py:32
 msgid ""
 "How would we use your emote?\n"
 "We need a name!"
 msgstr ""
 
-#: initial_checks.py:37
+#: initial_checks.py:38
 msgid ""
 "Name too short!\n"
 "Emoji name length >= 2 chars."
 msgstr ""
 
-#: initial_checks.py:43
+#: initial_checks.py:61
 msgid ""
 "Where's the emoji to add?\n"
 "Why you have manage emoji perms?"
 msgstr ""
 
-#: initial_checks.py:52
+#: initial_checks.py:70
 msgid ""
 "Emoji name must be alphanum!\n"
 "Allowed chars [a-zA-Z0-9_]+."

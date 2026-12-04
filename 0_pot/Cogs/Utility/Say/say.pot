@@ -61,3 +61,7 @@ msgstr ""
 msgid "Said"
 msgstr ""
 
+#: say.py:291
+msgid "Too long! Body can have at most 4096 characters, footer 2048, and all text together 6000."
+msgstr ""
+

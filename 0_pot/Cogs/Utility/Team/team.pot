@@ -34,42 +34,34 @@ msgstr ""
 msgid "`{team}` is of members, {fool}. Mention roles/members."
 msgstr ""
 
-#: team.py:77
-msgid "yes"
+#: team.py:79
+msgid "Add more members? Waiting for 10s."
 msgstr ""
 
-#: team.py:78
-msgid "Add more members? Reply with {yes}. Waiting for 5s."
-msgstr ""
-
-#: team.py:90
+#: team.py:80
 msgid "Alright, sorry for the delay."
 msgstr ""
 
-#: team.py:92
-msgid "Okay, please mention them in 60s."
+#: team.py:86
+msgid "Okay, please pick them in 60s."
 msgstr ""
 
-#: team.py:98
+#: team.py:87
 msgid "Lol slomo, please prepare in advance. Thanks."
 msgstr ""
 
-#: team.py:106
-msgid "Expected mentions. Nvm, expected too much from you."
-msgstr ""
-
-#: team.py:122
+#: team.py:100
 msgid "Too low members to do fair division. Learn basic maths."
 msgstr ""
 
 #. TRANSLATORS: Consult the invoke cmd with dev for appropriate plural
-#: team.py:128
+#: team.py:106
 msgid ""
 "Cannot divide {num_members} members into {teams}s consisting of "
 "{num_players} members each."
 msgstr ""
 
-#: team.py:140
+#: team.py:118
 msgid "{team}ed up!"
 msgstr ""
 

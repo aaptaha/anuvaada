@@ -8,13 +8,13 @@ msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
 "POT-Creation-Date: 2021-08-06 11:21+0530\n"
-"PO-Revision-Date: 2021-08-06 12:55+0530\n"
+"PO-Revision-Date: 2026-12-04 10:39+0530\n"
 "Language-Team: English\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.9.1\n"
-"X-Generator: Poedit 2.4.2\n"
+"X-Generator: Poedit 3.10\n"
 "Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Language: en_IN\n"
@@ -102,3 +102,11 @@ msgstr "Successfully allowed only the specified roles to use emoji {emoji}."
 #: ../Limit/limit_emoji.py:141
 msgid "Note: Due to this, @everyone is disallowed to use it."
 msgstr "Note: Due to this, the default role `@everyone` is disallowed to use it."
+
+#: ../Limit/limit_emoji.py:127
+msgid "Bot roles can't be used for emojis: {roles}"
+msgstr "Bot roles can't be used for emojis: {roles}"
+
+#: ../Limit/limit_emoji.py:144
+msgid "No roles left to allow!"
+msgstr "There are no roles left to allow!"

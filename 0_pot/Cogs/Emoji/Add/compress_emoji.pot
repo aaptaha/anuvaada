@@ -17,19 +17,19 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.9.1\n"
 
-#: compress_emoji.py:57
+#: compress_emoji.py:58
 msgid "You used `--static` instead of `--animated`!"
 msgstr ""
 
-#: compress_emoji.py:59
+#: compress_emoji.py:60
 msgid "You used `--animated` instead of `--static`!"
 msgstr ""
 
-#: compress_emoji.py:61
+#: compress_emoji.py:62
 msgid "Discord sent > 256 kiB, and compression failed."
 msgstr ""
 
-#: compress_emoji.py:67
+#: compress_emoji.py:68
 msgid "Discord sent > 256 kiB. tried compressing lightly in vain."
 msgstr ""
 

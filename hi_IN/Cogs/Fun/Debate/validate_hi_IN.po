@@ -1,0 +1,49 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-05 18:15+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Hindi\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: validate.py:27
+msgid "I need `manage roles` to manage the debate."
+msgstr "कृपया अपने मूर्ख सङ्घ नियामकों से कहें कि मुझे `भूमिका प्रबन्धन` के अधिकार दें, जिससे मैं तर्क सँभाल सकूँ।"
+
+#: validate.py:31
+msgid "Ping other members to debate with."
+msgstr "अर्रे, यदि तुम्हें स्वयं से ही तर्क करना है, तो डिस्कॉर्ड छोड़ ही दो। अन्यथा, कृपया कुछ और सदस्यों का उल्लेख करो जिनसे तुम तर्क कर सको।"
+
+#: validate.py:36
+msgid "Yeah no, I'm not gonna waste time debating with you."
+msgstr "जी नही, मैं तुमसे तर्क करके अपना समय व्यर्थ नही करने वाला।"
+
+#: validate.py:38
+msgid "Why do you want to debate with bots? Get a life!"
+msgstr "तुम्हें बॉटों से तर्क क्यों करना है? जीवन में कुछ सार्थक करो!"
+
+#: validate.py:43
+msgid "Promote me above the mentioned non-admins."
+msgstr ""
+"तर्क चलाने के लिए मेरी भूमिका पदानुक्रम में सभी उल्लेखित सदस्यों (प्रशासकों को छोड़कर) से ऊपर होनी चाहिए, क्योंकि तर्क के समय अधिकार सँभालने पड़ते हैं।\n"
+"\n"
+"कृपया मेरी पदोन्नति करें!"
+
+#: validate.py:47
+msgid "Give the topic of the debate."
+msgstr ""
+"ओए, तुम्हें वह विषय बताना होगा जिस पर तुम तर्क करोगे।\n"
+"तुम किस प्रकार के बुद्धिजीवी हो?"

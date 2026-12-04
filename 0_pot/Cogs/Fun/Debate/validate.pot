@@ -1,0 +1,43 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: validate.py:27
+msgid "I need `manage roles` to manage the debate."
+msgstr ""
+
+#: validate.py:31
+msgid "Ping other members to debate with."
+msgstr ""
+
+#: validate.py:36
+msgid "Yeah no, I'm not gonna waste time debating with you."
+msgstr ""
+
+#: validate.py:38
+msgid "Why do you want to debate with bots? Get a life!"
+msgstr ""
+
+#: validate.py:43
+msgid "Promote me above the mentioned non-admins."
+msgstr ""
+
+#: validate.py:47
+msgid "Give the topic of the debate."
+msgstr ""
+

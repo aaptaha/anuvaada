@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
-"POT-Creation-Date: 2024-07-06 17:15+0530\n"
+"POT-Creation-Date: 2026-12-06 17:06+0530\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,67 +17,75 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.14.0\n"
 
-#: about.py:25
+#: about.py:44
 msgid "Vasanta"
 msgstr ""
 
-#: about.py:26
+#: about.py:45
 msgid "Greeshma"
 msgstr ""
 
-#: about.py:27
+#: about.py:46
 msgid "Varshaa"
 msgstr ""
 
-#: about.py:28
+#: about.py:47
 msgid "Sharad"
 msgstr ""
 
-#: about.py:29
+#: about.py:48
 msgid "Hemanta"
 msgstr ""
 
-#: about.py:30
+#: about.py:49
 msgid "Shishira"
 msgstr ""
 
-#: about.py:32
+#: about.py:51
 msgid "**About me**"
 msgstr ""
 
-#: about.py:34
+#: about.py:53
 msgid "Namaste! Aaptaha caters with Indian tinge. Use `help`."
 msgstr ""
 
-#: about.py:43
+#: about.py:65
 msgid "**Release**"
 msgstr ""
 
-#: about.py:46
+#: about.py:68
 msgid "**Servers serving**"
 msgstr ""
 
-#: about.py:49
+#: about.py:71
 msgid "**Unique users**"
 msgstr ""
 
-#: about.py:51
+#: about.py:73
 msgid "Join here"
 msgstr ""
 
-#: about.py:52
+#: about.py:74
 msgid "**Aaptaha (Meta)**"
 msgstr ""
 
-#: about.py:54 about.py:57
+#: about.py:77
 msgid "Github"
 msgstr ""
 
-#: about.py:55
-msgid "**Help translate**"
+#: about.py:79
+msgid "**Source**"
 msgstr ""
 
-#: about.py:58
-msgid "**ToS & Privacy**"
+#: about.py:82
+msgid "ToS"
+msgstr ""
+
+#: about.py:83
+msgid "Privacy"
+msgstr ""
+
+#: about.py:85
+msgid "**Policies**"
 msgstr ""
 

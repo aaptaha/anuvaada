@@ -18,7 +18,7 @@ msgstr ""
 "Generated-By: Babel 2.9.1\n"
 
 #: Mute/get_config.py:22
-msgid "Pls set mute role! Server manager use `@@config`."
+msgid "Pls set mute role! Server manager use `/aa config`."
 msgstr ""
 
 #: Mute/get_config.py:48

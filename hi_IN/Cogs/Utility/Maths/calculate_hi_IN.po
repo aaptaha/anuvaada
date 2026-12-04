@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
 "POT-Creation-Date: 2022-01-20 23:37+0530\n"
-"PO-Revision-Date: 2022-01-21 19:53+0530\n"
+"PO-Revision-Date: 2026-12-05 18:16+0530\n"
 "Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
 "Language-Team: Hindi\n"
 "Language: hi_IN\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 "Generated-By: Babel 2.9.1\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: calculate.py:65
 msgid "{fool}, what to evaluate? How evaluate nothingness?"
@@ -25,11 +25,11 @@ msgstr "{fool}, किसका मूल्याङ्कन करना च�
 
 #: calculate.py:76
 msgid "Non-ASCII characters (except {syms}) are disallowed."
-msgstr "गैर-ASCII वर्ण (अङ्कों और {syms} को छोड़कर) की अनुमति नहीं है। कृपया इस निर्देश की सहायता देखें।"
+msgstr "गैर-ASCII वर्ण (अङ्कों और {syms} को छोड़कर) की अनुमति नहीं है। कृपया इस आदेश की सहायता देखें।"
 
 #: calculate.py:100
 msgid "Unsupported expression. Check help."
-msgstr "असमर्थित पङ्कति। कृपया इस निर्देश की सहायता देखें।"
+msgstr "असमर्थित पङ्कति। कृपया इस आदेश की सहायता देखें।"
 
 #: calculate.py:145
 msgid "❌ Error(s) encountered"

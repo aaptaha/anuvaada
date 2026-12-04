@@ -93,3 +93,11 @@ msgstr ""
 msgid "Note: Due to this, @everyone is disallowed to use it."
 msgstr ""
 
+#: ../Limit/limit_emoji.py:127
+msgid "Bot roles can't be used for emojis: {roles}"
+msgstr ""
+
+#: ../Limit/limit_emoji.py:144
+msgid "No roles left to allow!"
+msgstr ""
+

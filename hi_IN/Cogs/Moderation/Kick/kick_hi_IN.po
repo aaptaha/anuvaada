@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
 "POT-Creation-Date: 2021-10-25 16:51+0530\n"
-"PO-Revision-Date: 2022-09-24 14:43+0530\n"
+"PO-Revision-Date: 2026-12-05 18:16+0530\n"
 "Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
 "Language-Team: Hindi\n"
 "Language: hi_IN\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 "Generated-By: Babel 2.9.1\n"
-"X-Generator: Poedit 3.1.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kick.py:37
 msgid "{fool} mod, give `kick members` perm."
@@ -28,20 +28,20 @@ msgid ""
 "You have been kicked from {guild} for:\n"
 "{reason}"
 msgstr ""
-"निम्नलिखित कारणवश आपको {guild} से निष्कासित कर दिया गया है:\n"
+"इस कारण से आपको {guild} से निकाल दिया गया है:\n"
 "{reason}"
 
 #: kick.py:72
 msgid "{fool}, why take away kick perm from me?"
-msgstr "{fool}, जब मुझे सदस्य निकालने के लिए कहा है तो क्यों मुझसे वही कार्य करने की अनुमति छीन रहे हो?"
+msgstr "{fool}, सदस्य निकालने को कहा और अब वही अनुमति छीन रहे हो?"
 
 #: kick.py:77
 msgid "Kicking failed. Please report in the Meta server!"
-msgstr "निष्कासन विफल रहा। कृपया विचारस्थल में सूचित करें!"
+msgstr "निकाल नही पाया। कृपया विचारस्थल में सूचित करें!"
 
 #: kick.py:92
 msgid "Kicked successfully!"
-msgstr "सफलतापूर्वक निकाला गया!"
+msgstr "निकाल दिया!"
 
 #: kick.py:93
 msgid "Kicked"
@@ -53,7 +53,7 @@ msgstr "निष्कासित उपयोक्ता :"
 
 #: kick.py:102
 msgid "Kicked user IDs:"
-msgstr "निष्कासित उपाभिधान :"
+msgstr "निष्कासित परिचयाङ्क :"
 
 #: kick.py:109
 msgid "Too many people kicked!"
@@ -69,11 +69,11 @@ msgstr "उपयोक्ता"
 
 #: kick.py:114
 msgid "IDs"
-msgstr "उपाभिधान"
+msgstr "परिचयाङ्क"
 
 #: kick.py:114
 msgid "ID"
-msgstr "उपाभिधान"
+msgstr "परिचयाङ्क"
 
 #: kick.py:117
 msgid "Reason"

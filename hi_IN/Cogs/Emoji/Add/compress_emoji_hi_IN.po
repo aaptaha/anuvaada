@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
 "POT-Creation-Date: 2021-11-09 18:56+0530\n"
-"PO-Revision-Date: 2021-11-09 19:00+0530\n"
+"PO-Revision-Date: 2026-12-05 18:15+0530\n"
 "Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
 "Language-Team: Hindi\n"
 "Language: hi_IN\n"
@@ -16,25 +16,21 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.9.1\n"
-"X-Generator: Poedit 3.0\n"
+"X-Generator: Poedit 3.10\n"
 "Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 
-#: compress_emoji.py:57
+#: compress_emoji.py:58
 msgid "You used `--static` instead of `--animated`!"
 msgstr "आपने `--चलन` की जगह `--स्थिर` का उपयोग कर दिया!"
 
-#: compress_emoji.py:59
+#: compress_emoji.py:60
 msgid "You used `--animated` instead of `--static`!"
 msgstr "आपने `--स्थिर` की जगह `--चलन` का उपयोग कर दिया!"
 
-#: compress_emoji.py:61
+#: compress_emoji.py:62
 msgid "Discord sent > 256 kiB, and compression failed."
-msgstr ""
-"डिस्कॉर्ड ने जो सञ्चिका भेजी थी वह २५६ kiB से बड़ी थी। मैंने उसे सङ्कुचित करने की कोशिश की, परन्तु वह "
-"असफल रहा।"
+msgstr "डिस्कॉर्ड ने जो सञ्चिका भेजी थी वह २५६ kiB से बड़ी थी। मैंने उसे छोटा करने का प्रयास किया, पर नही हो पाया।"
 
-#: compress_emoji.py:67
+#: compress_emoji.py:68
 msgid "Discord sent > 256 kiB. tried compressing lightly in vain."
-msgstr ""
-"डिस्कॉर्ड ने जो सञ्चिका भेजी थी वह २५६ kiB से बड़ी थी। मैंने उसे हल्का सा सङ्कुचित किया, परन्तु वह तब भी "
-"२५६ kiB से बड़ी रही।"
+msgstr "डिस्कॉर्ड ने जो सञ्चिका भेजी थी वह २५६ kiB से बड़ी थी। मैंने उसे थोड़ा छोटा किया, पर वह तब भी २५६ kiB से बड़ी रही।"

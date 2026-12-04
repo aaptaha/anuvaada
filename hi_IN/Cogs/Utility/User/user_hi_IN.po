@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
 "POT-Creation-Date: 2022-01-21 20:47+0530\n"
-"PO-Revision-Date: 2022-01-21 20:49+0530\n"
+"PO-Revision-Date: 2026-12-05 18:16+0530\n"
 "Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply."
 "github.com>\n"
 "Language-Team: Hindi\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 "Generated-By: Babel 2.9.1\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: user.py:55
 msgid "Official Discord rep!"
@@ -70,12 +70,12 @@ msgstr "डिस्कॉर्ड खाता बनाने का सम�
 
 #: user.py:107
 msgid "Roles"
-msgstr "उपाधियाँ"
+msgstr "भूमिकाएँ"
 
 #: user.py:107
 msgid "Role"
-msgstr "उपाधि"
+msgstr "भूमिका"
 
 #: user.py:111
 msgid "ID"
-msgstr "उपाभिधान"
+msgstr "परिचयाङ्क"

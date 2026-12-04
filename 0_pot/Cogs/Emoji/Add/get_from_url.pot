@@ -25,23 +25,23 @@ msgstr ""
 msgid "Check your URL!"
 msgstr ""
 
-#: get_from_url.py:55
+#: get_from_url.py:56
 msgid "URL has unsupported image type."
 msgstr ""
 
-#: get_from_url.py:79
+#: get_from_url.py:80
 msgid ""
 "File size > 256 kiB!\n"
 "Emoji assets must be less."
 msgstr ""
 
-#: get_from_url.py:86
+#: get_from_url.py:87
 msgid ""
 "Invalid URL!\n"
 "Don't make me tread shady paths!"
 msgstr ""
 
-#: get_from_url.py:91
+#: get_from_url.py:92
 msgid "An error occurred!"
 msgstr ""
 

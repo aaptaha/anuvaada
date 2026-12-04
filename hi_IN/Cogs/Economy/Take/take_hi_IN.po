@@ -8,20 +8,20 @@ msgstr ""
 "Project-Id-Version: Aaptaha Translations\n"
 "Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
 "POT-Creation-Date: 2021-08-01 20:32+0530\n"
-"PO-Revision-Date: 2021-08-02 13:24+0530\n"
+"PO-Revision-Date: 2026-12-05 18:15+0530\n"
 "Language-Team: Hindi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.9.1\n"
-"X-Generator: Poedit 2.4.2\n"
+"X-Generator: Poedit 3.10\n"
 "Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
 "Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 "Language: hi_IN\n"
 
 #: Take/take.py:56
 msgid "`Taking` implies another person, {fool}."
-msgstr "{fool}, `लेना` बोलने से यह अनुमान लगता है कि कोई अन्य व्यक्ति है जिससे तुम पैसे ले रहे हो।"
+msgstr "{fool}, `लेना` का अर्थ ही है कि कोई और है जिससे तुम पैसे ले रहे हो।"
 
 #: Take/take.py:61
 msgid "Bots don't get to have money, {fool}!"
@@ -33,7 +33,7 @@ msgstr "तुम डिस्कॉर्ड पर क्यों हो?"
 
 #: Take/take.py:67
 msgid "`Taking` implies something, {fool}."
-msgstr "{fool}, `लेना` बोलने से यह अनुमान लगता है कि तुम कुछ ले रहे हो।"
+msgstr "{fool}, `लेना` का अर्थ ही है कि तुम कुछ ले रहे हो।"
 
 #: Take/take.py:68
 msgid "How much money are you taking from the poor guy?"
