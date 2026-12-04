@@ -1,0 +1,60 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-11-09 18:56+0530\n"
+"PO-Revision-Date: 2026-12-05 18:17+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: initial_checks.py:25
+msgid "{fool} mod, give `manage emojis` first."
+msgstr "{fool} ನಿಯಾಮಕ, ಮೊದಲು ನನಗೆ `ಎಮೋಜಿ ಪ್ರಬನ್ಧನೆ` ಅಧಿಕಾರ ಕೊಡು."
+
+#: initial_checks.py:32
+msgid ""
+"How would we use your emote?\n"
+"We need a name!"
+msgstr ""
+"ನಿಮ್ಮ ಎಮೋಜಿಯನ್ನು ನಾವು ಹೇಗೆ ಬಳಸುವುದು?\n"
+"ಅದಕ್ಕೆ ಒನ್ದು ಹೆಸರು ಬೇಕು!"
+
+#: initial_checks.py:38
+msgid ""
+"Name too short!\n"
+"Emoji name length >= 2 chars."
+msgstr ""
+"ಹೆಸರು ತುಮ್ಬಾ ಚಿಕ್ಕದಿದೆ!\n"
+"ಎಮೋಜಿ ಹೆಸರಲ್ಲಿ ಕಡಿಮೆ ಅನ್ದರೂ ೨ ಅಕ್ಷರ ಇರಬೇಕು."
+
+#: initial_checks.py:61
+msgid ""
+"Where's the emoji to add?\n"
+"Why you have manage emoji perms?"
+msgstr ""
+"ಸೇರಿಸಲು ಎಮೋಜಿ ಎಲ್ಲಿದೆ?\n"
+"ನಿನ್ನ ಬಳಿ ಎಮೋಜಿ ಪ್ರಬನ್ಧನೆಯ ಅಧಿಕಾರ ಯಾಕಿದೆ?"
+
+#: initial_checks.py:70
+msgid ""
+"Emoji name must be alphanum!\n"
+"Allowed chars [a-zA-Z0-9_]+."
+msgstr ""
+"ಎಮೋಜಿ ಹೆಸರಲ್ಲಿ ಲ್ಯಾಟಿನ್ ಅಕ್ಷರ ಮತ್ತು ಅಙ್ಕಿಗಳು ಮಾತ್ರ ಇರಬಹುದು!\n"
+"ಈ ವರ್ಣಗಳು ಮಾತ್ರ ನಡೆಯುತ್ತವೆ : ```\n"
+"- ಲ್ಯಾಟಿನ್ ವರ್ಣಮಾಲೆ (a-z, A-Z)\n"
+"- ಅಙ್ಕಿಗಳು (0-9)\n"
+"- ಕೆಳಗೆರೆ (_)\n"
+"```"

@@ -1,0 +1,58 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-08-05 22:02+0530\n"
+"PO-Revision-Date: 2026-12-05 18:17+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: export_emojis.py:32
+msgid "{fool}, importing already in other server. Be patient."
+msgstr "{fool}, ನೀನು ಈಗಾಗಲೇ ಬೇರೊನ್ದು ಸಙ್ಘದಲ್ಲಿ ಆಯಾತ ಆರಮ್ಭಿಸಿದ್ದೀಯ. ಸ್ವಲ್ಪ ತಾಳ್ಮೆ ಇರಲಿ!"
+
+#: export_emojis.py:34
+msgid "{fool}, already ran export command in another server!"
+msgstr "{fool}, ನೀನು ಈಗಾಗಲೇ ಬೇರೊನ್ದು ಸಙ್ಘದಲ್ಲಿ `ನಿರ್ಯಾತ` ಮಾಡಿಯಾಗಿದೆ. ಬುದ್ಧಿ ಬೆಳೆಯಲು ದಿನಾ ನೆಲ್ಲಿಕಾಯಿ ತಿನ್ನು!"
+
+#: export_emojis.py:43
+msgid ""
+"Lol {fool}, no custom emojis here!\n"
+"If opened picker..."
+msgstr ""
+"ಅಯ್ಯೋ {fool}, ಇಲ್ಲಿ ಸ್ವನ್ತ ಎಮೋಜಿಗಳೇ ಇಲ್ಲ!\n"
+"ಒಮ್ಮೆಯಾದರೂ ಎಮೋಜಿ ಪಟ್ಟಿ ತೆರೆದಿದ್ದರೆ..."
+
+#: export_emojis.py:50
+msgid ""
+"{fool}, export to server only.\n"
+"Give ID. Use `server` cmd."
+msgstr ""
+"{fool}, ನೀನು ಯಾವುದಾದರೂ ಸಙ್ಘಕ್ಕೆ ಮಾತ್ರ `ನಿರ್ಯಾತ` ಮಾಡಬಹುದು.\n"
+"ಸಙ್ಘದ ಪರಿಚಯಾಙ್ಕ ಕೊಡು. ಅದನ್ನು ಪಡೆಯಲು `ಸಙ್ಘ` ಆದೇಶ ಬಳಸಬಹುದು."
+
+#: export_emojis.py:60
+msgid "Either I'm not in server, or server ID {ID} doesn't exist"
+msgstr "ಒನ್ದೋ ನಾನು ಆ ಸಙ್ಘದಲ್ಲಿಲ್ಲ, ಅಥವಾ {ID} ಪರಿಚಯಾಙ್ಕದ ಸಙ್ಘವೇ ಇಲ್ಲ."
+
+#: export_emojis.py:70
+msgid "Now run `import` in {server} under 1m. Hope you've read help."
+msgstr ""
+"ಈಗ ನೀವು {server} ಸಙ್ಘದಲ್ಲಿ ೧ ನಿಮಿಷದೊಳಗೆ `ಆಯಾತ` ಮಾಡಬೇಕು.\n"
+"ನೀವು ಆದೇಶದ ಸಹಾಯ ನೋಡಿದ್ದೀರಿ ಅನ್ತ ಅನ್ದುಕೊಳ್ಳುತ್ತೇನೆ."
+
+#: export_emojis.py:72
+msgid "Okay!"
+msgstr "ಸರಿ!"

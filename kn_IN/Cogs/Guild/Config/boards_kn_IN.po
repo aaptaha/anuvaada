@@ -1,0 +1,100 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-05 18:18+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: boards.py:51
+msgid "Not set."
+msgstr "ನಿರ್ಧರಿಸಿಲ್ಲ."
+
+#: boards.py:60 boards.py:73
+msgid "Not set properly."
+msgstr "ಸರಿಯಾಗಿ ನಿರ್ಧರಿಸಿಲ್ಲ."
+
+#: boards.py:77
+#, python-brace-format
+msgid "{number} {emoji} within {minutes} min: delete, send in {channel}."
+msgstr "ಒನ್ದು ಸನ್ದೇಶ ಕಳುಹಿಸಿದ {minutes} ನಿಮಿಷಗಳೊಳಗೆ ಅದರ ಮೇಲೆ {number} {emoji} ಪ್ರತಿಕ್ರಿಯೆಗಳು ಬನ್ದರೆ, ಅದನ್ನು ಅಳಿಸಿ {channel} ಚಾನೆಲಿಗೆ ಕಳುಹಿಸುತ್ತೇನೆ."
+
+#: boards.py:80
+#, python-brace-format
+msgid "{number} {emoji} reactions on a message will send it in {channel}."
+msgstr "ಒನ್ದು ಸನ್ದೇಶದ ಮೇಲೆ {number} {emoji} ಪ್ರತಿಕ್ರಿಯೆಗಳು ಬನ್ದರೆ, ಅದನ್ನು {channel} ಚಾನೆಲಿಗೆ ಕಳುಹಿಸುತ್ತೇನೆ."
+
+#: boards.py:101
+msgid "React with this server's custom emoji for deletboard, in 15s."
+msgstr "ವಿಲುಪ್ತಫಲಕ ನಡೆಸಬೇಕಾದ __ಈ ಸಙ್ಘದ ಸ್ವನ್ತ ಎಮೋಜಿ__ (ನಾನು ಬಳಸಬಲ್ಲದ್ದು) ಮೂಲಕ ಈ ಸನ್ದೇಶಕ್ಕೆ ಪ್ರತಿಕ್ರಿಯಿಸಿ. ನಿಮಗೆ ೧೫ ಸೆಕೆಣ್ಡು ಇದೆ."
+
+#: boards.py:104
+msgid "React with an emoji for anyboard, in 15s."
+msgstr "ಯಾವುದೇಫಲಕ ನಡೆಸಬೇಕಾದ ಎಮೋಜಿ (⭐ ಅಥವಾ ನಾನು ಬಳಸಬಲ್ಲ __ಈ ಸಙ್ಘದ ಸ್ವನ್ತ ಎಮೋಜಿ__ ಮುನ್ತಾದವು) ಮೂಲಕ ಈ ಸನ್ದೇಶಕ್ಕೆ ಪ್ರತಿಕ್ರಿಯಿಸಿ. ನಿಮಗೆ ೧೫ ಸೆಕೆಣ್ಡು ಇದೆ."
+
+#: boards.py:127
+msgid "Slomo can't even react."
+msgstr "ಏ ಆಮೆ, ಒನ್ದು ಪ್ರತಿಕ್ರಿಯೆಯನ್ನೂ ಕೊಡೋಕಾಗಲಿಲ್ಲ."
+
+#: boards.py:144
+msgid "This emoji is already used by deletboard."
+msgstr "ಈ ಎಮೋಜಿಯನ್ನು ಈಗಾಗಲೇ ವಿಲುಪ್ತಫಲಕ ಬಳಸುತ್ತಿದೆ."
+
+#: boards.py:146
+msgid "This emoji is already used by anyboard."
+msgstr "ಈ ಎಮೋಜಿಯನ್ನು ಈಗಾಗಲೇ ಯಾವುದೇಫಲಕ ಬಳಸುತ್ತಿದೆ."
+
+#: boards.py:166
+#, python-brace-format
+msgid "Number of reactions for deletboard (within {minutes} min), in 30s?"
+msgstr "ಸನ್ದೇಶ ಕಳುಹಿಸಿದ {minutes} ನಿಮಿಷಗಳೊಳಗೆ ಎಷ್ಟು ಪ್ರತಿಕ್ರಿಯೆಗಳು ಬನ್ದರೆ ವಿಲುಪ್ತಫಲಕ ನಡೆಯಬೇಕು, ಆ ಸಙ್ಖ್ಯೆ ಬರೆಯಿರಿ. ನಿಮಗೆ ೩೦ ಸೆಕೆಣ್ಡು ಇದೆ."
+
+#: boards.py:170
+msgid "Number of reactions for anyboard, in 30s?"
+msgstr "ಎಷ್ಟು ಪ್ರತಿಕ್ರಿಯೆಗಳು ಬನ್ದರೆ ಯಾವುದೇಫಲಕ ನಡೆಯಬೇಕು, ಆ ಸಙ್ಖ್ಯೆ ಬರೆಯಿರಿ. ನಿಮಗೆ ೩೦ ಸೆಕೆಣ್ಡು ಇದೆ."
+
+#: boards.py:176
+msgid "Number of reactions"
+msgstr "ಪ್ರತಿಕ್ರಿಯೆಗಳ ಸಙ್ಖ್ಯೆ"
+
+#: boards.py:178
+msgid "Slomo can't even send numbers."
+msgstr "ಏ ಆಮೆ, ಒನ್ದು ಸಙ್ಖ್ಯೆಯನ್ನೂ ಕಳುಹಿಸೋಕಾಗಲಿಲ್ಲ."
+
+#: boards.py:187
+#, python-brace-format
+msgid "`{number}` is not a number of reactions."
+msgstr "`{number}` ಪ್ರತಿಕ್ರಿಯೆಗಳ ಸಙ್ಖ್ಯೆಯಲ್ಲ."
+
+#: boards.py:207
+msgid "Pick the deletboard channel, in 20s."
+msgstr "ಅಳಿಸಿದ ಸನ್ದೇಶಗಳನ್ನು ಕಳುಹಿಸಬೇಕಾದ ಚಾನೆಲನ್ನು ಆಯ್ಕೆಮಾಡಿ, ಅನ್ದರೆ ವಿಲುಪ್ತ__ಫಲಕ__ ಆಗಿ ಕೆಲಸ ಮಾಡುವ ಚಾನೆಲ್. ಆ ಚಾನೆಲ್ ನನಗೆ ಸಿಗುವನ್ತಿರಲಿ. ನಿಮಗೆ ೨೦ ಸೆಕೆಣ್ಡು ಇದೆ."
+
+#: boards.py:209
+msgid "Pick the anyboard channel, in 20s."
+msgstr "ಸನ್ದೇಶಗಳನ್ನು ಕಳುಹಿಸಬೇಕಾದ ಚಾನೆಲನ್ನು ಆಯ್ಕೆಮಾಡಿ, ಅನ್ದರೆ ಯಾವುದೇ__ಫಲಕ__ ಆಗಿ ಕೆಲಸ ಮಾಡುವ ಚಾನೆಲ್. ಆ ಚಾನೆಲ್ ನನಗೆ ಸಿಗುವನ್ತಿರಲಿ. ನಿಮಗೆ ೨೦ ಸೆಕೆಣ್ಡು ಇದೆ."
+
+#: boards.py:213
+msgid "Slomo can't even pick a channel."
+msgstr "ಏ ಆಮೆ, ಒನ್ದು ಚಾನೆಲನ್ನೂ ಆಯ್ಕೆಮಾಡೋಕಾಗಲಿಲ್ಲ."
+
+#: boards.py:241
+msgid "This was unexpected... Please report in the meta server!"
+msgstr "ಇದು ಅನಿರೀಕ್ಷಿತ... ದಯವಿಟ್ಟು ವಿಚಾರಸ್ಥಳದಲ್ಲಿ ತಿಳಿಸಿ!"
+
+#: boards.py:270
+msgid "Error in database! Reinvite or use `recreate_db`."
+msgstr "ದತ್ತಾಂಶನಿಧಿಯಲ್ಲಿ ದೋಷ! ನನ್ನನ್ನು ಮತ್ತೆ ಕರೆಯಿರಿ, ಅಥವಾ `ಪುನರಾದಾನ` ಬಳಸಿ."

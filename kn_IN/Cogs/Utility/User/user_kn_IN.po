@@ -1,0 +1,80 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2022 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2022-01-21 20:47+0530\n"
+"PO-Revision-Date: 2026-12-05 18:19+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: user.py:55
+msgid "Official Discord rep!"
+msgstr "ಅಧಿಕೃತ ಡಿಸ್ಕಾರ್ಡ್ ಪ್ರತಿನಿಧಿ!"
+
+#: user.py:57 user.py:81
+msgid "Username"
+msgstr "ಬಳಕೆದಾರರ ಹೆಸರು"
+
+#: user.py:59
+msgid "Is a bot?"
+msgstr "ಬಾಟ್ ಆಗಿದ್ದಾರೆಯೇ?"
+
+#: user.py:60
+msgid "Yes."
+msgstr "ಹೌದು."
+
+#: user.py:60
+msgid "No!"
+msgstr "ಇಲ್ಲ!"
+
+#: user.py:78
+msgid "Added by"
+msgstr "ಸೇರಿಸಿದವರು"
+
+#: user.py:86 user.py:88
+msgid "Is a server booster?"
+msgstr "ಸಙ್ಘದ ಬೂಸ್ಟರ್ ಆಗಿದ್ದಾರೆಯೇ?"
+
+#: user.py:86
+msgid "No :-|"
+msgstr "ಇಲ್ಲ :-|"
+
+#: user.py:88
+msgid "Yes!"
+msgstr "ಹೌದು!"
+
+#: user.py:89
+msgid "Boosting since"
+msgstr "ಯಾವಾಗಿನಿನ್ದ ಬೂಸ್ಟ್ ಮಾಡುತ್ತಿದ್ದಾರೆ"
+
+#: user.py:94
+msgid "Joined this server on"
+msgstr "ಈ ಸಙ್ಘಕ್ಕೆ ಸೇರಿದ ಸಮಯ"
+
+#: user.py:99
+msgid "Created Discord account on"
+msgstr "ಡಿಸ್ಕಾರ್ಡ್ ಖಾತೆ ರಚಿಸಿದ ಸಮಯ"
+
+#: user.py:107
+msgid "Roles"
+msgstr "ಭೂಮಿಕೆಗಳು"
+
+#: user.py:107
+msgid "Role"
+msgstr "ಭೂಮಿಕೆ"
+
+#: user.py:111
+msgid "ID"
+msgstr "ಪರಿಚಯಾಙ್ಕ"

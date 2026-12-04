@@ -1,0 +1,50 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-05 18:18+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: delete_db.py:38
+msgid "There are no exisiting databases for this server."
+msgstr "ಈ ಸಙ್ಘಕ್ಕೆ ಯಾವುದೇ ದತ್ತಾಂಶನಿಧಿ ಇಲ್ಲ."
+
+#: delete_db.py:44
+#, python-brace-format
+msgid "Spam {rev}, having max interval of 2 seconds."
+msgstr "{rev} ಅನ್ನು ಪದೇ ಪದೇ ಕಳುಹಿಸಿ, ಪ್ರತಿ ಸಲ ಹೆಚ್ಚೆನ್ದರೆ ೨ ಸೆಕೆಣ್ಡುಗಳ ಅನ್ತರದಲ್ಲಿ."
+
+#: delete_db.py:46
+msgid "Don't worry, you've 5s to copy. Hope you've read help."
+msgstr "ಚಿನ್ತೆ ಬೇಡ, ಪ್ರತಿ ಮಾಡಿಕೊಳ್ಳಲು ನಿಮಗೆ ೫ ಸೆಕೆಣ್ಡು ಇದೆ. ನೀವು ಸಹಾಯ ನೋಡಿದ್ದೀರಿ ಅನ್ತ ಅನ್ದುಕೊಳ್ಳುತ್ತೇನೆ."
+
+#: delete_db.py:60
+msgid "So you're messing around. Nice. Get lost."
+msgstr "ಓಹೋ, ನೀನು ಆಟವಾಡುತ್ತಿದ್ದೀಯ. ಒಳ್ಳೆಯದು. ತೊಲಗು."
+
+#: delete_db.py:75
+#, python-brace-format
+msgid ""
+"Something happened.\n"
+"{error}"
+msgstr ""
+"ಏನೋ ಸಮಸ್ಯೆ ಆಯಿತು.\n"
+"{error}"
+
+#: delete_db.py:77
+msgid "Successfully deleted database!"
+msgstr "ದತ್ತಾಂಶನಿಧಿ ಅಳಿಸಿದೆ!"

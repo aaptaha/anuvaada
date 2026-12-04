@@ -1,0 +1,48 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-10-24 14:17+0530\n"
+"PO-Revision-Date: 2026-12-05 18:18+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: fetch_users.py:53 fetch_users.py:75 fetch_users.py:112
+msgid "I don't have access to guild. Please report!"
+msgstr "ವಿಚಿತ್ರ, ನನಗೆ ಸಙ್ಘವನ್ನು ತಲುಪಲು ಆಗುತ್ತಿಲ್ಲ... ದಯವಿಟ್ಟು ವಿಚಾರಸ್ಥಳದಲ್ಲಿ ತಿಳಿಸಿ!"
+
+#: fetch_users.py:59 fetch_users.py:118
+msgid "User {user_id} fetch HTTPException!"
+msgstr "ಬಳಕೆದಾರ {user_id} ಅವರನ್ನು ಪಡೆಯಲು ಆಗಲಿಲ್ಲ (HTTPException). ದಯವಿಟ್ಟು ವಿಚಾರಸ್ಥಳದಲ್ಲಿ ತಿಳಿಸಿ!"
+
+#: fetch_users.py:64
+msgid "{fool}, user {id} is already banned."
+msgstr "{fool}, ಬಳಕೆದಾರ {id} ಈಗಾಗಲೇ ನಿಷೇಧಿತರು. ಇಷ್ಟು ಆತುರ ಬೇಡ."
+
+#: fetch_users.py:81
+msgid "Member {user_id} fetch HTTPException!"
+msgstr "ಸದಸ್ಯ {user_id} ಅವರನ್ನು ಪಡೆಯಲು ಆಗಲಿಲ್ಲ (HTTPException). ದಯವಿಟ್ಟು ವಿಚಾರಸ್ಥಳದಲ್ಲಿ ತಿಳಿಸಿ!"
+
+#: fetch_users.py:98 fetch_users.py:106
+msgid "User with ID {user_id} doesn't exist, {fool}."
+msgstr "{user_id} ಪರಿಚಯಾಙ್ಕದ ಯಾವ ಬಳಕೆದಾರರೂ ಇಲ್ಲ! ಏನೇನೋ ಬರೆಯಬೇಡ, {fool}."
+
+#: fetch_users.py:128
+msgid "Cannot find multiple IDs which were provided."
+msgstr "ಕೊಟ್ಟ ಹಲವು ಪರಿಚಯಾಙ್ಕಗಳು ಸಿಗಲಿಲ್ಲ."
+
+#: fetch_users.py:132
+msgid "Errors were encountered. Please report!"
+msgstr "ಕೆಲವು ದೋಷಗಳು ಆದವು. ದಯವಿಟ್ಟು ವಿಚಾರಸ್ಥಳದಲ್ಲಿ ತಿಳಿಸಿ!"

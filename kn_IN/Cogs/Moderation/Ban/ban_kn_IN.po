@@ -1,0 +1,167 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-10-25 16:51+0530\n"
+"PO-Revision-Date: 2026-12-05 18:18+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: ban.py:46
+msgid "{fool} mod, give `ban members` perm."
+msgstr "{fool} ನಿಯಾಮಕ, ಮೊದಲು ನನಗೆ `ಸದಸ್ಯರನ್ನು ನಿಷೇಧಿಸುವ` ಅಧಿಕಾರ ಕೊಡು."
+
+#: ban.py:90
+msgid "How many days worth of messages to delete?"
+msgstr "ಇವರ ಹಿನ್ದಿನ ಎಷ್ಟು ದಿನಗಳ ಸನ್ದೇಶಗಳನ್ನು ಅಳಿಸಲಿ?"
+
+#: ban.py:91
+msgid "You can choose to"
+msgstr "ನೀವು ಬಯಸಿದರೆ"
+
+#: ban.py:92
+msgid "not notify members (press before day buttons), or"
+msgstr "(ಸದ್ಯ ಸಙ್ಘದಲ್ಲಿರುವ) ಸದಸ್ಯರಿಗೆ ತಿಳಿಸದೆ ನಿಷೇಧಿಸಬಹುದು (ದಿನಗಳನ್ನು ಆಯ್ಕೆಮಾಡುವ ಮೊದಲು ಅದನ್ನು ಒತ್ತಿ), ಅಥವಾ"
+
+#: ban.py:93
+msgid "cancel the process of banning."
+msgstr "ನಿಷೇಧಿಸುವುದನ್ನೇ ರದ್ದು ಮಾಡಬಹುದು."
+
+#: ban.py:94
+msgid "Use the buttons under 10 seconds."
+msgstr "೧೦ ಸೆಕೆಣ್ಡುಗಳೊಳಗೆ ಗುಣ್ಡಿ ಒತ್ತಿ."
+
+#: ban.py:95
+msgid "The default is 0 days."
+msgstr "ಪೂರ್ವನಿರ್ಧಾರಿತ: ೦ ದಿನ."
+
+#: ban.py:143
+msgid "Will not message the users about banning."
+msgstr "ಸದಸ್ಯರಿಗೆ ತಿಳಿಸದೆ ನಿಷೇಧಿಸುತ್ತೇನೆ."
+
+#: ban.py:154
+msgid "0 days"
+msgstr "೦ ದಿನ"
+
+#. TRANSLATORS: Used the unicode separators to increase button length. You may
+#. not require using them if plural and singular string lengths are same.  #
+#. noqa: E501
+#: ban.py:159
+msgid "  1 day  "
+msgstr "೧ ದಿನ"
+
+#: ban.py:163
+msgid "2 days"
+msgstr "೨ ದಿನ"
+
+#: ban.py:167
+msgid "3 days"
+msgstr "೩ ದಿನ"
+
+#: ban.py:171
+msgid "4 days"
+msgstr "೪ ದಿನ"
+
+#: ban.py:175
+msgid "5 days"
+msgstr "೫ ದಿನ"
+
+#: ban.py:179
+msgid "6 days"
+msgstr "೬ ದಿನ"
+
+#: ban.py:183
+msgid "7 days"
+msgstr "೭ ದಿನ"
+
+#: ban.py:188
+msgid "Don't msg them"
+msgstr "ತಿಳಿಸಬೇಡಿ"
+
+#: ban.py:195
+msgid "Cancel banning"
+msgstr "ನಿಷೇಧಿಸಬೇಡಿ"
+
+#: ban.py:216
+msgid ""
+"Slow down on your trigger-happiness.\n"
+"Not banning."
+msgstr ""
+"ನಿನ್ನ ಆತುರ ಸ್ವಲ್ಪ ಕಡಿಮೆ ಮಾಡು.\n"
+"ನಿನ್ನ ಕಾಟಕ್ಕೆ ಒಳಗಾದ ಆ ಬಡಪಾಯಿಯನ್ನು ನಿಷೇಧಿಸುತ್ತಿಲ್ಲ."
+
+#: ban.py:229
+msgid ""
+"You have been banned from {guild} for:\n"
+"{reason}"
+msgstr ""
+"ಈ ಕಾರಣಕ್ಕಾಗಿ ನಿಮ್ಮನ್ನು {guild} ಸಙ್ಘದಿನ್ದ ನಿಷೇಧಿಸಲಾಗಿದೆ:\n"
+"{reason}"
+
+#: ban.py:247 ban.py:267
+msgid "{fool}, why take away ban perm from me?"
+msgstr "{fool}, ನಿಷೇಧಿಸು ಅನ್ತ ಹೇಳಿ ಈಗ ಆ ಅಧಿಕಾರವನ್ನೇ ಯಾಕೆ ಕಿತ್ಕೊಳ್ತಿದ್ದೀಯ?"
+
+#: ban.py:252 ban.py:272
+msgid "Banning failed. Please report in the Meta server!"
+msgstr "ನಿಷೇಧಿಸಲು ಆಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ವಿಚಾರಸ್ಥಳದಲ್ಲಿ ತಿಳಿಸಿ!"
+
+#: ban.py:285
+msgid "Days worth of messages deleted"
+msgstr "ಹಿನ್ದಿನ ಇಷ್ಟು ದಿನಗಳ ಸನ್ದೇಶಗಳನ್ನು ಅಳಿಸಿದೆ"
+
+#: ban.py:289
+msgid "Days worth of messages deleted for each"
+msgstr "ಪ್ರತಿ ಬಳಕೆದಾರರ ಹಿನ್ದಿನ ಇಷ್ಟು ದಿನಗಳ ಸನ್ದೇಶಗಳನ್ನು ಅಳಿಸಿದೆ"
+
+#: ban.py:293
+msgid "Banned successfully!"
+msgstr "ನಿಷೇಧಿಸಿದೆ!"
+
+#: ban.py:294
+msgid "Banned"
+msgstr "ನಿಷೇಧಿಸಲಾಯಿತು"
+
+#: ban.py:302
+msgid "Banned users:"
+msgstr "ನಿಷೇಧಿತ ಬಳಕೆದಾರರು :"
+
+#: ban.py:303
+msgid "Banned user IDs:"
+msgstr "ನಿಷೇಧಿತ ಪರಿಚಯಾಙ್ಕಗಳು :"
+
+#: ban.py:310
+msgid "Too many people banned!"
+msgstr "ತುಮ್ಬಾ ಜನರನ್ನು ನಿಷೇಧಿಸಲಾಯಿತು!"
+
+#: ban.py:312
+msgid "Users"
+msgstr "ಬಳಕೆದಾರರು"
+
+#: ban.py:312
+msgid "User"
+msgstr "ಬಳಕೆದಾರ"
+
+#: ban.py:315
+msgid "IDs"
+msgstr "ಪರಿಚಯಾಙ್ಕಗಳು"
+
+#: ban.py:315
+msgid "ID"
+msgstr "ಪರಿಚಯಾಙ್ಕ"
+
+#: ban.py:318
+msgid "Reason"
+msgstr "ಕಾರಣ"

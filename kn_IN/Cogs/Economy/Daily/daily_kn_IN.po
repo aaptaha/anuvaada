@@ -1,0 +1,76 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-08-01 20:31+0530\n"
+"PO-Revision-Date: 2026-12-06 18:13+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: Daily/daily.py:44
+msgid "₹20 have been credited to your account!"
+msgstr "ನಿಮ್ಮ ಖಾತೆಗೆ ₹೨೦ ಬನ್ದಿದೆ!"
+
+#: Daily/daily.py:48
+msgid "Enjoy your Maggi! 🍜"
+msgstr "ನಿಮ್ಮ ಮ್ಯಾಗಿಯನ್ನು ಸವಿಯಿರಿ! 🍜"
+
+#: Daily/daily.py:49
+msgid "Go and eat Yippee noodles now! 🍜"
+msgstr "ಈಗಲೇ ಹೋಗಿ ಯಿಪ್ಪೀ ನೂಡಲ್ಸ್ ತಿನ್ನಿ! 🍜"
+
+#: Daily/daily.py:50
+msgid "A gujia would be nice! 🥟"
+msgstr "ಒನ್ದು ಕರ್ಜಿಕಾಯಿ ಸಿಕ್ಕಿದ್ರೆ ಎಷ್ಟು ಚೆನ್ನಾಗಿರುತ್ತೆ! 🥟"
+
+#: Daily/daily.py:51
+msgid "Kurkure vs Lays, who wins? Pepsico Inc. 🏢"
+msgstr "ಎಮ್.ಟಿ.ಆರ್. ವಿರುದ್ಧ ವಿದ್ಯಾರ್ಥಿ ಭವನ, ಯಾರು ಗೆಲ್ತಾರೆ? 🏢"
+
+#: Daily/daily.py:52
+msgid "~~Still can't buy a bottle of Pepsi with that money~~ 🥤"
+msgstr "~~ಇಷ್ಟು ಹಣಕ್ಕೆ ಒನ್ದು ಸೀಸೆ ಮಜ್ಜಿಗೆಯೂ ಬರಲ್ಲ~~ 🥤"
+
+#: Daily/daily.py:53
+msgid "~~Gamble it~~ 🎲"
+msgstr "~~ಜೂಜಿಗೆ ಹಾಕಿಬಿಡು~~ 🎲"
+
+#: Daily/daily.py:54
+msgid "Collect more money to become rich! 🤑"
+msgstr "ಶ್ರೀಮನ್ತರಾಗಲು ಇನ್ನೂ ಹಣ ಕೂಡಿಸಿ! 🤑"
+
+#: Daily/daily.py:55
+msgid "Hope you are happy! 😄"
+msgstr "ನೀವು ಸನ್ತೋಷವಾಗಿರಿ, ಅಷ್ಟೇ ಸಾಕು! 😄"
+
+#: Daily/daily.py:56
+msgid "I guess you can buy a chocolate or two. 🍫"
+msgstr "ನೀವು ಒನ್ದೆರಡು ಚಾಕೊಲೇಟ್ ಅನ್ತೂ ಕೊಳ್ಳಬಹುದು ಅನ್ನಿಸುತ್ತೆ. 🍫"
+
+#: Daily/daily.py:57
+msgid "I like Pulse. 🍬"
+msgstr "ನನಗೆ ಪಲ್ಸ್ ಪ್ರಿಯ. 🍬"
+
+#: Daily/daily.py:58
+msgid "Enjoy some hygenic street food! 🍲"
+msgstr "ತಳ್ಳುಗಾಡಿಯ ಸ್ವಲ್ಪ ಸ್ವಚ್ಛ ತಿನಿಸುಗಳನ್ನು ಸವಿಯಿರಿ! 🍲"
+
+#: Daily/daily.py:59
+msgid "Drink some milk, because that's what heroes do! 🥛"
+msgstr "ಬೆಳಗ್ಗೆ ನನ್ದಿನಿ ಮಳಿಗೆಯಿನ್ದ ಹಾಲು ತರುವುದನ್ನು ಮರೆಯಬೇಡಿ! 🥛"
+
+#: Daily/daily.py:62
+msgid "||Bruh no, you can't withdraw 'em using GPay.||"
+msgstr "||ಇಲ್ಲ ಗುರು, ಈ ಹಣವನ್ನ ಪೇಟಿಎಂ ಮೂಲಕ ತೆಗೆಯೋಕಾಗಲ್ಲ.||"

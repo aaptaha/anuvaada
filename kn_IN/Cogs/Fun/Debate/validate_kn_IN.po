@@ -1,0 +1,49 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-05 18:18+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: validate.py:27
+msgid "I need `manage roles` to manage the debate."
+msgstr "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಮೂರ್ಖ ಸಙ್ಘ ನಿಯಾಮಕರಿಗೆ ನನಗೆ `ಭೂಮಿಕೆ ಪ್ರಬನ್ಧನೆ` ಅಧಿಕಾರ ಕೊಡಲು ಹೇಳಿ, ಆಗ ನಾನು ತರ್ಕ ನೋಡಿಕೊಳ್ಳಬಹುದು."
+
+#: validate.py:31
+msgid "Ping other members to debate with."
+msgstr "ಏ, ನಿನ್ನ ಜೊತೆಗೇ ತರ್ಕ ಮಾಡಬೇಕಿದ್ರೆ, ಡಿಸ್ಕಾರ್ಡನ್ನೇ ಬಿಟ್ಟುಬಿಡು. ಇಲ್ಲಾ ಅನ್ದ್ರೆ, ನೀನು ತರ್ಕ ಮಾಡಬಹುದಾದ ಬೇರೆ ಕೆಲವು ಸದಸ್ಯರನ್ನ ಉಲ್ಲೇಖಿಸು."
+
+#: validate.py:36
+msgid "Yeah no, I'm not gonna waste time debating with you."
+msgstr "ಊಹೂಂ, ನಿನ್ನ ಜೊತೆ ತರ್ಕ ಮಾಡಿ ನನ್ನ ಸಮಯ ಹಾಳು ಮಾಡಲ್ಲ."
+
+#: validate.py:38
+msgid "Why do you want to debate with bots? Get a life!"
+msgstr "ನಿನಗೆ ಬಾಟುಗಳ ಜೊತೆ ತರ್ಕ ಯಾಕೆ ಬೇಕು? ಜೀವನದಲ್ಲಿ ಏನಾದ್ರೂ ಉಪಯೋಗದ ಕೆಲಸ ಮಾಡು!"
+
+#: validate.py:43
+msgid "Promote me above the mentioned non-admins."
+msgstr ""
+"ತರ್ಕ ನಡೆಸಲು ನನ್ನ ಭೂಮಿಕೆ ಪದಾನುಕ್ರಮದಲ್ಲಿ ಉಲ್ಲೇಖಿಸಿದ ಎಲ್ಲ ಸದಸ್ಯರಿಗಿನ್ತ (ಪ್ರಶಾಸಕರನ್ನು ಬಿಟ್ಟು) ಮೇಲಿರಬೇಕು, ಯಾಕೆನ್ದರೆ ತರ್ಕ ನಡೆಯುವಾಗ ಅಧಿಕಾರಗಳನ್ನು ನೋಡಿಕೊಳ್ಳಬೇಕಾಗುತ್ತದೆ.\n"
+"\n"
+"ದಯವಿಟ್ಟು ನನಗೆ ಪದೋನ್ನತಿ ಕೊಡಿ!"
+
+#: validate.py:47
+msgid "Give the topic of the debate."
+msgstr ""
+"ಓಯ್, ನೀನು ತರ್ಕ ಮಾಡುವ ವಿಷಯ ಹೇಳಬೇಕು.\n"
+"ನೀನು ಎನ್ತಹ ಬುದ್ಧಿಜೀವಿ?"

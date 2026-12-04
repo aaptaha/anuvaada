@@ -1,0 +1,70 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2022 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2022-01-22 15:58+0530\n"
+"PO-Revision-Date: 2026-12-05 18:19+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: say.py:69
+msgid "What to say? Can't speak nothing!"
+msgstr "ನಾನು ಏನು ಹೇಳಬೇಕು ಅನ್ತೀರಿ? ಶೂನ್ಯವನ್ನು ನಾನು `ಹೇಳಲಾರೆ`!"
+
+#: say.py:134
+msgid "Title too big. Max 256 chars only. Forgot to use `--body`?"
+msgstr ""
+"ಶೀರ್ಷಿಕೆ ತುಮ್ಬಾ ದೊಡ್ಡದಿದೆ! ಶೀರ್ಷಿಕೆಯಲ್ಲಿ ಹೆಚ್ಚೆನ್ದರೆ ೨೫೬ ಅಕ್ಷರಗಳು ಇರಬಹುದು.\n"
+"`--ವಿವರಣೆ` ಬಳಸಲು ಮರೆತಿರಾ?"
+
+#: say.py:176
+msgid "Invalid URL (`{url}`) for the image/thumbnail. ({status}, {reason})"
+msgstr "ಚಿತ್ರ/ಲಘುಚಿತ್ರಕ್ಕೆ ಅಮಾನ್ಯ ಕೊಣ್ಡಿ (`{url}`). ({status}, {reason})"
+
+#: say.py:190 say.py:230
+msgid "Filetype not supported for images."
+msgstr "ಈ ಪ್ರಕಾರದ ಕಡತ ಚಿತ್ರಗಳಿಗೆ ನಡೆಯುವುದಿಲ್ಲ."
+
+#: say.py:197
+msgid "Error while connecting to `{url}` !"
+msgstr "`{url}` ಜೊತೆ ಸಮ್ಪರ್ಕಿಸುವಾಗ ದೋಷ!"
+
+#: say.py:207
+msgid "Should be 2 attachments (image and thumbnail)."
+msgstr "ಎರಡು ಕಡತಗಳಿರಬೇಕು – ಒನ್ದು ಚಿತ್ರಕ್ಕೆ, ಮತ್ತು ಒನ್ದು ಲಘುಚಿತ್ರಕ್ಕೆ."
+
+#: say.py:212
+msgid "Using the first two attachments."
+msgstr "ಮೊದಲ ಎರಡು ಕಡತಗಳನ್ನು ಬಳಸುತ್ತೇನೆ."
+
+#: say.py:220 say.py:225
+msgid "Using the first attachment."
+msgstr "ಮೊದಲ ಕಡತವನ್ನು ಬಳಸುತ್ತೇನೆ."
+
+#: say.py:245
+msgid "Image's file size is too large!"
+msgstr "ಚಿತ್ರದ ಕಡತದ ಗಾತ್ರ ತುಮ್ಬಾ ದೊಡ್ಡದಿದೆ!"
+
+#: say.py:253
+msgid "Thumbnail's file size is too large!"
+msgstr "ಲಘುಚಿತ್ರದ ಕಡತದ ಗಾತ್ರ ತುಮ್ಬಾ ದೊಡ್ಡದಿದೆ!"
+
+#: say.py:269
+msgid "Said"
+msgstr "ಹೇಳಲಾಯಿತು"
+
+#: say.py:291
+msgid "Too long! Body can have at most 4096 characters, footer 2048, and all text together 6000."
+msgstr "ಪಠ್ಯ ತುಮ್ಬಾ ಉದ್ದವಿದೆ! ವಿವರಣೆಯಲ್ಲಿ ಹೆಚ್ಚೆನ್ದರೆ ೪೦೯೬ ಅಕ್ಷರ, ಅಡಿಬರಹದಲ್ಲಿ ೨೦೪೮, ಮತ್ತು ಒಟ್ಟು ಪಠ್ಯದಲ್ಲಿ ೬೦೦೦ ಅಕ್ಷರ ಇರಬಹುದು."

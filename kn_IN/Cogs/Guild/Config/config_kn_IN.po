@@ -1,0 +1,89 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-02 19:56+0530\n"
+"PO-Revision-Date: 2026-12-06 18:13+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: config.py:41
+msgid "Server configuration!"
+msgstr "ಸಙ್ಘದ ವಿನ್ಯಾಸ!"
+
+#: config.py:45
+msgid "DB doesn't exist. Recreate it."
+msgstr "ದತ್ತಾಂಶನಿಧಿ ಇಲ್ಲ. ಅದನ್ನು ಮತ್ತೆ ರಚಿಸಿ."
+
+#: config.py:57 config.py:122
+msgid "Change mute role"
+msgstr "ಮೂಕ ಭೂಮಿಕೆ ಬದಲಿಸಿ"
+
+#: config.py:60 config.py:96
+msgid "Not set."
+msgstr "ನಿರ್ಧರಿಸಿಲ್ಲ."
+
+#: config.py:61 config.py:122
+msgid "Set mute role"
+msgstr "ಮೂಕ ಭೂಮಿಕೆ ನಿರ್ಧರಿಸಿ"
+
+#: config.py:64
+msgid "Mute role"
+msgstr "ಮೂಕ ಭೂಮಿಕೆ"
+
+#: config.py:72
+msgid "Deletboard"
+msgstr "ವಿಲುಪ್ತಫಲಕ"
+
+#: config.py:72 config.py:125
+msgid "Set up deletboard"
+msgstr "ವಿಲುಪ್ತಫಲಕ ಅಳವಡಿಸಿ"
+
+#: config.py:73 config.py:128
+msgid "Disable deletboard"
+msgstr "ವಿಲುಪ್ತಫಲಕ ತೆಗೆಯಿರಿ"
+
+#: config.py:74
+msgid "Anyboard"
+msgstr "ಯಾವುದೇಫಲಕ"
+
+#: config.py:74 config.py:131
+msgid "Set up anyboard"
+msgstr "ಯಾವುದೇಫಲಕ ಅಳವಡಿಸಿ"
+
+#: config.py:75 config.py:134
+msgid "Disable anyboard"
+msgstr "ಯಾವುದೇಫಲಕ ತೆಗೆಯಿರಿ"
+
+#: config.py:97 config.py:137
+msgid "Set up debate"
+msgstr "ತರ್ಕ ಅಳವಡಿಸಿ"
+
+#: config.py:101
+#, python-brace-format
+msgid "Debates will happen in {debate_channel}, and moderated by {debate_mod_role}."
+msgstr "ತರ್ಕಗಳು {debate_channel} ಚಾನೆಲಿನಲ್ಲಿ ನಡೆಯುತ್ತವೆ, ಮತ್ತು {debate_mod_role} ಅವುಗಳನ್ನು ನಿಯಮನ ಮಾಡುತ್ತಾರೆ."
+
+#: config.py:107 config.py:140
+msgid "Disable debate"
+msgstr "ತರ್ಕ ತೆಗೆಯಿರಿ"
+
+#: config.py:110
+msgid "Debate"
+msgstr "ತರ್ಕ"
+
+#: config.py:144
+msgid "This was unexpected... Please report in the meta server!"
+msgstr "ಇದು ಅನಿರೀಕ್ಷಿತ... ದಯವಿಟ್ಟು ವಿಚಾರಸ್ಥಳದಲ್ಲಿ ತಿಳಿಸಿ!"

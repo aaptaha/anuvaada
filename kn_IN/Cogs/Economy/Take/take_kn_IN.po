@@ -1,0 +1,56 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-08-01 20:32+0530\n"
+"PO-Revision-Date: 2026-12-05 18:17+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: Take/take.py:56
+msgid "`Taking` implies another person, {fool}."
+msgstr "{fool}, `ತೆಗೆದುಕೊ` ಅನ್ದರೆ ನೀನು ಹಣ ತೆಗೆದುಕೊಳ್ತಿರೋ ಬೇರೆ ಯಾರೋ ಇದ್ದಾರೆ ಅನ್ತ."
+
+#: Take/take.py:61
+msgid "Bots don't get to have money, {fool}!"
+msgstr "{fool}, ಬಾಟುಗಳು ಹಣ ಇಟ್ಟುಕೊಳ್ಳುವನ್ತಿಲ್ಲ!"
+
+#: Take/take.py:62
+msgid "Why are you on Discord?"
+msgstr "ನೀನು ಡಿಸ್ಕಾರ್ಡಿನಲ್ಲಿ ಯಾಕಿದ್ದೀಯ?"
+
+#: Take/take.py:67
+msgid "`Taking` implies something, {fool}."
+msgstr "{fool}, `ತೆಗೆದುಕೊ` ಅನ್ದರೆ ನೀನು ಏನನ್ನೋ ತೆಗೆದುಕೊಳ್ತಿದ್ದೀಯ ಅನ್ತ."
+
+#: Take/take.py:68
+msgid "How much money are you taking from the poor guy?"
+msgstr "ಆ ಬಡಪಾಯಿಯಿನ್ದ ಎಷ್ಟು ಹಣ ಕಸಿಯಬೇಕು ನಿನಗೆ?"
+
+#: Take/take.py:88
+msgid "That guy is broke, {fool}. Doesn't have that much ₹₹₹."
+msgstr "{fool}, ಅವರು ಈಗಾಗಲೇ ಬೀದಿಯಲ್ಲಿದ್ದಾರೆ. ಅವರ ಬಳಿ ಅಷ್ಟು ₹₹₹ ಇಲ್ಲ."
+
+#: Take/take.py:110
+msgid "{member} successful vanished his money!"
+msgstr "{member} ಅವರು ತಮ್ಮ ಹಣವನ್ನೇ ಮಾಯ ಮಾಡಿದರು!"
+
+#: Take/take.py:116
+msgid "₹{money} from {member} has been confiscated!"
+msgstr "{member} ಅವರಿನ್ದ ₹{money} ಮುಟ್ಟುಗೋಲು ಹಾಕಲಾಗಿದೆ!"
+
+#: Take/take.py:120
+msgid "Confiscated"
+msgstr "ಮುಟ್ಟುಗೋಲು"

@@ -1,0 +1,88 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-10-25 16:52+0530\n"
+"PO-Revision-Date: 2026-12-05 18:18+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: validation_strings.py:24
+msgid "Who are you muting, {fool}?"
+msgstr "{fool}, ನೀನು ಯಾರನ್ನು ಮೂಕಗೊಳಿಸುತ್ತಿದ್ದೀಯ?"
+
+#: validation_strings.py:27
+msgid "Not muting myself. Why mute me :("
+msgstr "ನಾನು ನನ್ನನ್ನೇ ಮೂಕಗೊಳಿಸಲ್ಲ. ನನ್ನನ್ನ ಯಾಕೆ ಮೂಕಗೊಳಿಸ್ತೀಯ :("
+
+#: validation_strings.py:30
+msgid "{owner}, {member} wanna get muted. I've got no perms."
+msgstr ""
+"ನಮಸ್ಕಾರ {owner}, {member} ಅವರಿಗೆ ಬಾಯಿ ಹೊಲಿಸಿಕೊಳ್ಳಬೇಕನ್ತೆ.\n"
+"ಒಳ್ಳೆ ಗೆಳೆಯನ ಹಾಗೆ ನಾನು ನಿಮಗಾಗಿ ಇದನ್ನು ಮಾಡುತ್ತಿದ್ದೆ, ಆದರೆ ನನಗೆ ಅದರ ಅನುಮತಿ ಇಲ್ಲ."
+
+#: validation_strings.py:35
+msgid "Why?...... Okay, mute yourself."
+msgstr "ಯಾಕೆ?...... ಸರಿ, ನೀನೇ ಸುಮ್ಮನಾಗು."
+
+#: validation_strings.py:38
+msgid "I cannot mute {member}, promote me."
+msgstr "ನಾನು {member} ಅವರನ್ನು ಮೂಕಗೊಳಿಸಲು ಆಗುವುದಿಲ್ಲ, ದಯವಿಟ್ಟು ನನಗೆ ಪದೋನ್ನತಿ ಕೊಡಿ."
+
+#: validation_strings.py:41
+msgid "You cannot mute {member}, get a promotion."
+msgstr "ನೀವು {member} ಅವರನ್ನು ಮೂಕಗೊಳಿಸಲು ಆಗುವುದಿಲ್ಲ, ಮೊದಲು ನಿಮಗೆ ಪದೋನ್ನತಿ ಸಿಗಲಿ."
+
+#: validation_strings.py:44
+msgid "Cannot mute anyone mentioned! :("
+msgstr "ನೀವು ಉಲ್ಲೇಖಿಸಿದ ಯಾರನ್ನೂ ಮೂಕಗೊಳಿಸಲು ಆಗಲಿಲ್ಲ! :("
+
+#: validation_strings.py:47
+msgid "{user} gave no reason for muting."
+msgstr "{user} ಅವರು ಮೂಕಗೊಳಿಸಲು ಯಾವುದೇ ಕಾರಣ ಕೊಡಲಿಲ್ಲ."
+
+#: validation_strings.py:68
+msgid "Who are you unmuting, {fool}?"
+msgstr "{fool}, ನೀನು ಯಾರಿಗೆ ಮತ್ತೆ ಮಾತಾಡಲು ಬಿಡುತ್ತಿದ್ದೀಯ?"
+
+#: validation_strings.py:71
+msgid "I am not gonna change my permissions myself."
+msgstr "ನನ್ನ ಅನುಮತಿಯನ್ನು ನಾನೇ ಬದಲಿಸಿಕೊಳ್ಳುವುದಿಲ್ಲ."
+
+#: validation_strings.py:74
+msgid "{owner}, {member} wanna get unmuted. I've got no perms."
+msgstr ""
+"ನಮಸ್ಕಾರ {owner}, {member} ಅವರಿಗೆ ಮತ್ತೆ ಮಾತಾಡುವ ಅನುಮತಿ ಬೇಕನ್ತೆ.\n"
+"ಒಳ್ಳೆ ಗೆಳೆಯನ ಹಾಗೆ ನಾನು ನಿಮಗಾಗಿ ಇದನ್ನು ಮಾಡುತ್ತಿದ್ದೆ, ಆದರೆ ನನಗೆ ಅದರ ಅನುಮತಿ ಇಲ್ಲ."
+
+#: validation_strings.py:79
+msgid "Why?...... Okay, unmute yourself."
+msgstr "ಯಾಕೆ?...... ಸರಿ, ನಿನಗೆ ನೀನೇ ಮಾತಾಡುವ ಅನುಮತಿ ಕೊಟ್ಟುಕೋ."
+
+#: validation_strings.py:82
+msgid "I cannot unmute {member}, promote me."
+msgstr "ನಾನು {member} ಅವರಿಗೆ ಮಾತಾಡುವ ಅನುಮತಿ ಕೊಡಲು ಆಗುವುದಿಲ್ಲ, ದಯವಿಟ್ಟು ನನಗೆ ಪದೋನ್ನತಿ ಕೊಡಿ."
+
+#: validation_strings.py:85
+msgid "You cannot unmute {member}, get a promotion."
+msgstr "ನೀವು {member} ಅವರಿಗೆ ಮಾತಾಡುವ ಅನುಮತಿ ಕೊಡಲು ಆಗುವುದಿಲ್ಲ, ಮೊದಲು ನಿಮಗೆ ಪದೋನ್ನತಿ ಸಿಗಲಿ."
+
+#: validation_strings.py:88
+msgid "Cannot unmute anyone mentioned! :("
+msgstr "ನೀವು ಉಲ್ಲೇಖಿಸಿದ ಯಾರಿಗೂ ಮಾತಾಡುವ ಅನುಮತಿ ಕೊಡಲು ಆಗಲಿಲ್ಲ! :("
+
+#: validation_strings.py:91
+msgid "{user} gave no reason for unmuting."
+msgstr "{user} ಅವರು ಮಾತಾಡುವ ಅನುಮತಿಯನ್ನು ಮರಳಿ ಕೊಡಲು ಯಾವುದೇ ಕಾರಣ ಕೊಡಲಿಲ್ಲ."

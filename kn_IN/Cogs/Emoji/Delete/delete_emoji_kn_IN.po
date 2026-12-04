@@ -1,0 +1,73 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-08-06 11:20+0530\n"
+"PO-Revision-Date: 2026-12-06 18:13+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Kannada\n"
+"Language: kn_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: delete_emoji.py:36
+msgid "{fool} mod, give `manage emojis` perm."
+msgstr "{fool} ನಿಯಾಮಕ, ಮೊದಲು ನನಗೆ `ಎಮೋಜಿ ಪ್ರಬನ್ಧನೆ` ಅಧಿಕಾರ ಕೊಡು."
+
+#: delete_emoji.py:42
+msgid ""
+"What are you deleting?\n"
+"Why do you have emoji permissions?"
+msgstr ""
+"ನೀನು ಏನನ್ನು ಅಳಿಸುತ್ತಿದ್ದೀಯ?\n"
+"ನಿನ್ನ ಬಳಿ ಎಮೋಜಿ ಅಧಿಕಾರ ಯಾಕಿದೆ?"
+
+#: delete_emoji.py:48
+msgid ""
+"Nice try, but I'm not Thanos.\n"
+"Try next time with __this server's__ custom emojis."
+msgstr ""
+"ಒಳ್ಳೆ ಪ್ರಯತ್ನ, ಆದರೆ ನಾನು ರಾಕಿ ಭಾಯ್ ಅಲ್ಲ.\n"
+"ಮುನ್ದಿನ ಸಲ __ಈ ಸಙ್ಘದ__ ಸ್ವನ್ತ ಎಮೋಜಿಗಳೊಡನೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#: delete_emoji.py:61
+msgid ""
+"An error occurred. Try again __later__.\n"
+"(Forbidden 403)"
+msgstr ""
+"ಏನೋ ದೋಷ ಆಯಿತು. ದಯವಿಟ್ಟು __ಸ್ವಲ್ಪ ಹೊತ್ತಿನ ನನ್ತರ__ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.\n"
+"(ನಿಷಿದ್ಧ ೪೦೩)"
+
+#: delete_emoji.py:64
+msgid ""
+"An error occurred. Try again __later__.\n"
+"(Code {code})"
+msgstr ""
+"ಏನೋ ದೋಷ ಆಯಿತು. ದಯವಿಟ್ಟು __ಸ್ವಲ್ಪ ಹೊತ್ತಿನ ನನ್ತರ__ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.\n"
+"(ಕೂಟಸಙ್ಕೇತ {code})"
+
+#: delete_emoji.py:68
+msgid "An error occurred. Try again __later__."
+msgstr "ಏನೋ ದೋಷ ಆಯಿತು. ದಯವಿಟ್ಟು __ಸ್ವಲ್ಪ ಹೊತ್ತಿನ ನನ್ತರ__ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#. TRANSLATORS: The following strings are for embeds.
+#: delete_emoji.py:72
+msgid "{emoji_name} is now deleted!"
+msgstr "{emoji_name} ಅನ್ನು ಅಳಿಸಿದೆ!"
+
+#: delete_emoji.py:73
+msgid "Deleted"
+msgstr "ಅಳಿಸಲಾಯಿತು"
+
+#: delete_emoji.py:75
+msgid "Tip: The `add_emoji` command adds new emotes!"
+msgstr "ಸಲಹೆ: `ಎಮೋಜಿ_ಸೇರಿಸು` ಆದೇಶದಿನ್ದ ಹೊಸ ಎಮೋಜಿ ಸೇರಿಸಬಹುದು!"
