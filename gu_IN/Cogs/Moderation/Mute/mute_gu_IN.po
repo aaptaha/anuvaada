@@ -1,0 +1,81 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-10-25 18:37+0530\n"
+"PO-Revision-Date: 2026-12-06 18:13+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: mute.py:42
+msgid "{fool} mod, give `manage roles` perm."
+msgstr "{fool} નિયામક, પહેલાં મને `ભૂમિકા પ્રબન્ધન`નો અધિકાર આપ."
+
+#. TRANSLATORS: This is a command line flag, include -- at start
+#: mute.py:49
+msgid "--force"
+msgstr "--પ્રત્યાદેશ"
+
+#: mute.py:81
+msgid "I have perm, but can't add, as mute role is higher. Promote me."
+msgstr "મારી પાસે ભૂમિકા પ્રબન્ધનની અનુમતિ તો છે, પણ હું મૂક ભૂમિકા આપી શકતો નથી, કારણ કે એ પદાનુક્રમમાં મારાથી ઉપર છે. કૃપા કરીને મારી પદોન્નતિ કરો."
+
+#: mute.py:88
+msgid "You have perm, but can't add, as mute role is higher. Ask for promotion."
+msgstr "તમારી પાસે ભૂમિકા પ્રબન્ધનની અનુમતિ તો છે, પણ તમે મૂક ભૂમિકા આપી શકતા નથી, કારણ કે એ પદાનુક્રમમાં તમારાથી ઉપર છે. પ્રશાસકો પાસે પદોન્નતિ માગો."
+
+#: mute.py:118
+msgid "{member} is already muted by me!"
+msgstr "{member}ને મેં પહેલેથી જ ચૂપ કરી રાખ્યા છે!"
+
+#: mute.py:121
+msgid "{members} are already muted by me!"
+msgstr "{members}ને મેં પહેલેથી જ ચૂપ કરી રાખ્યા છે!"
+
+#: mute.py:125
+msgid "Perhaps you wanted to unmute?"
+msgstr "કદાચ તમે નિર્મૂક કરવા માગતા હતા?"
+
+#: mute.py:129
+msgid ""
+"Use `--force` for {members} if sure, sometimes {fool} mod manually "
+"unmutes instead of using `unmute`."
+msgstr ""
+"જો તમે નિશ્ચિત હો કે {members}ને ચૂપ કરવાના છે, તો કારણની પહેલાં `--પ્રત્યાદેશ` વાપરો.\n"
+"ક્યારેક એવું બને કે કોઈ {fool} નિયામકે `નિર્મૂક` આદેશ વિના જાતે જ નિર્મૂક કરી દીધા હોય."
+
+#: mute.py:169
+msgid "Muted the motormouth!"
+msgstr "બકબક કરનાર હવે ચૂપ!"
+
+#: mute.py:170
+msgid "{member} needs to shut up and relax!"
+msgstr "{member}એ શાન્તિથી ચૂપ રહીને આરામ કરવો જોઈએ!"
+
+#: mute.py:173
+msgid "Muted the motormouths!"
+msgstr "બકબક કરનારા હવે ચૂપ!"
+
+#: mute.py:174
+msgid "{members} need to shut up and relax!"
+msgstr "{members}એ શાન્તિથી ચૂપ રહીને આરામ કરવો જોઈએ!"
+
+#: mute.py:179 mute.py:182
+msgid "Reason:"
+msgstr "કારણ :"
+
+#: mute.py:185
+msgid "Muted"
+msgstr "ચૂપ કરાયા"

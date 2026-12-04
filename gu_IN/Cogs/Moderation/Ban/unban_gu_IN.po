@@ -1,0 +1,108 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-10-25 16:51+0530\n"
+"PO-Revision-Date: 2026-12-05 19:33+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: unban.py:31
+msgid ""
+"User ID(s)???\n"
+"Ghosts cannot be unbanned."
+msgstr ""
+"વપરાશકર્તાઓના પરિચયાઙ્ક ક્યાં છે?\n"
+"હવે એમ ન કહેતો કે તું કોઈ ભૂત પરથી પ્રતિબન્ધ હટાવે છે!"
+
+#: unban.py:37
+msgid "{fool} mod, give `ban members` perm."
+msgstr "{fool} નિયામક, પહેલાં મને `સદસ્યો પર પ્રતિબન્ધ મૂકવાનો` અધિકાર આપ."
+
+#: unban.py:54
+msgid "User with ID {user_id} is not banned / exist."
+msgstr "{user_id} પરિચયાઙ્કવાળા વપરાશકર્તા પર કાં તો પ્રતિબન્ધ નથી, કાં તો એ છે જ નહીં."
+
+#: unban.py:68
+msgid "Cannot find anyone who's banned out of the given IDs :("
+msgstr "આપેલા પરિચયાઙ્કોમાં એવું કોઈ ન મળ્યું જેના પર પ્રતિબન્ધ હોય :("
+
+#: unban.py:78
+msgid "No reason, why? Bad mod. Apologise to the users."
+msgstr "કારણ વિના? કેમ? બહુ ખરાબ નિયામક છે તું. વપરાશકર્તાઓની ક્ષમા માગ."
+
+#: unban.py:79
+msgid "{author} renders an unconditional apology on behalf of {guild}."
+msgstr "{guild} વતી {author} નિરુપાધિક ક્ષમા માગે છે."
+
+#: unban.py:95
+msgid "No reason given."
+msgstr "કોઈ કારણ આપ્યું નથી."
+
+#: unban.py:101
+msgid "{fool}, why take away ban perm from me?"
+msgstr "{fool}, મને પ્રતિબન્ધ હટાવવાનું કહ્યું ને હવે એ જ અધિકાર કેમ છીનવી લે છે?"
+
+#: unban.py:106
+msgid "Unbanning failed. Please report in the Meta server!"
+msgstr "પ્રતિબન્ધ હટાવી ન શક્યો. કૃપા કરીને વિચારસ્થળમાં જણાવો!"
+
+#: unban.py:130
+msgid "Unbanned successfully!"
+msgstr "પ્રતિબન્ધ હટાવી દીધો!"
+
+#: unban.py:131
+msgid "Unbanned"
+msgstr "અપ્રતિબન્ધિત"
+
+#: unban.py:138
+msgid "Unbanned users:"
+msgstr "અપ્રતિબન્ધિત વપરાશકર્તા :"
+
+#: unban.py:139
+msgid "Unbanned user IDs:"
+msgstr "અપ્રતિબન્ધિત પરિચયાઙ્ક :"
+
+#: unban.py:146
+msgid "Too many people unbanned!"
+msgstr "ઘણા બધા વપરાશકર્તાઓ પરથી પ્રતિબન્ધ હટાવ્યો!"
+
+#: unban.py:148
+msgid "Users"
+msgstr "વપરાશકર્તા"
+
+#: unban.py:148
+msgid "User"
+msgstr "વપરાશકર્તા"
+
+#: unban.py:151
+msgid "IDs"
+msgstr "પરિચયાઙ્ક"
+
+#: unban.py:151
+msgid "ID"
+msgstr "પરિચયાઙ્ક"
+
+#: unban.py:156
+msgid "Reasons for ban"
+msgstr "પ્રતિબન્ધ મૂકવાનાં કારણો"
+
+#: unban.py:156
+msgid "Reason for ban"
+msgstr "પ્રતિબન્ધ મૂકવાનું કારણ"
+
+#: unban.py:160
+msgid "Reason for unban"
+msgstr "પ્રતિબન્ધ હટાવવાનું કારણ"

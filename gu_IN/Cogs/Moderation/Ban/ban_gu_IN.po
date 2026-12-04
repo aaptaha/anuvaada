@@ -1,0 +1,167 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-10-25 16:51+0530\n"
+"PO-Revision-Date: 2026-12-05 18:13+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: ban.py:46
+msgid "{fool} mod, give `ban members` perm."
+msgstr "{fool} નિયામક, પહેલાં મને `સદસ્યો પર પ્રતિબન્ધ મૂકવાનો` અધિકાર આપ."
+
+#: ban.py:90
+msgid "How many days worth of messages to delete?"
+msgstr "એમના પાછલા કેટલા દિવસના સન્દેશ હટાવું?"
+
+#: ban.py:91
+msgid "You can choose to"
+msgstr "તમે ચાહો તો"
+
+#: ban.py:92
+msgid "not notify members (press before day buttons), or"
+msgstr "(અત્યારે સઙ્ઘમાં હોય એવા) સદસ્યોને જણાવ્યા વિના પ્રતિબન્ધ મૂકી શકો છો (દિવસ પસન્દ કરતાં પહેલાં એ દબાવો), અથવા"
+
+#: ban.py:93
+msgid "cancel the process of banning."
+msgstr "પ્રતિબન્ધ મૂકવાનું જ રદ કરી શકો છો."
+
+#: ban.py:94
+msgid "Use the buttons under 10 seconds."
+msgstr "૧૦ સૅકણ્ડની અન્દર બટન દબાવો."
+
+#: ban.py:95
+msgid "The default is 0 days."
+msgstr "પૂર્વનિર્ધારિત: ૦ દિવસ."
+
+#: ban.py:143
+msgid "Will not message the users about banning."
+msgstr "સદસ્યોને જણાવ્યા વિના પ્રતિબન્ધ મૂકીશ."
+
+#: ban.py:154
+msgid "0 days"
+msgstr "૦ દિવસ"
+
+#. TRANSLATORS: Used the unicode separators to increase button length. You may
+#. not require using them if plural and singular string lengths are same.  #
+#. noqa: E501
+#: ban.py:159
+msgid "  1 day  "
+msgstr "૧ દિવસ"
+
+#: ban.py:163
+msgid "2 days"
+msgstr "૨ દિવસ"
+
+#: ban.py:167
+msgid "3 days"
+msgstr "૩ દિવસ"
+
+#: ban.py:171
+msgid "4 days"
+msgstr "૪ દિવસ"
+
+#: ban.py:175
+msgid "5 days"
+msgstr "૫ દિવસ"
+
+#: ban.py:179
+msgid "6 days"
+msgstr "૬ દિવસ"
+
+#: ban.py:183
+msgid "7 days"
+msgstr "૭ દિવસ"
+
+#: ban.py:188
+msgid "Don't msg them"
+msgstr "જણાવશો નહીં"
+
+#: ban.py:195
+msgid "Cancel banning"
+msgstr "પ્રતિબન્ધ ન મૂકો"
+
+#: ban.py:216
+msgid ""
+"Slow down on your trigger-happiness.\n"
+"Not banning."
+msgstr ""
+"તારી ઉતાવળ ઓછી કર.\n"
+"તારી યાતનાથી પીડાતા બિચારા પર પ્રતિબન્ધ નથી મૂકતો."
+
+#: ban.py:229
+msgid ""
+"You have been banned from {guild} for:\n"
+"{reason}"
+msgstr ""
+"આ કારણે તમારા પર {guild}માં પ્રતિબન્ધ મૂકવામાં આવ્યો છે:\n"
+"{reason}"
+
+#: ban.py:247 ban.py:267
+msgid "{fool}, why take away ban perm from me?"
+msgstr "{fool}, મને પ્રતિબન્ધ મૂકવાનું કહ્યું ને હવે એ જ અધિકાર કેમ છીનવી લે છે?"
+
+#: ban.py:252 ban.py:272
+msgid "Banning failed. Please report in the Meta server!"
+msgstr "પ્રતિબન્ધ ન મૂકી શક્યો. કૃપા કરીને વિચારસ્થળમાં જણાવો!"
+
+#: ban.py:285
+msgid "Days worth of messages deleted"
+msgstr "પાછલા આટલા દિવસના સન્દેશ હટાવ્યા"
+
+#: ban.py:289
+msgid "Days worth of messages deleted for each"
+msgstr "દરેક વપરાશકર્તાના પાછલા આટલા દિવસના સન્દેશ હટાવ્યા"
+
+#: ban.py:293
+msgid "Banned successfully!"
+msgstr "પ્રતિબન્ધ મૂકી દીધો!"
+
+#: ban.py:294
+msgid "Banned"
+msgstr "પ્રતિબન્ધિત"
+
+#: ban.py:302
+msgid "Banned users:"
+msgstr "પ્રતિબન્ધિત વપરાશકર્તા :"
+
+#: ban.py:303
+msgid "Banned user IDs:"
+msgstr "પ્રતિબન્ધિત પરિચયાઙ્ક :"
+
+#: ban.py:310
+msgid "Too many people banned!"
+msgstr "ઘણા બધા વપરાશકર્તાઓ પર પ્રતિબન્ધ મુકાયો!"
+
+#: ban.py:312
+msgid "Users"
+msgstr "વપરાશકર્તા"
+
+#: ban.py:312
+msgid "User"
+msgstr "વપરાશકર્તા"
+
+#: ban.py:315
+msgid "IDs"
+msgstr "પરિચયાઙ્ક"
+
+#: ban.py:315
+msgid "ID"
+msgstr "પરિચયાઙ્ક"
+
+#: ban.py:318
+msgid "Reason"
+msgstr "કારણ"

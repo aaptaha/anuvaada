@@ -1,0 +1,144 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2022 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2022-01-21 20:40+0530\n"
+"PO-Revision-Date: 2026-12-06 18:13+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: server.py:58
+msgid "No custom invite background set for this server!"
+msgstr "આ સઙ્ઘે આમન્ત્રણ માટે પોતાની કોઈ પૃષ્ઠભૂમિ રાખી નથી!"
+
+#: server.py:60
+msgid "Get to lvl 1 first!"
+msgstr "થોડા બૂસ્ટર શોધો અને પહેલાં આ સઙ્ઘને સ્તર ૧ પર લાવો!"
+
+#: server.py:69
+msgid "No banner set for this server!"
+msgstr "આ સઙ્ઘની કોઈ પતાકા નથી."
+
+#: server.py:71
+msgid "Get to lvl 2 first!"
+msgstr "થોડા બૂસ્ટર શોધો અને પહેલાં આ સઙ્ઘને સ્તર ૨ પર લાવો!"
+
+#: server.py:80
+msgid "No discovery splash set for this server!"
+msgstr "આ સઙ્ઘની કોઈ શોધ-પૃષ્ઠભૂમિ નથી."
+
+#: server.py:82
+msgid "Get this server on server discovery first!"
+msgstr "પહેલાં આ સઙ્ઘને સઙ્ઘ-શોધની સૂચિમાં સ્થાન અપાવો!"
+
+#: server.py:89
+msgid "ID"
+msgstr "પરિચયાઙ્ક"
+
+#: server.py:92
+msgid "Owner"
+msgstr "સ્વામી"
+
+#: server.py:96
+msgid "Founded on"
+msgstr "સ્થાપના"
+
+#: server.py:98
+msgid "Level"
+msgstr "સ્તર"
+
+#: server.py:102
+msgid "Boosts"
+msgstr "બૂસ્ટ"
+
+#: server.py:109
+msgid "{num_total_stickers} [{num_animated_stickers} animated]"
+msgstr "{num_total_stickers} [{num_animated_stickers} ગતિમાન]"
+
+#: server.py:114
+msgid "Sticker count"
+msgstr "સ્ટિકર સઙ્ખ્યા"
+
+#: server.py:116
+msgid "Member count"
+msgstr "સદસ્ય સઙ્ખ્યા"
+
+#: server.py:119
+msgid "Role count"
+msgstr "ભૂમિકા સઙ્ખ્યા"
+
+#: server.py:123
+msgid "{num_total_emojis} [{num_animated_emojis} animated]"
+msgstr "{num_total_emojis} [{num_animated_emojis} ગતિમાન]"
+
+#: server.py:128
+msgid "Emoji count"
+msgstr "ઇમોજી સઙ્ખ્યા"
+
+#: server.py:135
+msgid "Highest"
+msgstr "સર્વાધિક"
+
+#: server.py:137
+msgid "High"
+msgstr "અધિક"
+
+#: server.py:139
+msgid "Medium"
+msgstr "મધ્યમ"
+
+#: server.py:141
+msgid "Low"
+msgstr "નિમ્ન"
+
+#: server.py:143 server.py:154
+msgid "None"
+msgstr "કંઈ નહીં"
+
+#: server.py:147
+msgid "Verification level"
+msgstr "સત્યાપન સ્તર"
+
+#: server.py:150
+msgid "Yes"
+msgstr "હા"
+
+#: server.py:150
+msgid "No"
+msgstr "ના"
+
+#: server.py:151
+msgid "2FA enabled"
+msgstr "દ્વિચરણ સત્યાપન સક્ષમ"
+
+#: server.py:157
+msgid "System messages channel"
+msgstr "પ્રણાલી સન્દેશ ચૅનલ"
+
+#: server.py:159
+msgid "Number of categories"
+msgstr "વર્ગોની સઙ્ખ્યા"
+
+#: server.py:163
+msgid "{num_channels} [{num_text} text, {num_vc} voice, and {num_stage} stage]"
+msgstr "{num_channels} [{num_text} લિખિત, {num_vc} મૌખિક, અને {num_stage} રઙ્ગમઞ્ચ]"
+
+#: server.py:171
+msgid "Number of channels"
+msgstr "ચૅનલોની સઙ્ખ્યા"
+
+#: server.py:176
+msgid "Features"
+msgstr "વિશેષતાઓ"

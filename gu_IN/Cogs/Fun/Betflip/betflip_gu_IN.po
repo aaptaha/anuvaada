@@ -1,0 +1,78 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-08-07 16:38+0530\n"
+"PO-Revision-Date: 2026-12-06 18:13+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: betflip.py:64
+msgid ""
+"Please bet some money.\n"
+"Ain't getting free money, {fool}."
+msgstr ""
+"દ્યૂતમાં થોડા પૈસા તો લગાવ.\n"
+"તને મફતમાં કોઈ પૈસા નહીં મળે, {fool}."
+
+#: betflip.py:70 betflip.py:116
+msgid "heads"
+msgstr "છાપ"
+
+#: betflip.py:72 betflip.py:116
+msgid "tails"
+msgstr "કાઁટો"
+
+#: betflip.py:74
+msgid "You're tossing a coin. Specify heads/tails, {fool}."
+msgstr ""
+"તું સિક્કો ઉછાળે છે.\n"
+"છાપ કે કાઁટો, કંઈક તો કહે, {fool}."
+
+#: betflip.py:96
+msgid "You are broke, {fool}."
+msgstr "{fool}, તારું તો દેવાળું નીકળી જશે."
+
+#: betflip.py:97
+msgid "You only have ₹{money}."
+msgstr "તારી પાસે માત્ર ₹{money} છે."
+
+#: betflip.py:108
+msgid "Tossing"
+msgstr "સિક્કો ઉછળી રહ્યો છે"
+
+#: betflip.py:109
+msgid "Tossed"
+msgstr "ઉછાળવામાં આવ્યો"
+
+#: betflip.py:141
+msgid "Congratulations!"
+msgstr "અભિનન્દન!"
+
+#: betflip.py:142 betflip.py:154
+msgid "It's a {result}!"
+msgstr "પરિણામ: {result}!"
+
+#: betflip.py:143
+msgid "You bet ₹{amount} and won ₹{won}!"
+msgstr "તમે ₹{amount}નો દાવ લગાવ્યો અને ₹{won} જીત્યા!"
+
+#: betflip.py:153
+msgid "Ouch!"
+msgstr "અરેરે!"
+
+#: betflip.py:155
+msgid "Told you gambling is bad."
+msgstr "કહ્યું હતું ને, જુગાર ન રમ."

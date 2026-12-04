@@ -1,0 +1,98 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2024 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2024.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-06 17:06+0530\n"
+"PO-Revision-Date: 2026-12-06 17:06+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.14.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: about.py:44
+msgid "Vasanta"
+msgstr "વસન્ત"
+
+#: about.py:45
+msgid "Greeshma"
+msgstr "ગ્રીષ્મ"
+
+#: about.py:46
+msgid "Varshaa"
+msgstr "વર્ષા"
+
+#: about.py:47
+msgid "Sharad"
+msgstr "શરદ"
+
+#: about.py:48
+msgid "Hemanta"
+msgstr "હેમન્ત"
+
+#: about.py:49
+msgid "Shishira"
+msgstr "શિશિર"
+
+#: about.py:51
+msgid "**About me**"
+msgstr "**મારા વિશે**"
+
+#: about.py:53
+msgid "Namaste! Aaptaha caters with Indian tinge. Use `help`."
+msgstr "નમસ્તે! આપ્તઃ બધા માટેનો, ભારતીય રઙ્ગ અને ભાષાઓવાળો ડિસ્કૉર્ડ બૉટ છે. મજા, ઉપયોગી કામ, સઙ્ઘ પ્રબન્ધન અને બીજા ઘણા આદેશો જોવા `સહાયતા` આદેશ જુઓ!"
+
+#: about.py:65
+msgid "**Release**"
+msgstr "**સંસ્કરણ**"
+
+#: about.py:68
+msgid "**Servers serving**"
+msgstr "**સેવાભૃત્ સઙ્ઘ**"
+
+#: about.py:71
+msgid "**Unique users**"
+msgstr "**વપરાશકર્તા**"
+
+#: about.py:73
+msgid "Join here"
+msgstr "અહીં જોડાઓ"
+
+#: about.py:74
+msgid "**Aaptaha (Meta)**"
+msgstr "**આપ્તઃ (વિચારસ્થળ)**"
+
+#: about.py:77
+msgid "Github"
+msgstr "ગિટહબ"
+
+#: about.py:79
+msgid "**Source**"
+msgstr "**સ્રોત**"
+
+#: about.py:82
+msgid "ToS"
+msgstr "સેવાની શરતો"
+
+#: about.py:83
+msgid "Privacy"
+msgstr "ગોપનીયતા"
+
+#: about.py:85
+msgid "**Policies**"
+msgstr "**નીતિઓ**"
+
+#~ msgid "**Help translate**"
+#~ msgstr "**અનુવાદમાં સહાયતા કરો!**"
+
+#~ msgid "**ToS & Privacy**"
+#~ msgstr "**સેવા અને ગોપનીયતા નીતિ**"

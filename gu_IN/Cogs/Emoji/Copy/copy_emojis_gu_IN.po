@@ -1,0 +1,32 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-08-05 22:02+0530\n"
+"PO-Revision-Date: 2026-12-05 18:12+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: copy_emojis.py:80
+msgid "{fool} mod, give `manage emojis` perm."
+msgstr "{fool} નિયામક, પહેલાં મને `ઇમોજી પ્રબન્ધન`નો અધિકાર આપ."
+
+#: copy_emojis.py:86
+msgid "{fool} mod, give `add reaction` perm."
+msgstr "{fool} નિયામક, પહેલાં મને `પ્રતિક્રિયા ઉમેરવાનો` અધિકાર આપ."
+
+#: copy_emojis.py:98
+msgid "You have to either `export` to a server or `import`."
+msgstr "તમારે કાં તો કોઈ સઙ્ઘ માટે `નિકાસ` કરવી પડશે, કાં તો કોઈ સઙ્ઘમાં `આયાત` કરવી પડશે."

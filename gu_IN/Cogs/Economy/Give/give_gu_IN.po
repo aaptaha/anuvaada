@@ -1,0 +1,60 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-08-01 20:31+0530\n"
+"PO-Revision-Date: 2026-12-05 18:12+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: Give/give.py:55
+msgid "`Giving` implies another person, {fool}."
+msgstr "{fool}, `આપવું` એટલે કોઈ બીજું છે જેને તું પૈસા આપે છે."
+
+#: Give/give.py:60
+msgid "😂 This is useless. Increase your IQ!"
+msgstr "😂 આ કરવું નકામું છે. તમારો બુદ્ધિઆઙ્ક વધારો!"
+
+#: Give/give.py:66
+msgid "Bots don't get to have money, {fool}!"
+msgstr "{fool}, બૉટ પૈસા રાખી શકતા નથી!"
+
+#: Give/give.py:67
+msgid "Why are you on Discord?"
+msgstr "તું ડિસ્કૉર્ડ પર કેમ છે?"
+
+#: Give/give.py:72
+msgid "`Giving` implies something, {fool}."
+msgstr "{fool}, `આપવું` એટલે તું કંઈક આપે છે."
+
+#: Give/give.py:73
+msgid "How much money are you giving?"
+msgstr "તું કેટલા પૈસા આપે છે?"
+
+#: Give/give.py:95
+msgid "You are broke, {fool}."
+msgstr "{fool}, તારું તો દેવાળું નીકળી જશે."
+
+#: Give/give.py:96
+msgid "You only have ₹{money}."
+msgstr "તારી પાસે માત્ર ₹{money} છે."
+
+#: Give/give.py:122
+msgid "Transaction successful!"
+msgstr "લેવડદેવડ સફળ રહી!"
+
+#: Give/give.py:123
+msgid "{author} gave ₹{money} to {member}!"
+msgstr "{author}એ {member}ને ₹{money} આપ્યા!"

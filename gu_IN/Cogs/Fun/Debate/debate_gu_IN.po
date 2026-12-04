@@ -1,0 +1,117 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2026 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2026-12-03 20:25+0530\n"
+"PO-Revision-Date: 2026-12-05 19:33+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Poedit 3.10\n"
+
+#: debate.py:131
+msgid "Cleaned up!"
+msgstr "બધું ભૂસી નાખ્યું!"
+
+#: debate.py:132
+msgid "All previous debate data, if any, has been removed."
+msgstr "પાછલા તર્કોનો જે કંઈ દત્તાંશ હતો, એ હટાવી દીધો છે."
+
+#: debate.py:138
+msgid "There is already a debate ongoing in the server!"
+msgstr "આ સઙ્ઘમાં પહેલેથી જ એક તર્ક ચાલી રહ્યો છે!"
+
+#: debate.py:163
+msgid "The proposed debate topic is:"
+msgstr "પ્રસ્તાવિત તર્કનો વિષય છે:"
+
+#: debate.py:165
+msgid "Mentioned people, react with ✅ in 30s to confirm."
+msgstr ""
+"જેમનો ઉલ્લેખ કર્યો છે, એ ભાગ લેવા માગતા હોય તો કૃપા કરીને ✅ વડે પ્રતિક્રિયા આપો.\n"
+"\n"
+"બધાએ ૩૦ સૅકણ્ડની અન્દર પ્રતિક્રિયા આપવી પડશે."
+
+#: debate.py:169
+msgid "Do you want to get involved in a constructive debate?"
+msgstr "શું તમે એક રચનાત્મક તર્કમાં ભાગ લેવા માગો છો?"
+
+#: debate.py:171
+msgid "Debate proposed"
+msgstr "તર્ક પ્રસ્તાવિત"
+
+#: debate.py:197
+#, python-brace-format
+msgid "Not everyone agreed, {author}."
+msgstr ""
+"બધા તર્ક માટે સહમત ન થયા.\n"
+"{author}, લોકોને પજવવાનું બન્ધ કર, જીવનમાં કંઈક કામનું કર."
+
+#: debate.py:235
+msgid "Too broke for the debate (₹20):"
+msgstr "ભાઈ, નીચેના લોકો બહુ જ કઙ્ગાળ છે. તર્કમાં નામ નોંધાવવાનું શુલ્ક ₹૨૦ છે. `/આ પ્રાતઃ` ચલાવી જુઓ!"
+
+#: debate.py:241
+#, python-brace-format
+msgid "No one has the {role} role to moderate."
+msgstr ""
+"લાગે છે કે તારી મૂર્ખતાનું નિયમન કરવા કોઈએ નામ નથી નોંધાવ્યું.\n"
+"{role} ભૂમિકાવાળો કોઈ સદસ્ય નથી."
+
+#: debate.py:252
+#, python-brace-format
+msgid "Sorry for the mention, {mod}. It was for debate moderation."
+msgstr "ઉલ્લેખ માટે ક્ષમા કરજો, {mod}. એ તર્કના નિયમન માટે હતો."
+
+#: debate.py:259
+msgid "Yes!"
+msgstr "હા!"
+
+#: debate.py:259
+msgid "No."
+msgstr "ના."
+
+#: debate.py:260
+#, python-brace-format
+msgid "{mod}, would you kindly moderate this debate?"
+msgstr "{mod}, શું તમે કૃપા કરીને આ તર્કનું નિયમન કરશો?"
+
+#: debate.py:288
+#, python-brace-format
+msgid "{author}, you {fool}: nobody wants to moderate."
+msgstr "{author}, લોકોને પજવવાનું બન્ધ કર, {fool}. સાધારણ ગપસપનું નિયમન કોઈને નથી કરવું."
+
+#: debate.py:295
+msgid "Okay!"
+msgstr "ઠીક છે!"
+
+#: debate.py:296
+#, python-brace-format
+msgid "Head over to {channel} and debate!"
+msgstr "{channel}માં જાઓ અને તર્ક કરો!"
+
+#: debate.py:305
+msgid "Let's see an interesting debate on the above topic!"
+msgstr "ચાલો, ઉપર આપેલા વિષય પર એક રસપ્રદ તર્ક જોઈએ!"
+
+#: debate.py:310
+msgid "Moderator"
+msgstr "નિયામક"
+
+#: debate.py:312
+msgid "Participants"
+msgstr "પ્રતિભાગી"
+
+#: debate.py:346
+msgid "Fatal error in debate. Please report!"
+msgstr "તર્ક ચલાવતાં એક ઘાતક ત્રુટિ આવી. કૃપા કરીને વિચારસ્થળમાં જણાવો!"

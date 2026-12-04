@@ -1,0 +1,54 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2022 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2022-02-16 16:47+0530\n"
+"PO-Revision-Date: 2026-12-05 18:14+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: on_command_error.py:49
+msgid "Have patience!"
+msgstr "ધીરજ રાખો!"
+
+#: on_command_error.py:50
+msgid "Retry `{command}` after {time}."
+msgstr "{time} પછી `{command}` ફરીથી ચલાવો."
+
+#: on_command_error.py:57 on_command_error.py:65
+msgid "Prohibited"
+msgstr "વર્જિત"
+
+#: on_command_error.py:58
+msgid "You are not allowed to use `{command}`."
+msgstr "તમને `{command}` વાપરવાની અનુમતિ નથી."
+
+#: on_command_error.py:66
+msgid "`{command}` is disabled for use."
+msgstr "`{command}` ઉપયોગ માટે અક્ષમ છે."
+
+#: on_command_error.py:77
+msgid "Not found!"
+msgstr "મળ્યું નહીં!"
+
+#: on_command_error.py:78
+msgid "No command named `{command}` found."
+msgstr "`{command}` નામનો કોઈ આદેશ મળ્યો નહીં."
+
+#: on_command_error.py:154
+msgid "Error occurred and command logged. Please report."
+msgstr ""
+"અરેરે... કોઈ ત્રુટિ આવી... :(\n"
+"આ આદેશ નોંધી લીધો છે. કૃપા કરીને વિચારસ્થળમાં જણાવો!"

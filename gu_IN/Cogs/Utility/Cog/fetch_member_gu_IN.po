@@ -1,0 +1,62 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2022 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2022-01-20 23:33+0530\n"
+"PO-Revision-Date: 2026-12-06 18:13+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: fetch_member.py:33 fetch_member.py:76
+msgid "No member found in the server with ID `{id}`."
+msgstr "સઙ્ઘમાં `{id}` પરિચયાઙ્કવાળો કોઈ સદસ્ય મળ્યો નહીં."
+
+#: fetch_member.py:36
+msgid "No member found in the server with name `{name}`."
+msgstr "સઙ્ઘમાં `{name}` નામવાળો કોઈ સદસ્ય મળ્યો નહીં."
+
+#: fetch_member.py:37 fetch_member.py:53
+msgid "Note that names are case-sensitive!"
+msgstr "ધ્યાન રાખજો, નામમાં નાના-મોટા અક્ષર અલગ ગણાય છે!"
+
+#: fetch_member.py:40 fetch_member.py:90 fetch_member.py:100
+msgid "Unexpected. Unable to process. Kindly report."
+msgstr ""
+"આવું થવું જોઈતું ન હતું... હું આ વિનન્તી પૂરી કરી શકતો નથી.\n"
+"\n"
+"કૃપા કરીને વિચારસ્થળમાં જણાવો! 🙏"
+
+#: fetch_member.py:52
+msgid "No member found in the server cache with name `{name}`."
+msgstr "સઙ્ઘની ઉપસ્મૃતિમાં `{name}` નામવાળો કોઈ સદસ્ય મળ્યો નહીં."
+
+#: fetch_member.py:54
+msgid "Use ID or just mention them."
+msgstr "સદસ્યના પરિચયાઙ્કથી પ્રયાસ કરો, કે પછી સીધો એમનો ઉલ્લેખ જ કરો."
+
+#: fetch_member.py:62
+msgid "Yall are spamming IDs not in server."
+msgstr "તમે બધા એવા વપરાશકર્તાઓના પરિચયાઙ્ક વારંવાર મોકલો છો જે સઙ્ઘમાં નથી."
+
+#: fetch_member.py:63
+msgid "Please try after some time to avoid API abuse."
+msgstr "કૃપા કરીને થોડી વાર પછી પ્રયાસ કરો, જેથી APIનો દુરુપયોગ ન થાય."
+
+#: fetch_member.py:83
+msgid "Discord not allowing access. Kindly report."
+msgstr ""
+"ડિસ્કૉર્ડ મને સઙ્ઘ સુધી પહોંચવા નથી દેતું...\n"
+"\n"
+"કૃપા કરીને વિચારસ્થળમાં જણાવો! 🙏"

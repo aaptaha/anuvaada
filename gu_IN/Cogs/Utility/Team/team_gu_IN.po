@@ -1,0 +1,74 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2022 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2022-01-20 23:39+0530\n"
+"PO-Revision-Date: 2026-12-05 18:14+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#. TRANSLATORS: `team` here is the noun used for a team/group.
+#: team.py:47
+msgid "Specify at beginning how many players in {team}"
+msgstr "કૃપા કરીને (સૌથી પહેલાં) જણાવો કે એક {team}માં કેટલા ખેલાડી હોવા જોઈએ."
+
+#: team.py:53
+msgid "negative number of players."
+msgstr "તું કદાચ એટલો મૂર્ખ હોઈશ કે ઋણ માત્રામાં (ખેલાડીઓની સઙ્ખ્યા) વિચારે, પણ હું નથી."
+
+#: team.py:58
+msgid "{fool}, a `{team}` is made of two or more players."
+msgstr ""
+"{fool}, એક `{team}` બે કે એથી વધુ ખેલાડીઓની બને છે!\n"
+"લાગે છે તું ક્યારેય કોઈમાં રહ્યો નથી."
+
+#: team.py:64
+msgid "`{team}` is of members, {fool}. Mention roles/members."
+msgstr ""
+"`{team}` સદસ્યોની બને છે, {fool}.\n"
+"કૃપા કરીને જેમને વહેંચવાના છે એ ભૂમિકાઓ અને/કે સદસ્યોનો ઉલ્લેખ કરો."
+
+#: team.py:79
+msgid "Add more members? Waiting for 10s."
+msgstr "તમે હજી સદસ્યો ઉમેરવા માગો છો? ૧૦ સૅકણ્ડ વાટ જોઉં છું."
+
+#: team.py:80
+msgid "Alright, sorry for the delay."
+msgstr "સારું, મોડું થયું એ માટે ક્ષમા કરજો."
+
+#: team.py:86
+msgid "Okay, please pick them in 60s."
+msgstr "ઠીક છે, કૃપા કરીને ૬૦ સૅકણ્ડની અન્દર એમને પસન્દ કરો."
+
+#: team.py:87
+msgid "Lol slomo, please prepare in advance. Thanks."
+msgstr "અરે કાચબા, પહેલેથી વિચારીને આવજે. આભાર."
+
+#: team.py:100
+msgid "Too low members to do fair division. Learn basic maths."
+msgstr ""
+"નિષ્પક્ષ ભાગ પાડવા માટે સદસ્યો બહુ ઓછા છે.\n"
+"જા, થોડું પાયાનું ગણિત ભણ. ખાન ઍકૅડમી સારો સ્રોત છે."
+
+#. TRANSLATORS: Consult the invoke cmd with dev for appropriate plural
+#: team.py:106
+msgid ""
+"Cannot divide {num_members} members into {teams}s consisting of "
+"{num_players} members each."
+msgstr "{num_members} સદસ્યોને દરેકમાં {num_players} સદસ્ય હોય એવા {teams}માં વહેંચી શકાતા નથી."
+
+#: team.py:118
+msgid "{team}ed up!"
+msgstr "{team} તૈયાર!"

@@ -1,0 +1,202 @@
+# Translations template for Aaptaha.
+# Copyright (C) 2021 Gouenji Shuuya
+# This file is distributed under the same license as the Aaptaha Translations project.
+# Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>, 2021.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Aaptaha Translations\n"
+"Report-Msgid-Bugs-To: https://github.com/aaptaha/aaptaha-translations\n"
+"POT-Creation-Date: 2021-08-05 22:02+0530\n"
+"PO-Revision-Date: 2026-12-05 18:13+0530\n"
+"Last-Translator: Gouenji Shuuya <65014251+gouenji-shuuya@users.noreply.github.com>\n"
+"Language-Team: Gujarati\n"
+"Language: gu_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.10\n"
+
+#: import_emojis.py:26
+msgid "You have already started an import in another server. Wait."
+msgstr "તમે પહેલેથી જ બીજા સઙ્ઘમાં આયાત ચાલુ કરી દીધી છે. ધીરજ રાખો."
+
+#: import_emojis.py:34
+msgid ""
+"Yo {fool}, either\n"
+"Wrong server\n"
+"No export cmd\n"
+"Late."
+msgstr ""
+"અરે {fool},\n"
+"(૧) કાં તો તું ખોટા સઙ્ઘમાં છે,\n"
+"(૨) કાં તો તેં બીજા કોઈ સઙ્ઘમાં `નિકાસ` કરી જ નથી,\n"
+"(૩) કાં તો તું કાચબો છે અને બહુ મોડો આવ્યો છે."
+
+#: import_emojis.py:41
+msgid "Yo {fool}"
+msgstr "અરે {fool}"
+
+#: import_emojis.py:43
+msgid ""
+"\n"
+"(1) In wrong server, and\n"
+"(2) Importing already."
+msgstr ""
+"\n"
+"(૧) તું ખોટા સઙ્ઘમાં છે, અને\n"
+"(૨) તેં સાચા સઙ્ઘમાં પહેલેથી જ આયાત ચાલુ કરી દીધી છે."
+
+#: import_emojis.py:45
+msgid "you are in the wrong server."
+msgstr "તું ખોટા સઙ્ઘમાં છે."
+
+#: import_emojis.py:50
+msgid ""
+"Already started the import process!\n"
+"Are you okay?"
+msgstr ""
+"તમે પહેલેથી જ આયાત ચાલુ કરી દીધી છે!\n"
+"તમે ઠીક તો છો ને? થોડાં આમળાં ખાઓ!"
+
+#: import_emojis.py:63
+msgid ""
+"Weird... Can't find server with ID {ID}.\n"
+"Make sure no rem."
+msgstr ""
+"આ વિચિત્ર છે... મને {ID} પરિચયાઙ્કવાળો સઙ્ઘ મળતો નથી.\n"
+"ધ્યાન રાખજો કે આ વચ્ચે કોઈ સઙ્ઘ મને કાઢી ન મૂકે."
+
+#: import_emojis.py:74
+msgid ""
+"Can't access {server}!\n"
+"Make sure no remove."
+msgstr ""
+"હું {server} સુધી પહોંચી શકતો નથી!\n"
+"ધ્યાન રાખજો કે આ વચ્ચે કોઈ સઙ્ઘ મને કાઢી ન મૂકે."
+
+#: import_emojis.py:82
+msgid ""
+"Lol {fool}, {server} has no custom emoji!\n"
+"Pranked by mod."
+msgstr ""
+"અરે {fool}, {server}ના પોતાના કોઈ ઇમોજી નથી!\n"
+"કોઈ નિયામક તારી ટીખળ કરે છે, અને એણે તારી નિકાસની વિનન્તી પછી ઇમોજી હટાવી દીધાં."
+
+#: import_emojis.py:105
+msgid "You/me/both don't have access to any emoji on {server}!"
+msgstr "{server}ના કોઈ પણ ઇમોજી સુધી કાં તો મારી, કાં તો તમારી (કે બન્નેની) પહોંચ નથી!"
+
+#: import_emojis.py:112
+msgid "More than 50 emojis to add!"
+msgstr "ઉમેરવા માટે ૫૦થી વધુ ઇમોજી છે!"
+
+#. TRANSLATORS: This can be markdown.
+#: import_emojis.py:114
+msgid "Disclaimer about ratelimit."
+msgstr ""
+"[ડિસ્કૉર્ડ ઇમોજી ઉમેરવા પર કડક અને બદલાતી રહેતી દર-સીમા લગાવે છે](https://discord.com/developers/docs/resources/emoji). મોટે ભાગે ૫૦ ઇમોજી ઉમેર્યા પછી મારા પર એક કલાકની દર-સીમા લાગી જાય છે.\n"
+"\n"
+"આ ટાળી શકાય એમ નથી, એટલે ૫૦ ઇમોજી ઉમેર્યા પછી મારે એક કલાક રોકાવું પડશે. એક કલાક પછી હું જાતે જ આગલાં ૫૦ ઇમોજી ઉમેરવા લાગીશ. __*તમારે કંઈ કરવાનું નથી, બસ આદેશ આપો અને નિશ્ચિન્ત રહો.*__"
+
+#: import_emojis.py:115
+msgid "Also, don't add more emojis while the process in progress."
+msgstr "ઇમોજી હું ઉમેરી રહ્યો છું, એટલે કામ પૂરું ન થાય ત્યાં સુધી કૃપા કરીને બીજાં ઇમોજી ન ઉમેરશો, નહીં તો ઇમોજીનાં સ્થાન ભરાઈ જશે અને તમને બધાં ઇમોજી નહીં મળે."
+
+#: import_emojis.py:116
+msgid "To continue, react with 👍 under 30 seconds."
+msgstr "આગળ વધવા માટે ૩૦ સૅકણ્ડની અન્દર 👍 વડે પ્રતિક્રિયા આપો."
+
+#: import_emojis.py:135
+msgid "Since you didn't react, I'm not going to continue."
+msgstr "તમે પ્રતિક્રિયા ન આપી, એટલે હું અહીં જ અટકું છું."
+
+#: import_emojis.py:143
+msgid "Do you want to prepend/append to all emoji names?"
+msgstr "શું તમે બધાં ઇમોજીના નામની આગળ કે પાછળ કંઈક જોડવા માગો છો?"
+
+#: import_emojis.py:144
+msgid "React (10s) ☑️ prepend / ✅ append / ❎ if not."
+msgstr ""
+"૧૦ સૅકણ્ડની અન્દર આ પૈકી કોઈ એક વડે પ્રતિક્રિયા આપો :\n"
+"☑️ જો નામની આગળ કંઈક જોડવું હોય, કે\n"
+"✅ જો નામની પાછળ કંઈક જોડવું હોય, કે\n"
+"❎ જો નામમાં કોઈ ફેરફાર ન કરવો હોય."
+
+#: import_emojis.py:181
+msgid "Type the prefix under 60s."
+msgstr "૬૦ સૅકણ્ડની અન્દર બધાં નામો માટે ઉપસર્ગ લખો."
+
+#: import_emojis.py:181
+msgid "Prefix"
+msgstr "ઉપસર્ગ"
+
+#: import_emojis.py:183
+msgid "Type the suffix under 60s."
+msgstr "૬૦ સૅકણ્ડની અન્દર બધાં નામો માટે પ્રત્યય લખો."
+
+#: import_emojis.py:183
+msgid "Suffix"
+msgstr "પ્રત્યય"
+
+#: import_emojis.py:187
+msgid "Seems like you're a slo-mo. Continuing w/o modifying name."
+msgstr "લાગે છે તમે કાચબા છો. ઇમોજીનાં નામ બદલ્યા વિના આગળ વધું છું."
+
+#: import_emojis.py:194
+msgid ""
+"Emoji name must be alphanum!\n"
+"Allowed chars [a-zA-Z0-9_]+."
+msgstr ""
+"ઇમોજીના નામમાં માત્ર લૅટિન અક્ષર અને અઙ્ક જ ચાલે!\n"
+"બસ આ વર્ણો ચાલશે : ```\n"
+"- લૅટિન વર્ણમાળા (a-z, A-Z)\n"
+"- અઙ્ક (0-9)\n"
+"- નીચેની લીટી (_)\n"
+"```"
+
+#: import_emojis.py:202
+msgid "Okay, please wait. Adding the emojis..."
+msgstr "ઠીક છે, થોડી વાટ જુઓ. ઇમોજી ઉમેરી રહ્યો છું..."
+
+#. TRANSLATORS: This is for emoji type, used in subsequent strings
+#: import_emojis.py:216
+msgid "animated"
+msgstr "ગતિમાન"
+
+#: import_emojis.py:216
+msgid "static"
+msgstr "સ્થિર"
+
+#: import_emojis.py:219
+msgid "Can't add more {type} emojis; slots full; Stopped."
+msgstr ""
+"હવે બધાં સ્થાન ભરાઈ ગયાં છે, એટલે હું વધુ {type} ઇમોજી ઉમેરી શકતો નથી.\n"
+"{type} ઇમોજી ઉમેરવાનું બન્ધ કર્યું છે."
+
+#: import_emojis.py:240
+msgid "Probably hit the ratelimit. Resuming after 1h."
+msgstr "કદાચ હવે મારા પર દર-સીમા લાગી ગઈ છે. પહેલાં કહ્યું હતું એમ, હું એક કલાક પછી ફરીથી ઉમેરવા લાગીશ."
+
+#: import_emojis.py:248
+msgid "Encountered an error. Report in Meta server."
+msgstr "કોઈ ત્રુટિ આવી. કૃપા કરીને વિચારસ્થળમાં જણાવો, કારણ કે આવું થવું જોઈતું ન હતું!"
+
+#. TRANSLATORS: Here em is an actual emoji is used.
+#: import_emojis.py:254 import_emojis.py:263
+msgid "Cannot add {emoji}."
+msgstr "{emoji} ઉમેરી શકાયું નહીં."
+
+#: import_emojis.py:275
+msgid "Added new emojis!"
+msgstr "નવાં ઇમોજી ઉમેરાયાં!"
+
+#: import_emojis.py:277
+msgid "Added"
+msgstr "ઉમેરાયું"
+
+#: import_emojis.py:279
+msgid "Cannot add any emoji :("
+msgstr "એક પણ ઇમોજી ઉમેરી શકાયું નહીં :("
